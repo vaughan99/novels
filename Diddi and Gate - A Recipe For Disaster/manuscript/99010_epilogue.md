@@ -2,6 +2,8 @@
 
 So that's how we ended up here. That day has been called many things, but my favorite is "The Recipe For Disaster." If we ever have a pot-luck dinner with the Church of the big "A", we're bringing Fezzark. The recipe was quite elaborate. Gate hired the best imp chef he could find... and... it truly does taste awful. I think of it as a way to deliver poison at royal weddings when you hate the family of the bride or groom. Truly something that belonged in a hidden vault after all. I'm sure they'll love it though.
 
+That penny? Still there. That night, someone encased it in mortar and added a hand-painted sign. The next day, someone took down the hand-painted sign and made a brass one. "Here lies the penny that saved Oriat." Nobody came forward to claim it, and now nobody ever will.
+
 I know, I can go on and on. Let's start focusing on you again.
 
 What's that you say? You think your problem may be a little too hard? Need help?
@@ -26,7 +28,7 @@ Aint Iomedae keeps coming to see me. But not to _slay_ me. Maybe I'm Golarion's 
 
 Rezzen? He's still around, and his Last Citadel monks are useful for investigating around death. If you're bound for Ankar-Te or a vampire's den and you need someone to counteract those _negative vibes_, you could do worse than getting one of Rezzen's guys into your party. I believe the one we call Urn is available for a contribution to the Last Citadel's coffers. Just ask any dwarf where the temple of Magrim is. And if Urn starts _staring at things_, let him.
 
-Oh, and there's Wings. But you'd better have some serious magic or coin to trade. She's a Mammonite, honeydew. You have to make her help worth her time.
+Oh, and there's Wings. But you'd better have some serious magic or coin to trade. She's a Mammonite, honeydew. You have to make her help worth her time. She spends most of her time doing investigations in pretty exotic places. But when she's not investigating, she's training her replacement, Fledgling. That one is cruel, even by troll standards, but more affordable. Unlike Wings, Fledgling has something to prove _to everyone_. Watch out that she doesn't prove anything _at your expense_.
 
 Forget hiring Gate as muscle, because he's too busy and you can't afford him. Unless you _can_. I'm sure he'll let you know.
 
@@ -44,7 +46,7 @@ Now that Deadline is back to writing for _Sufferer's Digest_, he always has item
 
 Finally, there are still a number of Geryon's secrets that are resisting becoming Mammon's secrets. Gate can fill you in on those.
 
-Gate. Gate! Stop that infernal hammering, will you! You can build out your vault after they leave. And take down that ridiculous _Future Site of Bank of Mammon_ sign. We're not even finished moving in!
+Gate. Gate! Tell those workers to stop that infernal hammering, will you! You can build out your vault after they leave. And take down that ridiculous _Future Site of Bank of Mammon_ sign. We're not even finished moving in!
 
 So now, give your name to Quill, and your occupation. Then tell me what you brought.
 

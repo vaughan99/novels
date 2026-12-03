@@ -78,7 +78,7 @@ She hated being trapped in those bracers. Let's just say it wasn't your average 
 
 So Rezzen went back with the tablet and the bracers. At first, Rezzen said, it didn't go well. She countermanded some of his moves. They fought each other as much as their enemies. But they worked it out.
 
-While they were down in the Underdark barely losing to Droskar's army of thug-slaves, I had a visit from my favorite investigative reporter. Let's call him Deadline.
+While they were down in the Undercity _barely losing_ to Droskar's army of thug-slaves, I had a visit from my favorite investigative reporter. Let's call him Deadline.
 
 Deadline is from the land of worshippers of Zon-Kuthon, Nidal. Your average Kuthite loves to be shaven bald, pierced, and adorned with black leather and spiked chains. Deadline looks more like a professor. And he has a head of long grey hair.
 

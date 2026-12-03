@@ -8,7 +8,7 @@ Rezzen was bloody and bruised. Mop looked at him like he was a prize hog at a fa
 
 So, the vault could only be opened at particular windows of time in the year, and the next one was "tomorrow at dawn".
 
-That jibed with the timeline Gate had just been given by Mammon. Tomorrow at dawn, all the archdevil's representatives were to voop into Kaer Maga and watch a grand spectacle. Right where you're sitting now in fact.
+That jibed with the timeline Gate had just been given by Mammon. Tomorrow at dawn, all the archdevils' representatives were to voop into Kaer Maga and watch a grand spectacle. Right where you're sitting now in fact.
 
 That's when Rezzen laid a doozy on us. You see, he wasn't going to let the big "A" or any of the other devils have all the fun ruining Geryon's day. He had prayed to Magrim. And Magrim talked to every dwarven deity in the pantheon. Except Droskar, well because Droskar is Droskar.
 
@@ -20,7 +20,7 @@ You see, Abadar, the God of Cities and Walls and Vaults and anything that makes 
 
 After he heard all this, Gate waved his hand, and Rezzen's bracers dissolved, and Wings re-appeared. She dusted herself off, gave Rezzen a nasty stare, and joined Gate by his side. She swore she'd _never_ be enchanted into another object ever again. But I could see the smile in the corner of her mouth. Secretly, I think she enjoyed learning a whole new fighting style.
 
-Rezzen was stoic. I think he just wanted his part in this to end, so he could go back to Magrim's cloister. Did you know he founded the Guardians of the Last Citadel monastery? Right here in Kaer Maga. He's a minor celebrity now. But I digress.
+Rezzen was stoic. I think he just wanted his part in this to end, so he could go back to forming Magrim's cloister. Did you know he founded The Last Citadel monastery? Started a whole religious movement in the Cavalcade. He's a minor celebrity now. But I digress.
 
 Wings didn't stick around. After Gate whispered to her, she vooped out. He must have given her an assignment.
 
@@ -32,23 +32,25 @@ So, the next morning, here's how it went down.
 
 The city was still clueless. People were waking up like it was a normal day. Markets were starting to open.
 
-Suddenly, Geryon _voops_ in with ten pit-fiend bodyguards, and a host of warrior devils. They established a perimeter. Right here in Oriat.
+Suddenly, Geryon _voops_ in with ten pit-fiend bodyguards, and a host of warrior devils. They established a perimeter around the Broken Monastery.
 
-Frightened citizens were there. They stood motionless, in total fear. Others looked out through their windows at the scene. They gathered their families, their servants. They thought they might be witnessing something truly devastating about to happen.
+Without a word, they started smashing the Broken Monastery. The citizens were stunned. Cornerstones were lifted and thrown into walls. Broken roofs crashed to the ground.
+
+Frightened citizens stood in awe. Motionless, in total fear. Others looked out through their windows at the scene. They gathered their families, their servants. They thought they might be witnessing something truly devastating about to happen. Citizens from other districts ran in to see the destruction.
 
 Voop. Voop. Voop-voop-voop-voop-voop.
 
-Devils started appearing all around him. Silk-laden representatives of various arch-devils. Geryon seemed pleased. He wanted all the arch-devils to know what he did.
+Devils started appearing all around him as the walls came down. Silk-laden representatives of various arch-devils. Geryon seemed pleased. He wanted all the arch-devils to know what he did.
 
 Now, I didn't want to miss this. I stood over by the Street of Sighs with Mop, Quill, Rezzen, Deadline and Shoes. I figured if things went sideways, the Sweettalkers can't scream... so at least my death would be a little quieter.
 
-Geryon and his pit fiends smashed a few buildings to make sure the crowds had a clearer view of him. His face could not contain his pleasure.
+As the walls of the Broken Monastery came down, it became clear that the goal was to provide Geryon with clean sight lines from the center of the Broken Monastery out to the rest of Oriat. His face could not contain his pleasure. Once the demolition finished, he spoke.
 
 "BEHOLD, KAER MAGA! YOUR DOOM IS AT HAND! For five millennia, sleeping beneath you, a horror has been brewing. From the last days of the ancient Caulborn kingdom, the Brothers of the Seal have been hiding the _true_ destiny of all Golarion. Eethva. Bothufus. Yackbaaaaa!"
 
-A terrible earthquake erupted, and a fissure ten feet in diameter opened in the ground at the entrance to the Undercity.
+A terrible earthquake erupted, and a fissure ten feet in diameter opened in the ground where the tunnel to the undercity and the broken passage to The Temple of the Seal stood.
 
-Then the big "A" vooped in, with _his_ entourage. Geryon smiled even broader. He wanted the big "A" to personally see what he had done.
+Then the big "A" vooped in, with _his_ entourage. Geryon smiled even broader.
 
 "Behold! As I reach down into the Underdark! Past the Brothers and their citadels. Past the caverns and vaults of the Caulborn, to the very Seal itself. Icksa. Returna. Ohssaaaaan!"
 
@@ -56,11 +58,15 @@ The fissure widened. Lightning started to erupt from the edges. People held each
 
 "Woe to those whose souls are unprepared! I, the Mighty, Wise, and Forgiving Geryon, shall accept any soul that wishes to be spared! Start your prayer now, oh little mortals, for you have but moments for me to hear your cries! Yield to me, Kaer Maga, and I shall spare you! Zeelan. Foruus. Yickbaaaaah!"
 
-A shaft of light emanated from inside the fissure, followed by crackles of lightning at the edges. The sky was turning black, as the mist had formed dark clouds that were swirling like a slow tornado.
+A shaft of light emanated from inside the fissure, followed by crackles of lightning at the edges. The sky was turning black, as the mist had formed dark clouds that were swirling like a slow tornado. The hole opened wider still, and the crash of stone and earth was deafening. The hole was digging its way down to the Seal itself.
 
-Geryon turned and slithered along the fissure's edge. As he spoke, he turned back and forth, slithering his body to encompass the small fissure.
+Geryon turned and slithered along the fissure's edge. As he spoke, he turned back and forth, slithering his body to encompass the small fissure fully.
 
-"Now witness, Kaer Maga! I, the Lord of Secrets, the Archdevil of Ruin, shall expose the secret of the Caulborn. They have been hiding an ancient hunger. A being of such immense hate, it could only have come from the Great Beyond! A being whose name itself has been lost to history, but whose mere existence SHALL SHAKE YOU TO... YOUR... BONES! BEHOLD! THE GREAT OLD ONE!!!"
+"Now witness, Kaer Maga! I, the Lord of Secrets, the Archdevil of Ruin, shall expose the secret of the Caulborn. They have been hiding an ancient hunger. A being of such immense hate, it could only have come from the Great Beyond! A being whose name itself has been lost to history, BUT FORMED THE VERY WORD OF **THE ONLY VOW**!!! Behold, oh Prince of Darkness, I have carried out your final instruction. Given to me at the re-birth of Hell. I betrayed the asura for you! And you gave me ONE... FINAL... ORDER. To seal my place at your side. Forever."
+
+The big "A" just smiled.
+
+"And now, KAER MAGA, the moment you have been waiting for. The name I call forth. Its mere existence SHALL SHAKE YOU TO... YOUR... BONES! BEHOLD! THE GREAT OLD ONE!!! **FEZZZZZZ... NARK**!!!!"
 
 Geryon cast his arms wide. He turned his head. The vault beneath the Seal opened.
 
@@ -98,11 +104,11 @@ That's when the big "A" stepped forward, took his giant mace, and smacked Geryon
 
 Then, there was one last voop.
 
-It was Gate. And he had a stack of infernal parchment under one arm, a sack of platinum coins in the other.
+It was Gate. And he had a stack of infernal parchment under one arm, and a small journal in the other hand.
 
 The big "A" turned, walked ten steps back behind his bodyguards, and prepared to give a grand speech just as Geryon gave his last breath.
 
-But, Gate stepped forward. He took one of the lances, freed it, took a piece of parchment, and just after Geryon's final breath, pinned the parchment to his body. He took out a small book and a piece of charcoal, and wrote a mark.
+But, Gate stepped forward. He took one of the lances, freed it, took a piece of parchment, and just after Geryon's final breath, pinned the parchment to his body. He flipped open the journal and wrote a mark with a bit of charcoal.
 
 Gate then turned. "Excuse me!"
 
@@ -116,7 +122,7 @@ Gate pulled forth a copy of the parchment. Several copies actually, and started 
 
 “I, the devil commonly known as Gate, my true name being withheld pursuant to infernal custom and protections against unauthorized invocation, hereby lay claim to the presently unclaimed asset consisting of the mortal remains, materials, fluids, organs, attached portals, fixtures, contents, and derivative interests of Geryon, formerly of Stygia."
 
-Gate continued to pass out copies. The big "A"'s own bodyguards grabbed a copy and started reading it. Others in the crowd shared copies and followed along. It was written in Infernal, but thankfully had subtext translation into Common.
+Gate continued to pass out copies. The big "A"'s own bodyguards grabbed a copy and started reading it. Others in the crowd shared copies and followed along. It was written in Infernal, but thankfully had the Common translation right there underneath.
 
 “Said asset presently rests upon the world of Golarion, in the city of Kaer Maga, Oriat District, outside the territorial possession of Stygia, and is, at the moment of filing, unencumbered by any prior perfected claim. Geryon, having originated as an asura rana rather than a devil, possesses no posthumous claim to infernal remains under the protections afforded to native devils."
 
@@ -126,7 +132,7 @@ A murmur of agreement swept through the devils.
 
 A few of the dwarves started laughing hysterically. A few of the pit fiends started scratching their heads. The angels looked at each other, then at Abadar.
 
-"In furtherance of this claim, Mammon hereby assumes the outstanding property liabilities arising from Geryon's destruction of the surrounding structures and improvements, and shall discharge those liabilities pursuant to the established Kaer Magan custom of 'You-Break-It, You-Buy-It.' Such reimbursement shall constitute consideration for the transfer of the affected properties into Mammon's possession, with compensation payable to surviving owners or their lawful heirs. The Caulborn vault, Seal, and enclosing structure at the bottom of this shaft, having no tenants, agents, or surviving owners, shall be included in this claim, and form the boundary of the claim."
+"In furtherance of this claim, Mammon hereby assumes the outstanding property liabilities arising from Geryon's destruction of the surrounding structures and improvements, and shall discharge those liabilities pursuant to the established Kaer Magan custom of 'You-Break-It, You-Buy-It.' Such reimbursement shall constitute consideration for the transfer of the affected properties into Mammon's possession, with compensation payable to surviving owners or their lawful heirs. The Caulborn vault, Seal, and enclosing structure at the bottom of this shaft, shall be included in this claim, and form the boundary of the claim."
 
 The dwarves were dying of laughter. A few smiles appeared on the faces of big "A"'s own bodyguards. The townsfolk, who had been scared out of their wits, finally started to loosen up. They finally realized they weren't about to die.
 
@@ -144,7 +150,23 @@ The entire city paused, waiting for his reaction.
 
 But the big "A" merely turned, his giant black cloak swinging in the air. Voop. He left. The parchment fell from his hands, and landed harmlessly on the ground where it burned into a poof of ash.
 
-There arose a round of applause. First from the townsfolk. Then from the dwarves. The angels, even a few of the big "A"'s own people started clapping.
+Gate continued.
+
+"Will the owners, heirs, or interested parties concerning the Broken Monastery and the Temple of the Seal, please step forward? ... Anyone? ... No monk? ... No master? ... Not even... a groundskeeper?"
+
+There was silence.
+
+"Very well. I shall offer one copper piece for this property."
+
+He laid a penny on the ground.
+
+"Anyone claiming this penny should consider themselves compensated for this ruin. Now, if you'll excuse me, I have cleaning to do."
+
+The audience stood, stunned in disbelief.
+
+There arose a round of applause. First from the townsfolk. Then from the dwarves. The angels, even a few of the big "A"'s own people started clapping. For generations, the Broken Monastery and the Brothers of the Seal had been a dark chapter in the history of Oriat. With one sweep of the pen, Gate had claimed the entire problem. And said he'd provide the entire solution.
+
+Nobody claimed the penny.
 
 I looked over at Deadline. He was searching his pack for his journal, and for the first time in his life, he couldn't find it. That grown man cried. At least for a moment.
 
@@ -160,9 +182,7 @@ The two books in Gate and Wings' hands also looked _very_ familiar. I nudged Dea
 
 Deadline marched right up to Wings and held out his hand. Wings smiled, said "thank you" with a smirk, and handed him his journal. She took the other journal from Gate, and vooped away. Deadline got confirmation a few minutes later that his editor had gotten his back too.
 
-Gate turned to the crowd. "All affected property owners or their heirs please step forward for compensation. Please have your deeds or other proof of ownership in hand. Thank you."
-
-After he made all the contacts he needed to secure the purchase of the ruins Gate turned and approached me. "Well, you mentioned your tent had thin walls. How would you like to relocate? Your divination skills are quite... _profitable_. And I can't envision a more secure place. I'm moving here myself. There's a lot of work to secure the shaft and build out the bank. I could use a partner, and a tenant while I do the build-out. I can put you right... there, under the archway made by that coil."
+Gate turned and approached me. "Well, you mentioned your tent had thin walls. How would you like to relocate? Your divination skills are quite... _profitable_. And I can't envision a more secure place. I'm moving here myself. There's a lot of work to secure the shaft and build out the bank. I could use a partner, and a tenant while I do the build-out. I can put you right... there, under the archway made by that coil."
 
 I told him I'd think about it.
 

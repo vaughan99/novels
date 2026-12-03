@@ -16,9 +16,9 @@ Rezzen didn't have a beard. To date, he's my favorite dwarf. If duergar count as
 
 Rezzen sat down. He got straight to business. "Geryon."
 
-Jackpot. "Greenhalo said that?"
+Haha, jackpot honeydew! "Greenhalo said that?"
 
-"Yes, she envisioned the symbol from the description. The snake emblem belonged to Geryon. An ancient symbol from five-hundred years ago. Only ten were made."
+"Yes, she envisioned the symbol from the description. The snake emblem belonged to Geryon. An ancient symbol from five hundred years ago. Only ten were made."
 
 More infernals. You see, Geryon was an Asura Rana who sold out his own people to become the Devil of Secrets. But not just any secrets. Forbidden, ruinous, destroying secrets. The kind of secrets that ruin people's afternoons... for the rest of their short miserable lives.
 
@@ -40,7 +40,7 @@ A mysterious key to some unknown door, assigned by Droskar to pick up that was o
 
 Torag's Vault... assigned by Droskar to Rezzen.
 
-The Seal at the center of the Brothers of the Seal where a guy named Ysyyr was assassinated by the same Droskar assassins.
+The Seal at the center of the Temple of the Seal where a guy named Ysyyr was assassinated by the same Droskar assassins.
 
 That's when it hit me. Droskar wants to open vaults to steal things and Geryon wants to open vaults for their secrets. If Geryon wanted a way to keep his hands clean, he'd hire Droskar to do his dirty work.
 
@@ -70,17 +70,17 @@ What's the name of the land? Numb-eria? Noomteria? I forget. It's a land of walk
 
 Geryon said it wasn't really a key to a normal lock. It was some kind of light refraction transposidexing... oh I forget. The vault it opens? A simple door to some strange room where creatures from another world or plane did weird experiments on mortals. The contents of the room really weren't important.
 
-Well, I should say... they were important enough not to throw away the key, honeydew. We noted that in its own ledger, and saved that for another day. That had nothing to do with the Great Seal. It just verified that Geryon was after vault-opening things.
+Well, I should say... they were important enough not to throw away the key, honeydew. We noted that in its own ledger, and saved that for another day. That had nothing to do with the Seal. It just verified that Geryon was after vault-opening things.
 
 Finally, the thread led back to Geryon's notes. Again, through Mr. Dragon-Food's eyes. And there it was. 
 
 Now settle in honeydew, because this is going to take three melons and half of Quill's sand-glass to explain.
 
-There are some people who are insane. There are some people that want the world to end. And Ysyyr put them all to shame. And he was good at hiding it too. You see, he was a studier of the Great Beyond. And he had been studying the Great Seal for a _very_ long time. And he became convinced that his ancestors didn't create the Seal for just any reason, or even to be part of Tar-Baphon's prison for that matter. They created the Seal to hide a vault.
+There are some people who are insane. There are some people that want the world to end. And Ysyyr put them all to shame. And he was good at hiding it too. You see, he was a studier of the Great Beyond. And he had been studying the Seal for a _very_ long time. And he became convinced that his ancestors didn't create the Seal for just any reason, or even to be part of Tar-Baphon's prison for that matter. They created the Seal to hide a vault.
 
 He was studying the records from the Caulborn libraries one day, and he happened upon a book of Seal lore, hidden behind some other books. Looked like it hadn't been touched in millennia. It took him five years to figure out how to open the magically locked book. In it, he found supposed secrets of the royal family.
 
-Now, it mentioned a vault behind the Seal, mentioned in only one other account. It went on and on about how dangerous the contents were. And that the contents were something called "Fezzark". Which, according to ten other accounts in the library, was a recipe for goat's head stuffed with radishes, yazanka weed, and other herbs and spices. It was served at royal functions. It also said that the contents of the vault were so dangerous, it should _never_ be opened. _Ever_.
+Now, it mentioned a vault behind the Seal, mentioned in only one other account. It went on and on about how dangerous the contents were. And that the contents were something called "Fezzark". Which, according to ten other accounts in the library, was a recipe for goat's head stuffed with radishes, yozanka weed, and other herbs and spices. It was served at royal functions. It also said that the contents of the vault were so dangerous, it should _never_ be opened. _Ever_.
 
 How could a goat's head dish be so dangerous?
 
@@ -112,17 +112,13 @@ The _Feznark_ lay behind that Seal. Or so Ysyyr's notes had convinced us. And Ge
 
 Did I mention that I always wanted to meet a god? If I could have, I would have marched straight into Stygia and told that devil the _what for_. I mean really, what the hell? Sorry, bad pun.
 
-But this all came full circle to something we already knew. We needed Rezzen to get down there. The road was treacherous. There were probably still agents of Geryon, Whispering Way, or worse in the vicinity.
+But this all came full circle to something we already knew. We needed Rezzen to get down there into the Temple of the Seal. First he had to find a way in. The main passageway from The Broken Monastery was impassible. Once he found it, who knows what Ysyyr, Geryon, the Brothers, or the Whispering Way left behind.
 
-But first he had to find a way in. It wasn't like there was an advertisement for brazen adventurers to come take a look at the ruin of the Temple of the Seal in the Undercity.
+It took a week to get our next lead. What Shoes found out knocked my socks off. Figuratively. I mean, you see these toes? You probably wish I did wear socks.
 
-It took a week to get our next lead.
+One particular beggar had a deal worked out with the Duskwardens to funnel shipments of food into the little crevices that led to the Undercity for the Brothers who used to live down there. Nothing worth noticing, really. A few loaves of bread. A basket of cabbage. Carried down there once a week and left. What did the beggar get in return? None of my concern. But... after the Brothers and Ysyyr died, the beggar had no reason to keep the location secret anymore. Shoes snuck down there, and saw Ysyyr.
 
-Now these _Brothers of the Seal_ were dead. Shoes found that out pretty quick. But something stirred down near the temple, honeydew, and what Shoes found out knocked my socks off. Figuratively.
-
-You see, the beggars of Kaer Maga had a deal worked out with the Duskwardens to funnel shipments of food into the little crevices that led to the Undercity for the Brothers who used to live down there. Nothing worth noticing, really. A few loaves of bread. A basket of cabbage. Carried down there once a week and left. What did the beggars get in return? None of my concern. But... after the Brothers and Ysyyr died, the beggars had no reason to keep the location secret anymore. Shoes snuck down there, and saw Ysyyr.
-
-Ysyyr's ghost, that is. And followed him for a bit. To the edge of the Seal Temple.
+Ysyyr's ghost, that is. And followed him for a bit. To the edge of the Temple of the Seal.
 
 Did I mention that I like this kid?
 

@@ -32,11 +32,13 @@ Quill's eyes grew wide as he scratched it on the page.
 
 Rezzen looked me in the eye for a cold moment. "I'm looking for someone named Ysyyr, and the Brothers of the Seal."
 
-I heard the Brothers were dead. They apparently kept bickering a mile below Kaer Maga over a Seal. Open the Seal. Don't open the Seal. Pick one? The Whispering Way picked for them, killed them all, and destroyed their Seal. So that just left the Brothers with fighting over a place in line to see Pharasma.
+I heard the Brothers were finally dead. I didn't live here in Oriat at the time, so all I knew was from rumors. They warred above ground near their hangout... The Broken Monastery. Gods know, 'cause they broke it. Over and over. They kept bickering about the fate of a Seal a mile below the monastery. Open the Seal. Don't open the Seal. Pick one? The way I heard it, the Whispering Way picked for them, killed them all, collapsed the main passageway down into the undercity, and destroyed their _precious_ Seal. So that just left the Brothers with fighting over a place in line to see Pharasma.
 
 As for Ysyyr, I had no idea who that was.
 
-I frowned.
+I frowned. "Have you been to the Broken Monastery, in Oriat?"
+
+His eyes flexed their muscles. You heard me. The guy has strong eyes. "Nothing but ghouls and zombies. Correction. Nothing but formerly undead bodies. Tunnel to the undercity, destroyed."
 
 "Do you have anything of Ysyyr? Not sure how much I can tell you if I'm doing this reading cold."
 
@@ -96,13 +98,13 @@ Damn.
 
 I looked at him again. His robes had a spot of blood. Haha.
 
-"That spot of blood. You beat someone to a bloody pulp. Who was it?"
+"That spot of blood. You beat someone to a bloody pulp. Tell me that's not from one of the former Brothers..."
 
 He didn't even look down. "Assassins of Droskar. They didn't take kindly to me leaving his employ."
 
 "Your former buddies?"
 
-"They were _not_ my friends. After a brief interrogation, they said their orders were to kill a Caulborn named Ysyyr in the temple of the Brothers of the Seal, then kill some gnome, then kill me. They were successful in their first two missions. They did not survive the interrogation."
+"They were _not_ my friends. After a brief interrogation, they said their orders were to kill a Caulborn named Ysyyr in the Temple of the Seal in the undercity, then kill some gnome, then kill me. They were successful in their first two missions. They did not survive the interrogation."
 
 "Did you happen to save anything of _theirs_?"
 
@@ -122,9 +124,7 @@ How do I come up with a price for a duergar monk of Magrim who used to be a duer
 
 "Unless your vision proves that I need it."
 
-Ooooh, I love gambles, honeydew.
-
-"Done."
+Ooooh, I love gambles, honeydew. "Done."
 
 So now you know what comes next. The wood basin, the inevitable bickering, yadda yadda. But.
 
@@ -200,7 +200,7 @@ He looked at me shyly. Yeah, I know what you did. Takes balls kid, real balls.
 
 Shoes placed the basket near my chair, and asked if there was anything else. There's always something else.
 
-"I need you to ask the beggars about the Brothers of the Seal. Quietly. Say that you're trying to settle a bet to see if any are still alive. Do _not_ mention the name Ysyyr. Not yet."
+"I need you to ask the beggars about any other passageways to the part of the undercity of Oriat, specifically the Temple of the Seal. Quietly. Say that you're trying to settle a bet."
 
 He nodded and left.
 
