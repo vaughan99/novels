@@ -127,7 +127,7 @@ Diddi's holdings sit in a locked alcove next to a small portion of Gate's platin
 
 Quill, once per month, demands an accounting update to balance his chicken ledger with the Sub-Manager of Avian Disposable Assets. It's considered one of his most important business meetings.
 
-Gate's platinum reserves in the adjoining alcove amount to approximately 10,000 gp of value. Any cost associated with cleaning chicken manure that accidentally falls on the platinum bars will come out of Diddi's profits.
+Gate's platinum reserves in the adjoining alcove amount to approximately 30,000 gp of value. Any cost associated with cleaning chicken manure that accidentally falls on the platinum bars will come out of Diddi's profits.
 
 #### Minor Characters
 
@@ -153,7 +153,7 @@ Knuckles proposed that the gladiators become civic organizers for local justice.
 
 Fixer was assigned Diddi's neighborhood in Oriat.
 
-The Abiding Vigilante characters should be built as equal parts gladiator, game masters, and Abadarian inquisitors. They tend to be very good at diplomacy, sensing motives, investigation, local cultural knowledge, chasing, and running games of all kinds. To that end, they are trained in devising games that provide the parties involved with no advantage due to their race, profession, or life status (living or undead). Two grandmothers with equal strength might be encouraged to settle their differences with a public fist-fight. An orc and a gnome might settle their differences with guessing the weight of a barrel of ale. Two vampires might get into a public drinking game. Each time, the Abiding Vigilantes make it a public event, and betting is thoroughly encouraged, but the Vigilantes require that they do not take sides. They do, however, take their 10% rake of the betting pool to fund their activies.
+The Abiding Vigilante characters should be built as equal parts gladiator, game masters, and Abadarian inquisitors. They tend to be very good at diplomacy, sensing motives, investigation, local cultural knowledge, chasing, and running games of all kinds. To that end, they are trained in devising games that provide the parties involved with no advantage due to their race, profession, or life status (living or undead). Each time, the Abiding Vigilantes make it a public event, and betting is thoroughly encouraged, but the Vigilantes require that they do not take sides. They do, however, take their 10% rake of the betting pool to fund their activies.
 
 If there's a crime where their help is requested, they organize posses. These look like wild hunts through the streets, with a myriad of various races and creatures, depending on the neighborhood. You might one night see a vampire, a werewolf, three pixies, and a horde of intelligent giant ants chasing down a murder suspect, all led by an Abiding Vigilante. Free of charge.
 
@@ -197,7 +197,7 @@ A newcomer to Oriat stumbles upon a spectacle involving a barrel, 5 humans chugg
 
 "Did I just see you put down a bet?"
 
-"Yep! Thirty silver on the lanky vampire... the other one doesn't look like he can hold his blood liquor."
+"Yep! Thirty silver on the chunky vampire... the lanky one doesn't look like he can hold his blood liquor."
 
 ***
 
@@ -227,11 +227,11 @@ An orc weaponsmith and a gnomish armorer get into an argument over an iron shipm
 
 "I no milk-drinker."
 
-"He can't... huh... continue... huh... Fixer! The gee ... uh... is gone from... huh... huh... his whilakers."
+"Down the hatch! Woo! ... He can't... huh... continue... huh... Fixer?! The gee ... uh... is gone from... huh... huh... his whilakers."
 
 "I... MMMM... URGGH... NO... MILK... DRINKER."
 
-"Then eat your hot sauce."
+"Then eat your hot sauce. The gnome ate his."
 
 "... ... Mmmmm... Fine... gimme da milk."
 
