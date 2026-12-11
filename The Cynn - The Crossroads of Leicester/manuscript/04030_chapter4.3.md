@@ -131,7 +131,7 @@ Huginn: "That doesn't mean I literally stole Shadow-Wife's body to play jokes on
 
 Muninn: "Ah, but it's like you."
 
-Huginn: "I suppose you think I stole the ferryman's body too."
+Huginn: "I suppose you think I stole the carter's body too."
 
 Muninn: "No. The children might reasonably suspect that I was the carter."
 
@@ -545,7 +545,7 @@ The powrie-spirit spun on his heel and let out a scream of slicked hate and curi
 
 Nets flew from the darkness, tangling the redcap where he stood. Thick loops of rope, woven through with deathcap mushrooms, wrapped around his limbs. He struggled and bit, thrashed and twisted, but the cords held fast.
 
-His knife was a silver and iron blade with a strange forked handle fell from his hand into the dirt.
+His silver and iron knife with a strange forked handle fell from his hand into the dirt.
 
 He fought and screamed against the bindings:
 
@@ -688,7 +688,7 @@ Seal this ground. I am your humble servant.
 
 _("Christ on the Cross, be to me a shield, stand before me. Christ on the Cross, be to me a fire, guard me in the night. From the Spotted King in the wood, From the spirit children who trap souls, By the blood of the Lamb, and by the root of the tree, Seal this ground. I am your humble servant.")_
 
-She crossed herself, but her fingers traced the sign not just in the air, but toward the four corners of the sleeping hole, as if pinning the walls to the ground. She prayed for a barrier. She prayed for the Church’s stone to be as hard as the forest’s wood, and for the "God of the Bells" to be louder than the giggles in the dark.
+She crossed herself, but her fingers traced the sign not just in the air, but toward the four corners of the sleeping hole, as if pinning the walls to the ground. She prayed for a barrier. She prayed for the Church’s stone to be as hard as the forest’s wood, and for the "_God of the Bells_" to be louder than the giggles in the dark.
 
 She paused, her breath hitching in the silence of the hut. She remembered the priests’ teachings: some prayers ended in _Amen_, and some did not. She didn't want to offend God... not now, not in her moment of greatest need. She needed the seal to be perfect.
 
