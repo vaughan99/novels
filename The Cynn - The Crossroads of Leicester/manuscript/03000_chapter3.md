@@ -130,7 +130,7 @@ Communion was distributed. While most received it kneeling and crossing themselv
 
 Elswyth followed the direction of Grinjaw’s finger. She recognized the man beneath the green and red cloak as well. His beard had gone to salt, his hair had grown longer, and the road had carved deeper lines into his face.
 
-_Father Cynewulf? You’re supposed to be... dead..._
+She spoke under her breath. "_Father Cynewulf? You’re supposed to be... dead..._"
 
 More troubling was the way Grinjaw watched him.
 
