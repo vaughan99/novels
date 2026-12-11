@@ -159,7 +159,7 @@ Osric and Ealhild represent this at the household level. Both live within a Chri
 
 Ealhild’s traditions are rooted in the hearth: healing, protection, fertility, ancestry, and the proper ordering of the home. Her barrow-stone at the threshold reflects a worldview in which boundaries matter and household continuity matters. She does not experience these practices as an alternative religion. They are inherited knowledge about how a home should be maintained.
 
-The nisse illustrates how such blending often happens: not through abstract theology, but through ordinary acts of stewardship, memory, and obligation.
+The húsvættr illustrates how such blending often happens: not through abstract theology, but through ordinary acts of stewardship, memory, and obligation.
 
 Elswyth lives between worlds differently. She learns prayers from priests and uncanny rhymes from a redcap. A Christian lorica and the battle-verses of Monanleoht both become part of the same mind. Neither influence erases the other.
 

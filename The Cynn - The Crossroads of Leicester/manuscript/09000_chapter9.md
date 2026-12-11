@@ -1,22 +1,16 @@
 # Chapter Nine: Monanleoht, The Battle-Dancer
 
-Elswyth recognized the silver fur of the prized marten peeking at her from inside the scabbard's throat. She felt reassured that the blade was hers.
-
-And yet, she also recognized the handle. The one the _giggling children_ stole. The one from the redcap's blade.
-
-She shivered.
-
-But she knew...
-
-_Time was short_.
+Elswyth knew that _time was short_.
 
 She grabbed the hilt of *Monanleoht* and drew.
+
+The blade itself looked like a ray of moonlight that bent and swayed like it was caught in mid-dance. The swerving edge was sharp, and the blade tapered to a point like the glint of moonlight caught in Fussleton's eye.
 
 There was a whisper in her ear. It was the soft, familiar voice of Fussleton, _before_ the redcap's insanity took hold.
 
 "Speak the words: ᚹᛖ ᛫ ᚷᚪᛗᛖᚾᛁᚪᚦ ᛫ ᚩᚾ ᛫ ᛚᛖᚩᚦᛖ (_We play in song_)"
 
-"AHHH!" Elswyth yelled as she dropped the blade instinctively. It clanged on the ground, bouncing twice as it settled onto a broken tile. It laid there, a hint of light reflecting off the blade.
+"AHHH!" Elswyth yelled as she dropped the blade instinctively. It clanged on the ground, bouncing twice as it settled onto a broken tile. It lay there, a hint of light reflecting off the blade.
 
 "Vile creature," she whispered at the blade. "Where are you?"
 
@@ -30,7 +24,9 @@ The first of the wolf-men had reached level ground. He saw her and immediately c
 
 She could run, but then Osric's wolf-men would find her. And if she stayed and didn't fight the Ulfhednar, she'd die anyway.
 
-Elswyth reached down, her hand finding the antler handle of the blade. Elswyth closed her eyes.
+Elswyth reached down, her hand finding the blood-night handle of the blade.
+
+She closed her eyes.
 
 She whispered the words.
 
@@ -77,7 +73,7 @@ Elswyth drew a long breath.
 
 "ᚹᛖ ᛫ ᚷᚪᛗᛖᚾᛁᚪᚦ ᛫ ᚩᚾ ᛫ ᛒᛚᚩᛞᛖ"
 
-In the misty reflection of *Monanleoht's* steel, the monster's eyes emerged from the flat of the blade.
+In the misty reflection of *Monanleoht's* curved steel, the monster's eyes emerged.
 
 "Now listen here, you FOUL... WRETCH of a..."
 
@@ -95,9 +91,9 @@ The redcap resumed his commanding, authoritative tone.
 
 "Now, LISTEN UP! Pay... attention," it hissed.  "I have no patience, Meadow-bud, so I will only say each phrase ONCE. You MUST repeat them on the flea's leg. You'll find you know the words, you just haven't... danced the language... hee hee hee! Mind the broken tiles too, don't want to trip over your own roots. And don't worry... I'm a fabulous dancing partner!"
 
-Those last words came just before the dance was to begin. The eyes of the redcap veered towards the approaching first Viking. The Vikings were descending the mound of rubble one at a time, and the first had reached the archway into the frigidarium.
+Those last words came just before the dance was to begin. The eyes of the redcap veered towards the approaching first Viking. The Vikings were descending the mound of rubble one at a time, and the first had crossed the archway into the frigidarium.
 
-A strange warmth flooded her limbs. Not the warmth of a hearth or summer sun, but something sly and invasive, creeping through her blood like roots beneath soil.
+A strange warmth flooded her limbs, originating from the moon pearls in the handle. Not the warmth of a hearth or summer sun, but something sly and invasive, creeping through her blood like roots beneath soil.
 
 The world lost its proper proportions.
 
@@ -254,7 +250,7 @@ Miss the belly, cup the meat!
 Lean it back on your heel feet!"
 ```
 
-The hand-axe whistled toward her midsection, a heavy, cleaving arc meant to open her up. Instead of raising Monanleoht to block, Elswyth simply hollowed her core. She cupped her hands over her stomach to pull her flesh away from the steel, her voice carrying the redcap's rhythm, as the axe shaved the air inches from her shirt.
+The hand-axe whistled toward her midsection, a heavy, cleaving arc meant to open her up. Instead of raising Monanleoht to block, Elswyth simply hollowed her core. She cupped her hands over her stomach to pull her flesh away from the steel, her voice carrying the redcap's rhythm, as the axe shaved the air inches from her soot-stained apron.
 
 Realizing his caution was getting him mocked, the seasoned Ulfhednar went full on attack. He abandoned his patient defense, unleashing a measured, blinding storm of steel and seasoned shield-craft. Every strike was dodged. As the hand-axe hacked left in a brutal opening strike, the iron in her mind buzzed a split second before the steel arrived, forcing her to duck her head.
 
@@ -295,14 +291,16 @@ Plunge the iron through the shoe,
 Pin him down and drive it through.
 ```
 
-With a single, explosive downward plunge, Elswyth drove Monanleoht straight through the top of his planted foot, burying the silver steel deep into the earth beneath him. The Ulfhednar shrieked, pinned like a beetle to a forest floor. Elswyth tugged at the hilt, but the steel was wedged fast in the clay. She lacked the raw muscle to wrench the weapon free. Her hands snapped away from the leather handle, but the weapon did not go silent. Even disconnected from her flesh, the blade whispered its next dark instruction, offering a cruel solution to her lack of strength:
+With a single, explosive downward plunge, Elswyth drove Monanleoht straight through the top of his planted foot, burying the silver steel deep into the earth beneath him. The Ulfhednar shrieked, pinned like a beetle to a forest floor. Elswyth tugged at the hilt, but the steel was wedged fast in the clay. She lacked the raw muscle to wrench the weapon free. Her hands snapped away from the handle.
+
+With her hands separated from the blade, she felt the fly agaric poison start to take control. She swayed as her senses flooded with visions and colors. But the weapon did not go silent. Even disconnected from her flesh, the blade whispered its next dark instruction, offering a cruel solution to her predicament:
 
 ```
 Pull the wolf down by the snout,
 Put his heavy vision out.
 ```
 
-Instantly catching the rhythm, Elswyth lunged upward. She grabbed the thick fur of the wolf headdress draping over his spangenhelm and dragged the heavy pelt over his face, blinding him in darkness beneath the coarse gray hide. Even blinded, the veteran's professional discipline held. He unleashed a fierce, sweeping horizontal swing with his hand-axe to carve out a protective circle of space. The blade screamed into her mind to dodge the blind steel:
+Instantly catching the rhythm, Elswyth lunged upward with her hands. She felt the thick fur of the wolf headdress draping over his spangenhelm and dragged the heavy pelt over his face, blinding him in darkness beneath the coarse gray hide. Even blinded, the veteran's professional discipline held. He unleashed a fierce, sweeping horizontal swing with his hand-axe to carve out a protective circle of space. The blade screamed into her mind to dodge the blind steel:
 
 ```
 Blind man swings a wide design,
@@ -316,14 +314,14 @@ Step right now, and coil the spring,
 Drop the knee of castled king!
 ```
 
-Elswyth dropped low beneath his shield-line. Raising her boot, she delivered a brutal, snapping kick straight into the side of his exposed knee. The joint buckled with a sickening crunch. With one foot pinned immovably by Monanleoht and his other knee compromised, the veteran's balance vanished. His structure collapsed, and he crashed heavily onto the broken tile, the sound of his gear echoing off the marble. The leverage of his falling weight wrenched his pinned foot upward against the seax, breaking the clay's hold and leaving the antler handle sticking right up out of his ruined boot.
+Elswyth dropped low beneath his shield-line. By this point, to her, it looked like a giant mushroom cap. Raising her boot, she delivered a brutal, snapping kick straight into the side of his exposed knee... which to her looked like the stem of the mushroom. The joint buckled with a sickening crunch. With one foot pinned immovably by Monanleoht and his other knee compromised, the veteran's balance vanished. His structure collapsed, and he crashed heavily onto the broken tile, the sound of his gear echoing off the marble. The leverage of his falling weight wrenched his pinned foot upward against the seax, breaking the clay's hold and leaving the antler handle sticking right up out of his ruined boot.
 
 ```
 Take iron from the leather,
 End the wolf altogether.
 ```
 
-Elswyth stepped forward, re-engaging her grip on the hilt. She smoothly pulled the blade free. His legs were before her, unguarded, as he tried to drag himself to safety. But the rhyme was merciless:
+Elswyth stepped forward, re-engaging her grip on the hilt. Her senses immediately responded, treating the fly agaric poison as a friend and not a nuisance. She smoothly pulled the blade free. His legs were before her, unguarded, as he tried to drag himself to safety. But the rhyme was merciless:
 
 ```
 Stab the pillar, slice the vein,
@@ -453,13 +451,13 @@ Elswyth put Monanleoht back in its cage, the pommel's lock silencing the gnome.
 
 The moment the blade was secure, the world around her started to teeter. Objects started to stare back at her. The sound of her breath was like the sound of fifty children laughing and crying at the same time.
 
-With the redcap no longer there to guide her senses, she descended into madness.
+With the redcap no longer there to guide her senses and control the poison, she descended into madness.
 
 Every drop of water dripping from the ceiling hung impossibly in the air before crashing onto the tile with the roar of a collapsing tower.
 
 She fell to her knees.
 
-Every tile smiled at her.
+Every tile smiled at her with broken teeth.
 
 She reached down to cover one face with her hand. The pale crescents of her fingernails gleamed like tiny moons, each fixed in its own silent grin.
 

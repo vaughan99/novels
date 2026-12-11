@@ -34,6 +34,8 @@ When Diddi inherited Mop's familiarship, she immediately released him.
 
 Free to go anywhere, he decided to stay in Diddi's shop because while he could cause more chaos on his own, he wouldn't be able to be paid for performing his preferred forms of chaos. With Diddi, he trades a modest amount of work for license to pitch his own business (which he often finds successful) to potential customers, and have regular access to gore _legitimately_.
 
+Diddi's entrails, should they become detached or cut in the process of divination, could cause the creation of a Diddi clone, given enough time. So while eating pink flesh nuggets that fall from the basin may seem like a gross little habit, it's actually in invaluable service.
+
 The slate of services Mop offers are just the tip of the iceberg. The GM is encouraged to think of highly specific services (at uniquely specific prices) for Mop that don't appear on his slate. Such as stealing sprigs of mistletoe from druids, or spoiling a batch of ale with excrement. The wilder the better.
 
 Mop should be very explicit that he entertains the notion of any service whatsoever. Even if it sounds mundane. It's the price that might vary, and it will vary inversely to the amount of enjoyment he'll get out of it.
@@ -53,6 +55,8 @@ Quill also offers his own slate of services, but not as enthusiastically as Mop.
 He keeps a ledger for his own business separately, and he stores his wealth in a lockbox under the floorboards directly under his chair in Diddi's office. He only ever accesses the lockbox when he is certain that Mop is at the theater or is on one of his service outings.
 
 Quill has a large cushion on his chair with a folded blanket underneath. When it's time for sleep, he places the cushion on the ground, unfolds the blanket, and sleeps on top of his wealth. No exceptions.
+
+Quill has also made inquiries into the Lyceum about starting a new degree plan for infernal law and economics. He'd even be happy to teach classes. They have not said no, but they also have not given a response. Yet.
 
 ### Shoes the Runner
 
@@ -115,7 +119,9 @@ Access to the vault is through a giant twenty-foot wooden door leading from Gery
 
 Other small tunnels are actively being carved into Geryon's body in preparation for making small offices for bank managers, infernal auditors, and bank field agents. A small tunnel with ladders leads up into Geryon's head, where one can peer out through a hollowed-out pupil to see into Diddi's business, as well as the rest of Oriat.
 
-Twenty feet above the surface entry doorway (Guard Dog) in the dome is a set of four capstans suspended over the shaft. The capstans cause gigantic fans in cowlings to circulate air through the vault. Two fans blow air down into the vault, while the other two draw air from the deepest part of the vault back up through small return shafts. The dome has covered and grated openings for the air exchange. Lemures power the capstans, while an imp with a clipboard constantly monitors progress. If the lemures step off the capstan walkway, they fall to the floor a mile down. Then an imp on the bottom floor orders a cleaning crew and submits a requisition order for a new lemure.
+Twenty feet above the surface entry doorway (Guard Dog) in the dome is a set of four capstans suspended over the shaft. The capstans cause gigantic fans in cowlings to circulate air through the vault. Two fans blow air down into the vault, while the other two draw air from the deepest part of the vault back up through small return shafts. The dome has covered and grated openings for the air exchange. The grated openings should include magical wards to prevent unauthorized access through the air shafts. This includes diminutive creatures (birds, mosquitoes, etc), ethereal transport, astral projection, and gaseous forms. The head of security for the vault (see below) is responsible for ward maintenance.
+
+Lemures power the capstans, while an imp with a clipboard constantly monitors progress. If the lemures step off the capstan walkway, they fall to the floor a mile down. Then an imp on the bottom floor orders a cleaning crew and submits a requisition order for a new lemure.
 
 Once the vault is complete, Gate will employ a small army of imps and several erinyes agents to run the vault's inner workings. 
 
@@ -131,15 +137,24 @@ Gate's platinum reserves in the adjoining alcove amount to approximately 30,000 
 
 #### Minor Characters
 
-##### Flitch the Sub-Manager of Avian Disposable Assets
+##### Flitch, the Sub-Manager of Avian Disposable Assets
 
-Flitch is a senior imp. He graduated from Avernus's imp pits 223 years ago with a specialty in Live Asset Management. As such, he is well-versed in infernal standards of all-being husbandry. He currently manages chickens, but it is expected he will become the manager of all live assets once the vault is fully operational.
+Flitch is a senior imp. He graduated from Avernus's imp pits 223 years ago with a specialty in Live Asset Management. As such, he is well-versed in infernal standards of all-being husbandry. He currently manages Diddi's chickens, but it is expected he will become the manager of all live assets once the vault is fully operational.
 
 Flitch would make an excellent consultant when trying to abduct and hold creatures a party does not understand.
 
 ##### Trevayna Absolutrix
 
-Trevayna is the head erinyes in charge of the build-out of the vault. She is a senior erinyes, 746 years old, very wing-strong, and a major combat agent with a specialty in vault security. She was personally recommended by Mammon, and is on his payroll.
+Trevayna is the head erinyes in charge of the build-out of the vault. She is a senior erinyes, 746 years old, very wing-strong, highly skilled in aerial combat, and has skills associated with vault security. She was personally recommended by Mammon, and is on his payroll.
+
+Once the vault build-out is complete, she is hoping to become the vault's head of security. While she cannot cast all of the necessary wards herself, she has contracts with beings that have the necessary capabilities. She is well-versed in ward maintenance, and has enough magical capability to know when a ward has been compromised.
+
+Trevayna flaunts her use of teleportation within the shaft, refusing to help imps lift items between levels. She inherently despises and looks down upon all flightless creatures, and refuses to excuse a single imp for their load being too heavy.
+
+##### Gingnotfurka, The Manager of the Chains
+
+Gingnotfurka is a senior imp in charge of harnesses and chains. Imps who are expected to lift heavy items from the deepest parts of the vault will often have to work in teams. The entire 13th level is devoted to chain management, and she is in charge. She has chains for all kinds of lifting activities. Chain harnesses for 2-3 imps to manage smaller items. Chain webs for teams of 10 imps or more.
+
 
 ### The Church of the Abiding Vigilante
 
@@ -157,7 +172,7 @@ The Abiding Vigilante characters should be built as equal parts gladiator, game 
 
 If there's a crime where their help is requested, they organize posses. These look like wild hunts through the streets, with a myriad of various races and creatures, depending on the neighborhood. You might one night see a vampire, a werewolf, three pixies, and a horde of intelligent giant ants chasing down a murder suspect, all led by an Abiding Vigilante. Free of charge.
 
-The Church of the Abiding Vigilante members are welcome in inns across Kaer Maga, and usually never have to pay for a meal, a bath, or a common service. There is one district where they are not welcome, which is Bis. There, a single Vigilante is responsible for coordinating with the local golem police force who execute justice in their own way.
+The Church of the Abiding Vigilante members are welcome in inns across most of Kaer Maga, and usually never have to pay for a meal, a bath, or a common service. The districts of Bis and Widdershins firmly reject the Abiding Vigilantes, save for a single Vigilante who is responsible for coordinating with their respective enforcement entities (golem police force, Constabulary). The wealthiest residents of the Highside Stacks do not engage with them, but the Vigilantes do handle a small but meaningful number of disputes and crimes among the servants in the quarter. Ankar-Te especially appreciates the Vigilantes' approach to handling disputes between the living and the dead... so long as zombies get to bet too.
 
 Fixer's list of equipment should include a heavy crossbow with bolt case, two cesti (for when things get personal), leather lamellar armor, and a backpack containing numerous tools for problem resolution (peaceful and not-so-peaceful): wrapped beat-down sticks, punching gloves, chess board, decks of cards, dice, hot sauce dispensers for heat-eating contests, etc.
 
@@ -167,7 +182,7 @@ Some examples of street contests:
 
 ***
 
-Two knitting grandmothers part of a knitting circle accuse each other of stealing yarn. They carry their argument into the street. Fixer happens by. They're about to throw punches. Fixer yells "CITIZENS! STOP WHAT YOU'RE DOING AND GATHER ROUND! TIME FOR A BEAT-DOWN!" He hands them bats with a minimal amount of padding, says it will go ten rounds, and starts taking bets.
+Two knitting grandmothers part of a knitting circle accuse each other of stealing yarn. They carry their argument into the street. Fixer happens by. They're about to throw punches. Fixer yells "CITIZENS! STOP WHAT YOU'RE DOING AND GATHER ROUND! TIME FOR A BEAT-DOWN!" He hands them bats with a minimal amount of padding and starts taking bets.
 
 "IN THIS CORNER, WEARING THE GREEN AND RED DRESS, 65 YEARS YOUNG, WEIGHING IN AT 105 POUNDS... ELSA!!!!"
 
@@ -177,13 +192,15 @@ Two knitting grandmothers part of a knitting circle accuse each other of stealin
 
 "Stand aside, that one's beggin' for a beat-down!"
 
-"Yo mama!"
+"Yo mama! I'm buryin' your teeth in my garden Elsa!"
+
+"Yeah? I hope they gnaw your tomato vines' roots, Francis. Now come get them!"
 
 ***
 
 Two vampires get into an argument about an insult about one's patron vampire. Someone chases down Fixer to come quick before the vampires start a blood war over a simple insult. Fixer organizes a drinking contest... several humans are picked to get pass-out drunk, and the two vampires must drink their blood (from vials) until one passes out. The other is the winner.
 
-A newcomer to Oriat stumbles upon a spectacle involving a barrel, 5 humans chugging ale, and two waiting vampires. He talks to a rowdy citizen yelling.
+A newcomer to Oriat stumbles upon a spectacle involving a barrel, 5 humans chugging ale, and two waiting vampires, each flexing for the crowd and smiling. He talks to a rowdy citizen yelling.
 
 "DRINK! DRINK! DRINK!"
 
@@ -342,16 +359,18 @@ Urn is a young monk who has a professional relationship with Diddi. He is often 
 
 The Silent Partner is an established money-lending institution already operating in Oriat. However, Angston the Lender is secretly a Mammonite whose prayers were originally purchased by another devil of Mammon. Angston has been benefitting from _his_ silent partner for years, with the long-term payment being his soul. The other devil provided seed money, leads, and advice.
 
-Once Gate established the footprint of The Bank of Mammon, one of the next things he did was to purchase Angston's soul from the other devil. Gate paid a visit to Angston and "informed him" that his handler is now just down the street. Gate expects Angston to continue as before, but now expects a cut, in exchange for muscle (Wings) should his business be threatened. It is expected that Angston shall take riskier clients that the Bank of Mammon might forward to him _unofficially_.
+Once Gate established the footprint of The Bank of Mammon, one of the next things he did was to purchase Angston's soul from the other devil. Gate paid a visit to Angston and "informed him" that his handler is now just down the street. Gate expects Angston to continue as before, but now expects a cut, in exchange for muscle (Slicker) should his business be threatened. It is expected that Angston shall take riskier clients that the Bank of Mammon might forward to him _unofficially_.
 
 Angston has mixed feelings on the matter.
 
 
 ### The Polyfuntankerous Puppet
 
-This is an open-air comedy club and theater in Oriat put on by a clan of gnomes named The Polyfuns. The theater rarely puts on the same show two days in a row, and are noted for their dry wit, modern themes, and running commentary on Kaer Maga itself.
+This is an open-air comedy club and theater in Oriat put on by a clan of gnomes named The Polyfuns. The theater rarely puts on the same show two days in a row. The Polyfuns' shows are noted for their dry wit, modern themes, and running commentary on Kaer Maga itself.
 
-Each show begins with a 15-minute mono or duo-logue with Pluup, the namesake Polyfuntankerous Puppet of the theater. Occasionally, an honored performer from the Lyceum or a guest from the crowd may join Pluup up on stage, usually to be roasted.
+The sign in front of the theater shows a giant gnome puppet standing on Golarion as though it was a ball he is balancing on. A set of strings painted above him keeps him from falling completely on his face.
+
+Each show begins with a 15-minute monologue with Pluup, the namesake Polyfuntankerous Puppet of the theater. Occasionally, an honored performer from the Lyceum or a guest from the crowd may join Pluup up on stage, sometimes to be interviewed, but usually to be roasted.
 
 The theater then puts on the main show, which is usually a play or musical. The Polyfuns are experts in alchemical practical effects, puppetry, and illusions.
 
@@ -381,7 +400,7 @@ These are doll makers and outfitters, staffed by the rest of the Polyfun clan (c
 
 ##### Glufesto
 
-Glufesto is the only other employee of The Polyfuntankerous Puppet. He is a two-headed ettin giant who carries a barrel of ale on his back and a giant belt with various snacks that appeal to the wide range of clientele that visit the theater. One head takes orders while the other dispenses food and drink.
+Glufesto is the only other employee of The Polyfuntankerous Puppet. He is a two-headed ettin giant who carries a barrel of ale on his back and a giant belt with various snacks that appeal to the wide range of clientele that visit the theater. During the show, he can be found circulating with concessions. He operates a concession shack before the show starts where he keeps his items in bulk. One head takes orders while the other dispenses food and drink.
 
 ---
 

@@ -204,9 +204,32 @@ The next day, Ealhild reviewed the night's work. The coal lines and leveling sti
 
 Smiling, Ealhild finally knew her thief, and she was relieved. It was a _tomte_, or what most folk in the Danelaw called a _nisse_.
 
-A _nisse_ was a spirit who came forth from the barrows, and guarded the land and the hearth. To them, the land, the livestock, the farm, were their property and theirs to defend against outsiders. The family was under their protection. They were nervous things generally, and this _nisse_ was sensing a terrible winter was coming.
+---
 
-A _nisse_ would usually have a favorite animal, often a horse, that it protected more than the others on a farmstead. The stolen grain was being fed to fatten the horse and cows for the winter. The _nisse_ had probably recognized it as the beast that bore her and the barrow-stone away to the new land.
+Muninn: "Stop calling her a _nisse_, or even a _tomte_."
+
+Huginn: "It's what they would call her today."
+
+Muninn: "These were Swedes who spoke Old East Norse. They called her a 'húsvættr'."
+
+Huginn: "Fine, but the children can't pronounce 'húsvættr'."
+
+Muninn: "Nevermind that she was actually a ..."
+
+Huginn: "Don't say it."
+
+Muninn: "'Ættardís'"
+
+Huginn: "You're giving things away!"
+
+Muninn: "Don't worry. If they can't pronounce it, they certainly won't know what it means."
+
+---
+
+
+A _húsvættr_ was a spirit who guarded the land and the hearth. To them, the land, the livestock, the farm, were their property and theirs to defend against outsiders. The family was under their protection. They were nervous things generally, and this _húsvættr_ was sensing a terrible winter was coming.
+
+A _húsvættr_ would usually have a favorite animal, often a horse, that it protected more than the others on a farmstead. The stolen grain was being fed to fatten the horse and cows for the winter. The _húsvættr_ had probably recognized it as the beast that bore her and the barrow-stone away to the new land.
 
 She hatched a plan for that night, but first, there was dinner to be made. The first of the true frigid air hit for the winter, a cold howling javelin in the air to her skin.
 
@@ -216,7 +239,7 @@ She prepared a full meal fit for the first _true_ winter night: mutton on the bo
 
 The children were sent to bed, stomachs filled and laughter spent. The wind was truly howling now, like the Wild Hunt was at their doorstep. But they had seen winter before, and these wolves lost most of their bite under the children's blankets.
 
-Ealhild now set about soothing the _nisse_. Osric begged for her to come to bed, but she was adamant. "The spirit visiting the larder needs his first-winter meal too. Rye bread, and an eye of porkbelly. Please fetch me the family bowl. We must teach this spirit to work with us and trust us. It's unfamiliar to these lands, as I once was, and must understand that we can provide for all on our land."
+Ealhild now set about soothing the _húsvættr_. Osric begged for her to come to bed, but she was adamant. "The spirit visiting the larder needs his first-winter meal too. Rye bread, and an eye of porkbelly. Please fetch me the family bowl. We must teach this spirit to work with us and trust us. It's unfamiliar to these lands, as I once was, and must understand that we can provide for all on our land."
 
 Osric dutifully obeyed, but his wife's offering seemed... different... from what _his_ mother taught. "A larder elf," she would say, "is spelled by the lovely sweetness. Give him your honey, your sweetened cream, your fruited syrup, and know he will stumble drunk back behind the walls, sleeping for moons. He would've spoiled the cream anyway, given the chance. It's a sacrifice, yes, but well worth preventing the mischief that would otherwise follow."
 
@@ -224,7 +247,7 @@ Ealhild took the offering and set it on the transition stone. She retreated in q
 
 Osric stayed up, worried about what he had just seen. He had never had reason to question Ealhild's choices before, which made this confusion all the more agonizing.
 
-_This 'nisse', it must be like one of our larder-elves. These are Anglian lands, and the spirits of the soil hold the gate here. This foreign creature must bend to the custom of the valley, surely? But what if she's right? If her offering is true, then the spirit should be appeased. But... what if the spirit is a larder-elf? This offering would just encourage it. It wouldn't suffer the honey-sleep, it would want more of what it was just given!_
+_This 'húsvættr', it must be like one of our larder-elves. These are Anglian lands, and the spirits of the soil hold the gate here. This foreign creature must bend to the custom of the valley, surely? But what if she's right? If her offering is true, then the spirit should be appeased. But... what if the spirit is a larder-elf? This offering would just encourage it. It wouldn't suffer the honey-sleep, it would want more of what it was just given!_
 
 With that realization, he grabbed and lit a candle, and found the syrup freshly made on the table.
 
@@ -234,7 +257,7 @@ _That's strange, it smells of roasted nuts. Perhaps Ealhild added a few from a l
 
 He poured a drizzle on the glistening pork fat, and recorked the bottle, completely content that he had fixed the offering. He replaced it, as before, on the threshold, and went to bed.
 
-_If she's right, the nisse will ignore the syrup and accept the offering. If it's a larder-elf, it will suffer the honey-sleep, and we won't see him again for at least two moons._
+_If she's right, the húsvættr will ignore the syrup and accept the offering. If it's a larder-elf, it will suffer the honey-sleep, and we won't see him again for at least two moons._
 
 Deep into the night, there was a sound. It wasn't the sound of a spirit at the door. It wasn't the sound of the winter roar, which had since died to a slow whistle. It was the _other_ sound of winter.
 

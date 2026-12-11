@@ -10,7 +10,7 @@ Muninn: "That's ONE! One sin against the children's ears!"
 
 Muninn aggressively scratched the bench with the feather's quill.
 
-Huginn: "It has important moral lessons, brother! Look at the nisse. She and her hubby got to play out the clock on the Wild Hunt and live in Alfheimr forever. The murder-gnome? He self-reflected for eternity in a steel mirror, and learned a new culinary pastime. And the priest, the chaos sword forced him to become a better person EVERY TIME HE TOUCHED IT! Don't lecture me about morality!"
+Huginn: "It has important moral lessons, brother! Look at Ingrid. She and her hubby got to play out the clock on the Wild Hunt and live in Alfheimr forever. The murder-gnome? He self-reflected for eternity in a steel mirror, and learned a new culinary pastime. And the priest, the chaos sword forced him to become a better person EVERY TIME HE TOUCHED IT! Don't lecture me about morality!"
 
 Muninn continued, unabated.
 

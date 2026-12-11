@@ -1,5 +1,5 @@
 
-How to make sure the Alfheimr scene reads as eventually the nisse and the shadow fyrd and NOT Ealhild and the real children. It needs to be clear by the end (maybe just before the nisse blows out the candle).
+How to make sure the Alfheimr scene reads as eventually Ingrid and the shadow fyrd and NOT Ealhild and the real children. It needs to be clear by the end (maybe just before Ingrid blows out the candle).
 
 ---
 

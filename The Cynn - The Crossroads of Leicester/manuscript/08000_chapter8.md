@@ -290,7 +290,7 @@ He giggled and coughed next to the flame. The _flame_? "Why is there... a fire i
 
 Osric would remember none of what actually happened.
 
-The spirit of the farmer, upon saying the spell, had stepped into an illusion of his old hearth, a glamour held in _Alfheimr_ by Ingrid, the nisse.
+The spirit of the farmer, upon saying the spell, had stepped into an illusion of his old hearth, a glamour held in _Alfheimr_ by Ingrid, the húsvættr.
 
 Osric's body remained motionless. Until...
 

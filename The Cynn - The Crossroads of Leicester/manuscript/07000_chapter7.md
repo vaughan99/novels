@@ -202,11 +202,9 @@ Moonlight from the hole in the wall barely caught the outline of an archway befo
 
 She peered briefly at the bench. On the bench was a chest. It had the emblem of the broken anvil, oak tree, and hammers.
 
-On top of the chest lay a narrow black scabbard, a hint of silver marten fur peeking from its throat. The forked white elk antler handle of Fussleton's knife beckoned her to draw the blade.
+On top of the chest lay a narrow oxblood scabbard containing a strange blade the length of her forearm and hand. Its handle had a full moon pearl on each side with brass pins set against a red-and-black night sky. It was as though the moon and stars had found Fussleton's victims and adopted the blood as their own.
 
-She stared at the handle. She wondered how many times he must have drawn that handle to deal death to his victims.
-
-It was somehow married to her prize silver marten fur. She grimaced in disgust.
+Elswyth shivered. The abomination's scabbard was dressed in her prize silver marten fur, forming a collar around the throat. She grimaced in disgust.
 
 Within the sheath slept _Monanleoht, the Battle-Dancer_.
 
