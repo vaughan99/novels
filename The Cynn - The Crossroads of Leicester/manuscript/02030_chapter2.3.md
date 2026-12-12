@@ -4,7 +4,7 @@ For the next few days, Osric was resigned to living with a monster. It is easier
 
 Every inch was a battle. His fingers, stiff and blue, clawed at the dirt floor, pulling his dead weight toward the cold stone. He arrived, and he fell into darkness yet again.
 
-When he woke next, he was amazed. He saw the orange glow reflect off his blued skin. He felt the warmth of a fire. He had pulled himself two feet from the hearth before he had given in, and the monster had started a fire.
+When he woke next, he was amazed. He saw the orange glow reflect off his blued skin. He felt the warmth of a fire. He had pulled himself two feet from the hearth before he had given in. At the bottom of the hearth, ash had been swept, new stone had been added to fill the hole that had formed, and a fresh bundle of wood had been set ablaze.
 
 "Let me guess... you're a... dragon now? Did you... breathe on the rocks?" he mocked, his voice a dry rasp. Deep down, he knew the truth: this was a salvation.
 
@@ -60,9 +60,7 @@ The húsvættr breathed in its miasma, and grew twice as large in one breath.
 
 "Easy!" said the first one. "We are here to help."
 
-The húsvættr paused, sniffing the air.
-
-"Help?"
+The húsvættr paused, sniffing the air. "Help?"
 
 "You're looking to save the livestock from the cold," said the second voice.
 
@@ -78,15 +76,15 @@ The húsvættr watched as footprints in the clay started walking around the byre
 
 "Wood?" said the second.
 
-"No. Body heat." said the first.
+"No. Body heat," said the first.
 
 "No. Lost too quickly. Cloaks?" said the second.
 
-"No. Cows don't wear cloaks." said the first.
+"No. Cows don't wear cloaks," said the first.
 
-"Pack them closer." said the second.
+"Pack them closer," said the second.
 
-"No. Cockerels get trampled." said the first.
+"No. Cockerels get trampled," said the first.
 
 Around the byre they went, throwing out ideas. They finally ended up face-to-face. They didn't realize it until it was too late... they had both stepped into the same pile of manure.
 
@@ -94,21 +92,21 @@ There was a pause.
 
 "Manure!" they both exclaimed.
 
-"A hypocaust[^hypocaust]." said the first.
+"A hypocaust[^hypocaust]," said the first.
 
 [^hypocaust]: hypocaust: a Roman underfloor heating system that circulated hot air beneath floors
 
-"Underground." said the second.
+"Underground," said the second.
 
-"Like in Leicester." said the first.
+"Like in Leicester," said the first.
 
-"Except just for livestock." said the second.
+"Except just for livestock," said the second.
 
 They both looked at the húsvættr, who had been trying to track the conversation.
 
-"Grab a shovel." said the first.
+"Grab a shovel," said the first.
 
-"And... something for the manure. Our boots are... ruined." said the second.
+"And... something for the manure. Our boots are... ruined," said the second.
 
 Once Osric could finally stand on his own two feet, he decided to see what remained of his livestock. He chose a day when the air was still, when the cold's bite didn't cut quite as deep. He staggered out to the byre, his knees trembling, but stopped when he reached the door. The heavy drifts of snow had already been neatly dug away from the entrance.
 

@@ -200,9 +200,7 @@ He looked back at Oda with a broad smile.
 
 Oda took note of the qualifications, but offered no resistance.
 
-He looked toward the eastern wall.
-
-"When we know the East Gate is open, the swiftest army will be the one to keep it."
+King Edmund looked toward the eastern wall with a determined look. "When we know the East Gate is open, the swiftest army will be the one to keep it."
 
 He then studied his captains, looking for the one with the fastest horse.
 
@@ -297,50 +295,28 @@ Grinjaw turned to the map.
 
 “The Shadow Gate remains lightly protected. That will be Edmund's next objective. Assign more men there.”
 
-Wulfstan, the Archbishop of York and close ally of Olaf, stepped forward in his soft furs and gold-encrusted cross. 
+Wulfstan, the Archbishop of York and close ally of Olaf, stepped forward in his soft furs and gold-encrusted cross.  "My lord Olaf, Oda is with them. He will protect that gate."
 
-"My lord Olaf, Oda is with them. He will protect that gate."
+Grinjaw spat towards the bishop's fur-lined boots. “You’re a dog who thinks his bark will scare off the bear.”
 
-Grinjaw spat towards the bishop's fur-lined boots.
+Wulfstan ignored the challenge. He turned to Olaf. "Oda _will_ protect the Church's _frith_."
 
-“You’re a dog who thinks his bark will scare off the bear.”
+"Then stand in the breach," Grinjaw barked. He planted his spear in the middle of the Shadow Gate and held it there. "Stand here. Hold your cross out and command them to stay their hand..."
 
-Wulfstan ignored the challenge. He turned to Olaf.
-
-"Oda _will_ protect the Church's _frith_."
-
-"Then stand in the breach," Grinjaw barked.
-
-He planted his spear in the middle of the Shadow Gate and held it there.
-
-"Stand here. Hold your cross out and command them to stay their hand..."
-
-A smile crept over Grinjaw's face.
-
-"...as they walk right by you."
+A smile crept over Grinjaw's face. "...as they walk right by you."
 
 Some of the captains laughed, others were deadly serious.
 
-"You don't know these men. Oda and Edmund will..."
+A look of indignation spread across Wulfstan's face. "You don't know these men. Oda and Edmund will..."
 
-Grinjaw interrupted with a snarl.
+Grinjaw interrupted with a snarl. "But I know the ground, Bishop. I've been through that wall. Have you?"
 
-"But I know the ground, Bishop. I've been through that wall. Have you?"
-
-Olaf raised a hand. His voice was low and commanding.
-
-"Enough, Grinjaw. You've made your objection known. See to your wolves."
+Olaf raised a hand. His voice was low and commanding. "Enough, Grinjaw. You've made your objection known. See to your wolves."
 
 Grinjaw scowled at Wulfstan as he turned quickly to leave. He left his bootprint on the Shadow Gate.
 
-Olaf turned to the group before him.
+Olaf turned to the group before him. "Watch the roads. If Edmund and Oda turn toward Under-Geat, reinforce the Shadow Gate at once. They will find steel waiting for them."
 
-"Watch the roads. If Edmund and Oda turn toward Under-Geat, reinforce the Shadow Gate at once. They will find steel waiting for them."
+Wulfstan nervously rubbed his cross in his fingers. "We must not offer such offense as to have them think we have broken the _frith_."
 
-Wulfstan nervously rubbed his cross in his fingers.
-
-"We must not offer such offense as to have them think we have broken the _frith_."
-
-Olaf put his hand on Wulfstan's shoulder and smiled.
-
-"No. I want him to count spears. Let him be the first to choose steel over peace."
+Olaf put his hand on Wulfstan's shoulder and smiled. "No. I want him to count spears. Let him be the first to choose steel over peace."

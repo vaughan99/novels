@@ -1,6 +1,6 @@
 ## Part Two: Of Ravens and Men
 
-Saturday arrived, and Under-Geat's villagers were replaced by men with spears. The Old Frith on the other side of the Shadow Gate was filled with men with spears. They stared at each other with cold hard resolve.
+Saturday arrived, and Under-Geat's villagers were ushered from their homes. Under-Geat and the Old Frith were filled with men with spears. The two armies stared at each other with cold hard resolve through the holes of the patchwork southern wall that held up the Shadow Gate.
 
 King Edmund, true to his word, stood at the fore of his army. Olaf stood at the fore of his.
 
@@ -70,49 +70,33 @@ A Saxon guard pounded on the door of the Church, announcing the arrival of Wulfs
 
 A scribe answered and Wulfstan was allowed to enter. A table and three chairs were brought forth. On the table lay lit candles and the implements of statecraft.
 
-Oda motioned his hand to the chair.
+Oda motioned his hand to the chair. "Peace of the Resurrection be with you."
 
-"Peace of the Resurrection be with you."
-
-Wulfstan looked at the chair that was offered. He did not sit.
-
-"And with you. But before we begin, Oda, we should pray."
+Wulfstan looked at the chair that was offered. He did not sit. "And with you. But before we begin, Oda, we should pray."
 
 Wulfstan turned and knelt before the altar, his weight gently pressing into the cushion.
 
 Oda joined beside him.
 
-"If you'll permit me..." Wulfstan bowed his head.
-
-"_Beati pacifici, quoniam filii Dei vocabuntur_. (_Blessed are the peacemakers, for they shall be called the children of God._)
+"If you'll permit me..." Wulfstan bowed his head. "_Beati pacifici, quoniam filii Dei vocabuntur_. (_Blessed are the peacemakers, for they shall be called the children of God._)
 
 Silence fell over the church.
 
-Oda bowed his head.
-
-"_Misericordia et veritas obviaverunt sibi; iustitia et pax osculatae sunt._" (_Mercy and truth have met one another; justice and peace have kissed._)
+Oda bowed his head. "_Misericordia et veritas obviaverunt sibi; iustitia et pax osculatae sunt._" (_Mercy and truth have met one another; justice and peace have kissed._)
 
 They each prayed upon the words in silence for a long moment. They then rose and were seated.
 
 Oda sat directly opposite Wulfstan, the flicker of candlelight illuminating the matching rings on their fingers.
 
-The scribe uncorked his ink.
+The scribe took the third chair, and uncorked his ink.
 
-Wulfstan folded his hands before him.
+Wulfstan folded his hands before him. "My king bids me ask your terms."
 
-"My king bids me ask your terms."
+Oda shook his head. "No. Tell me yours."
 
-Oda shook his head.
+Wulfstan did not hesitate. "The Forum can withstand another fortnight."
 
-"No. Tell me yours."
-
-Wulfstan did not hesitate.
-
-"The Forum can withstand another fortnight."
-
-Oda looked at him curiously.
-
-"Only a fortnight?"
+Oda looked at him curiously. "Only a fortnight?"
 
 "Our grain will stretch further if we butcher the horses."
 
@@ -122,99 +106,61 @@ Oda looked at him curiously.
 
 "Then why only a fortnight? I think you underestimate your own men."
 
-Wulfstan frowned.
-
-"My own men?"
+Wulfstan frowned. "My own men?"
 
 "You count only grain and horses."
 
 Wulfstan rested both hands upon the table, but gave no response.
 
-Oda leaned in.
-
-"I count desperation. Soon we will own the North Gate. The men in your Forum know there is nowhere left to retreat. Every father will defend the next doorway as though his own children slept behind it."
+Oda leaned in. "I count desperation. Soon we will own the North Gate. The men in your Forum know there is nowhere left to retreat. Every father will defend the next doorway as though his own children slept behind it."
 
 "They will die with honor."
 
 “They will die. And what if they die before you have the chance to convert them? Or should they die for a hall of heroes that exists only in their minds?”
 
-Oda sat back and gave a weary smile.
+Oda sat back and gave a weary smile. "And we? We've spent weeks burying brothers outside these walls, and will bury yet more inside. Every street we take will convince us the next one must justify the last."
 
-"And we? We've spent weeks burying brothers outside these walls, and will bury yet more inside. Every street we take will convince us the next one must justify the last."
-
-The smile vanished.
-
-"We both... the Saxons and Danes... will not stop until one army no longer exists."
+The smile vanished. Oda's eyes studied Wulfstan's. "We both... the Saxons and Danes... will not stop until one army no longer exists."
 
 The candles hissed softly.
 
-Wulfstan rubbed his ring.
-
-"You think the fighting will last longer."
+Wulfstan rubbed his ring. "You think the fighting will last longer."
 
 "I think Leicester will consume every man either king has brought. But that is nothing..."
 
-Oda paused to let his next words hit like a hammer. He swallowed hard.
-
-"Leicester will be the undoing of both our kingdoms."
+Oda paused to let his next words hit like a hammer. He swallowed hard. "Leicester will be the undoing of both our kingdoms."
 
 The scribe stopped writing.
 
-Oda turned toward the church doors.
+Oda turned toward the church doors. "Edmund told me this morning that planting cannot wait."
 
-"Edmund told me this morning that planting cannot wait."
-
-He looked back.
-
-"I fear even he has not understood his own words."
+He looked back. "I fear even he has not understood his own words."
 
 Wulfstan remained silent.
 
-"The fyrd is not an army."
+"The fyrd is not an army." Oda's voice had become almost pastoral. "It is a field with spears."
 
-Oda's voice had become almost pastoral.
+He took several breaths, and continued. "Every week they remain in Leicester is another week fields lie unplowed."
 
-"It is a field with spears."
-
-He let the words settle.
-
-"Every week they remain in Leicester is another week fields lie unplowed."
-
-"The Danes suffer the same."
+Wulfstan nodded. "The Danes suffer the same."
 
 "They do."
 
-Oda crossed himself.
+Oda crossed himself. "God has already sent us three hard winters. Our granaries are not what they were."
 
-"God has already sent us three hard winters. Our granaries are not what they were."
+Wulfstan grew suspicious. "Then why should Edmund yield now, after all his gains? Do you ask for our grain? Before, you meant not to starve us."
 
-"Then why should Edmund yield now, after all his gains?"
+Oda's hands came down firmly upon the table. The inkwell jumped, and the scribe caught the parchment before it shifted. "_Because winter keeps no allegiance!_"
 
-Wulfstan grew suspicious.
+Oda steadied the table with his hands, and took a breath. "If Mercia, Northumbria, Wessex... fail to sow..."
 
-"Do you ask for our grain? Before, you meant not to starve us."
-
-Oda's hands came down firmly upon the table. The inkwell jumped, and the scribe caught the parchment before it shifted.
-
-"Because winter keeps no allegiance!"
-
-The words hung in the air.
-
-"If Mercia, Northumbria, Wessex... fail to sow..."
-
-Oda looked beyond Leicester, as though he could already see the empty fields.
-
-"...then children who have never heard the name Olaf Sihtricson will die for this city."
+Oda looked beyond Leicester, as though he could already see the empty fields. "...then children who have never heard the name Olaf Sihtricson will die for this city."
 
 Neither man spoke.
 
-Finally Wulfstan broke the silence.
+Finally Wulfstan broke the silence. "What would you ask of my king?"
 
-"What would you ask of my king?"
-
-Oda looked directly into his eyes.
-
-"For generations the Danelaw has passed between our kings."
+Oda looked directly into his eyes. "For generations the Danelaw has passed between our kings."
 
 "By sword."
 
@@ -222,13 +168,9 @@ Oda looked directly into his eyes.
 
 "And now?"
 
-Oda rested a hand upon the Gospel lying beside the candles.
+Oda rested a hand upon the Gospel lying beside the candles. "Perhaps it is time another judge decided."
 
-"Perhaps it is time another judge decided."
-
-Wulfstan's eyes narrowed.
-
-"What judge?"
+Wulfstan's eyes narrowed. "What judge?"
 
 "God."
 
@@ -242,13 +184,9 @@ Silence.
 
 "Let Olaf hold the Danelaw north of Watling Street."
 
-Wulfstan's brow furrowed.
+Wulfstan's brow furrowed. "Why would Edmund allow this?"
 
-"Why would Edmund allow this?"
-
-Oda took a long breath.
-
-"Olaf shall bow before Edmund... as a _Christian_ king."
+Oda took a long breath. "Olaf shall bow before Edmund... as a _Christian_ king."
 
 "He must..."
 
@@ -258,27 +196,19 @@ The room fell utterly still.
 
 The scribe looked up from his parchment.
 
-Oda continued.
+Oda continued. "Edmund has taken Leicester by force. Let him take the rest of the Danelaw through overlordship instead. Edmund shall sponsor Olaf at his baptism. And they shall be bound in friendship instead of blood."
 
-"Edmund has taken Leicester by force. Let him take the rest of the Danelaw through overlordship instead. Edmund shall sponsor Olaf at his baptism. And they shall be bound in friendship instead of blood."
-
-Wulfstan stared at him.
-
-"And if he were to refuse?"
+Wulfstan stared at him. "And if he were to refuse?"
 
 "He won't refuse. Let Olaf's last act before the font be the sparing of Christian souls on Easter. And let his first act as a Christian king be keeping that peace... and his head."
 
-Wulfstan considered the words.
-
-"Olaf will hate it."
+Wulfstan considered the words. "Olaf will hate it."
 
 "Edmund hates it even now."
 
 "Then who shall love it?"
 
-Oda looked toward the crucifix.
-
-"I pray the widows."
+Oda looked toward the crucifix. "I pray... the women who aren't widows yet."
 
 ---
 

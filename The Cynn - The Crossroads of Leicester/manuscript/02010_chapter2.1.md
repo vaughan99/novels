@@ -17,7 +17,7 @@ Beyond that, he placed more trust in sound thatch, healthy cattle, a sharp spear
 
 He kept a few old harvest customs besides. He left the last corner of the field uncut, in honor of the land, and wove the first sheaf of every harvest into the cottage door as a quiet sign of gratitude for the year's bounty. Whether the thanks belonged to Christ, to Freyr, or simply to the land itself had never seemed worth arguing over, so long as the barley ripened and his children had bread through the winter.
 
-His cottage stood where the south-facing terrace gravels just west of the junction where the North Tyne and South Tyne merge, near Hexham.
+His cottage stood just west of the junction where the North Tyne and South Tyne merge, near Hexham.
 
 His forebears were present the day the village's first cornerstone was laid. The name of the village itself bore the weight of many landless sons who tried to find the secrets of the land. Some succeeded, but many did not.
 

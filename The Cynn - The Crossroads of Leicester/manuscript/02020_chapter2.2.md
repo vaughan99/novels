@@ -216,7 +216,7 @@ There was no answer. Only the silence of a house that was no longer a house, and
 
 He let out a long, resigned breath in the cold air. "Back to mad," he said casually. He then announced to the entity across the wall: "Trolls... drive men... mad." There was no response. "You destroy... my home, then... repair my wall?"
 
-He dragged himself back to cove, but angled his head, locked onto the wall one last time.
+He dragged himself back to the cove, but angled his head, locked onto the wall one last time.
 
 "Do you have... _anything_ to say?" he demanded. "Or are you... going to sit there... and sling mud at a wall?"
 
