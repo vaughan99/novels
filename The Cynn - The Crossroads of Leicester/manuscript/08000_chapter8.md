@@ -298,7 +298,7 @@ Ingi and his fellow children crossed the cottage threshold into the yard. Ingi's
 
 Ingvarr traveled from _Hlǣwhand_ into Osric's own body. His shade traveled through Osric's arm and spread forth, occupying Osric's form like a hand into a glove. His companions emerged from the spear's head, breaking into the world as formless absences of light.
 
-Ingvarr, now bearing Osric's body, called himself _The Hedge-Warden_. He stood emotionless as the three Vikings closed in. His eyes were as grey as stone. The body stood firm, as though it had no memory of hours spent wrestling axles in the mud.
+Ingvarr, now bearing Osric's body, called himself _The Hearth-Warden_. He stood emotionless as the three Vikings closed in. His eyes were as grey as stone. The body stood firm, as though it had no memory of hours spent wrestling axles in the mud.
 
 His companions called themselves the _Shadow Fyrd_, circling him ominously, ready to help their barrow lord Ingvarr perform _the daily chores of bloody carnage._
 
@@ -394,7 +394,7 @@ The household's bloodiest chore had been finished. Ingvarr crossed the threshold
 
 Huginn: "Now children... do _NOT_ try this at home."
 
-Muninn: "The _Hedge-Warden_ and _Shadow Fyrd_ are professionals."
+Muninn: "The _Hearth-Warden_ and _Shadow Fyrd_ are professionals."
 
 Huginn: "That's right. Seasoned yardwork professionals."
 

@@ -262,7 +262,7 @@ Made by Tobin Nieto of Stonehaven Forge (Forged in Fire winner in season 2, epis
 
 ***
 
-### Hlǣwhand, the Hedge-Warden
+### Hlǣwhand, the Hearth-Warden
 
 This spear has no inscriptions besides the Elder Futhark rune inlaid with jet. The name literally means "Barrow-Hand".
 
