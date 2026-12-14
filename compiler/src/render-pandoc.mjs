@@ -1,5 +1,8 @@
 import { spawnSync } from 'node:child_process';
 import { buildCommit, buildTimestamp } from './version.mjs';
+import { dirname, resolve } from 'node:path';
+
+const projectRoot = dirname(process.env.npm_package_json);
 
 export function renderManuscriptHtml(buildDir, mdFile) {
     console.log('Rendering Manuscript HTML');
@@ -67,6 +70,7 @@ export function renderManuscriptDocX(buildDir, mdFile) {
             // Override the date with commit info
             "--defaults=./pandoc/docx-defaults.yaml",
             `--metadata=date:${buildTimestamp} · commit ${buildCommit}`,
+            `--lua-filter=${resolve(projectRoot,'compiler/src/lua/horizontal-rule.lua')}`,
             "--output=manuscript.docx"
         ],
         {
