@@ -170,13 +170,13 @@ For a week, Osric fought the wreckage of his own home. Every day was a grueling 
 
 Slowly, gently, he freed them from their dark tomb.
 
-He laid them out on the cold clay floor, but the next obstacle was already waiting. His wife honored the Vanir traditions. Many in that tradition did not build funeral pyres. Some preferred stone barrows, like those of Ealhild's great-grandfather. The ground outside was too hard for a spade to bite, and there was no spare stone.
+He laid them out on the cold clay floor, but the next obstacle was already waiting. His wife honored the Vanir traditions. Many in that tradition did not build funeral pyres. Some preferred stone barrows over burial, like the one built for Ealhild's great-grandfather. The ground outside was too hard for a spade to bite, and there was no spare stone.
 
 But to delay their peace longer invited the _Wodhere_, the spectral riders of the Wild Hunt, who swept through the freezing night winds, eager to claim any wandering, unguided souls left stranded in the cold.
 
 He looked out the broken doorway at the massive, clean drifts. A desperate, pragmatic thought took hold.
 
-Ealhild told him stories of her ancestors using snow and timber to form barrows for the winter. He could not dig into the iron clay, and he had no stone barrow with a rolling door like the great chieftains of her kin. But he had the snow. He would build them a _snæ-haugr_... a temporary barrow of ice.
+Ealhild told him stories of her ancestors using snow and timber to form barrows for the winter. He did not have much, but he did have the snow. He would build them a _snæ-haugr_... a temporary barrow of ice.
 
 Osric dragged himself out into the biting air. Using a flat piece of timber, he began to hollow out the heart of a massive, packed snowdrift beside the house. He carved it out like a chamber, smoothing the frozen walls until he had a clean, white vault.
 
