@@ -198,7 +198,7 @@ He took it from her hand. He remembered everything about that knife.
 
 But there was something missing. He turned it over in his hands.
 
-One week previous, he had dug a stubborn nail out of the byre's door with this knife. It left a long scratch down the spine.
+One week previous, he had dug a stubborn nail out of the byre's door with this knife. It left a scratch at the base of the spine.
 
 The scratch was gone.
 
