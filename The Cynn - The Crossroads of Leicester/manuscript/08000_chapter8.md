@@ -76,7 +76,7 @@ _Whhhiiiitt... Whhhiiiitt._
 
 She then frowned.
 
-"What's the matter, Eaxl." Ealhild bent over Eaxl.
+"What's the matter, Eaxl?" Ealhild bent over Eaxl.
 
 "My bristles... they're gone." Eaxl pointed to Gullinbursti's snout. There were small holes, but no brass wire.
 
