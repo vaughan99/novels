@@ -182,7 +182,7 @@ The light filled a large cavern built below the bathhouse, a grand forge dominat
 
 In front of the anvil lay a medium wooden chest, its lid graced by an iron emblem of an oak tree sprouting from a broken anvil with hammers crossed.
 
-Leaning against the chest rested a broad round shield. Its boss rose in a rounded dome, with stout ribs radiating toward the rim. The thick wooden boards had been richly waxed, while the iron edging had been wrought into the likeness of interwoven willow branches. Painted across the face was the same emblem that marked the chest.
+Leaning against the chest rested a broad round shield. Its boss rose in a rounded dome, with stout ribs radiating toward the rim. The thick wooden boards had been covered in richly waxed leather, while the iron edging had been wrought into the likeness of interwoven willow branches. Painted across the face was the same emblem that marked the chest.
 
 On the anvil lay a hewing spear. It was the spearhead he and his father had made all those years ago, re-forged and made new as perfect darkened steel. The new ash pole had a wrap of stitched black leather, and a new dark steel cap graced the other end. In the pole was a rune... the ancestral Ōþila rune... keen to Ealhild and her old hearth ways. The rune was an inlay of the jet stone from the transition stone, permanently set into the haft of the spear. The spear was now its home. The spear was now Hlǣwhand, the Hearth-Warden.
 

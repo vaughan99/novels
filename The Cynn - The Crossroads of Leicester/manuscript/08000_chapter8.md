@@ -422,15 +422,19 @@ Osric saw the same scene as before. It was twice as horrible as he remembered.
 
 His eyes fell upon the chest by the anvil, still waiting to be opened, and the shield lying beside it.
 
-The shield was round and sturdy, easily better than the one he trained with. The ridge was reinforced with steel, but the weight was unbelievably light. It was covered in leather with a painting of a broken anvil with an oak tree growing through, with crossed hammers below.
+He picked up the shield. It was round and sturdy, easily better than the one he trained with. The rim's iron willow-inspired binding looked like it was built by a master craftsman, and the weight was unbelievably light. The painting of the broken anvil with an oak tree growing through, with crossed hammers below, was rendered with several shades of color and impeccably clean lines.
 
-Inside the chest was a broad stack of practical garments, folded with almost military precision. A thick quilted gambeson rested over a supple wool under-tunic, while linen wrappings for his forearms and legs lay carefully coiled beside a heavy, full-length stiff waxed travel cloak fastened with a plain iron brooch. A pair of stout iron-shod boots stood to the side along with a linen-lined spangenhelm with a sturdy nose-piece. Beneath the stack lay a shoulder-sling of rawhide with four steel-tipped javelins.
+Inside the chest was a broad stack of practical garments, folded with almost military precision. A thick quilted gambeson rested over a supple wool under-tunic, while linen wrappings for his forearms and legs lay carefully coiled beside a heavy, full-length stiff waxed travel cloak fastened with a plain iron brooch. A pair of stout iron-shod boots stood to the side along with a linen-lined spangenhelm with a sturdy nose-piece. Beneath the stack lay a shoulder-sling of rawhide with four steel-tipped javelins. Finally, a new thick leather weapon belt lay coiled, with an amulet looped around it. The amulet held a large piece of Gerðr's Tears, bound in a net of black leather thong with five prominent knots... one larger than the other four.
 
 He looked around once more.
 
 "So now the fire-breathing dragon... the king of the straw-daub... the master of cow spas... wants to give me a fighting chance, is it?"
 
-He marveled at the craft of the equipment, emptying the chest and running his hands over every piece. The chest did not remain empty for long. He packed the Vikings' clothing and smaller belongings into the chest as best he could.
+He marveled at the craft of the equipment, emptying the chest and running his hands over every piece.
+
+His hands found the amulet, and he clung to it longer than the other things. He remembered the time that he adjusted the transition stone after one of the children kicked it slightly out of place. He recognized the shape of this piece... it was the largest of the tears. He knew that now it was very much out of place, but at the same time, in the best place it could be.
+
+The chest did not remain empty for long. He packed the Vikings' clothing and smaller belongings into the chest as best he could.
 
 He picked up the gift of a spangenhelm in one hand, and an Ulfhednar headdress in the other.
 
