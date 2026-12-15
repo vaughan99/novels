@@ -428,11 +428,11 @@ Inside the chest was a broad stack of practical garments, folded with almost mil
 
 He looked around once more.
 
-"So now the fire-breathing dragon... the king of the straw-daub... the master of cow spas... wants to give me a fighting chance, is it?"
-
 He marveled at the craft of the equipment, emptying the chest and running his hands over every piece.
 
-His hands found the amulet, and he clung to it longer than the other things. He remembered the time that he adjusted the transition stone after one of the children kicked it slightly out of place. He recognized the shape of this piece... it was the largest of the tears. He knew that now it was very much out of place, but at the same time, in the best place it could be.
+His eyes found the amulet, and he clung to it longer than the other things. He remembered the time that he adjusted the transition stone after one of the children kicked it slightly out of place. He recognized the shape of this piece of jet... it was the largest of the tears. He knew that now it was far from its home, but at the same time, like Gerðr, adrift with the man that would care for it.
+
+"So now the fire-breathing dragon... the king of the straw-daub... the master of cow spas... wants to give me a fighting chance, is it?"
 
 The chest did not remain empty for long. He packed the Vikings' clothing and smaller belongings into the chest as best he could.
 
