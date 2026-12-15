@@ -170,19 +170,19 @@ For a week, Osric fought the wreckage of his own home. Every day was a grueling 
 
 Slowly, gently, he freed them from their dark tomb.
 
-He laid them out on the cold clay floor, but the next obstacle was already waiting. His wife honored the Vanir traditions. They did not build funeral pyres, the sunny valley road to Alfheimr began with a passageway in the earth. The ground outside was iron-hard, frozen solid by a winter that refused to end. No spade would bite. Not yet.
+He laid them out on the cold clay floor, but the next obstacle was already waiting. His wife honored the Vanir traditions. Many in that tradition did not build funeral pyres. Some preferred stone barrows, like those of Ealhild's great-grandfather. The ground outside was too hard for a spade to bite, and there was no spare stone.
 
 But to delay their peace longer invited the _Wodhere_, the spectral riders of the Wild Hunt, who swept through the freezing night winds, eager to claim any wandering, unguided souls left stranded in the cold.
 
-He looked out the broken doorway at the massive, clean drifts. A desperate, pragmatic thought took hold. He could not dig into the iron clay, and he had no stone barrow with a rolling door like the great chieftains of her kin. But he had the snow.
+He looked out the broken doorway at the massive, clean drifts. A desperate, pragmatic thought took hold.
 
-He would build them a _snæ-haugr_... a temporary barrow of ice.
+Ealhild told him stories of her ancestors using snow and timber to form barrows for the winter. He could not dig into the iron clay, and he had no stone barrow with a rolling door like the great chieftains of her kin. But he had the snow. He would build them a _snæ-haugr_... a temporary barrow of ice.
 
 Osric dragged himself out into the biting air. Using a flat piece of timber, he began to hollow out the heart of a massive, packed snowdrift beside the house. He carved it out like a chamber, smoothing the frozen walls until he had a clean, white vault.
 
 One by one, he gently slid Ealhild and the children inside, laying them side-by-side in the quiet, blue-shadowed dark of the snow-chamber.
 
-When they were settled, he did not bury them in loose drift. Instead, he found the door in the yard where the _húsvættr_ had thrown it and placed it over the opening, sealing the chamber door. He packed wet snow around the edges, letting the wind freeze it solid.
+While the broken timber from the roof was ill-suited to form a barrow, he found the door in the yard where the _húsvættr_ had thrown it and placed it over the opening. He packed wet snow around the edges, letting the wind freeze it solid. His family was sealed inside.
 
 It was a perfect, silent tomb. The cold would preserve their flesh, and the thick white vault would hide their souls from the howling riders in the sky. They would rest in their temporary hill, waiting for the spring thaw, when he could finally open the door and plant them into the warm, welcoming earth. Then they could begin their journey.
 
@@ -218,11 +218,11 @@ Osric stepped out past the threshold into the yard. He saw a fyrd company, rough
 
 Galindo stopped his horse near the stone path. He looked with dismay at the state of the cottage, but his business was urgent. His boots were still clean from the hall, and he intended to keep them that way. He called from his horse.
 
-"Osric. Son of Wulfnoth. A host of Vikings has been holed up in Leicester for the winter. Fetch your spear and shield, and bid your family farewell. We march on the morrow. Our lord has promised us to help free Leicester from them." He delivered the last phrase with a brisk, almost clinical frankness, as if trying to cut through an unpleasant task.
+"Osric. Son of Wulfnoth. A host of Northmen has been holed up in Leicester for the winter. Fetch your spear and shield, and bid your family farewell. We march on the morrow. Our lord has promised us to help free Leicester from them." He delivered the last phrase with a brisk, almost clinical frankness, as if trying to cut through an unpleasant task.
 
 "Like ticks from a dog, I reckon!" yelled one of the fyrdmen from the cart. He had yet to look up from the reins of his cart, to see the wreck of the cottage before him.  
 
-The joke landed on deaf ears. No one laughed. The other men stood, their eyes fixed on the missing roof and shambles outside his doorway.
+The joke landed on deaf ears. The other men stood, their eyes fixed on the missing roof and shambles outside his doorway.
 
 Osric's voice was flat. His eyes stared through Galindo's. "I can't, my lord. You have known me for three winters. Know that my family fell under a sickness curse on winter's first night. My wife and children are gone. My spear and shield are broken, but repairable. I have my brush axe. But I have no one to take care of the livestock."
 
@@ -232,7 +232,7 @@ Osric stood. He had no answer. A deep, long silence settled over the yard, broke
 
 The _húsvættr_, hidden behind the threshold stone in its crack, watched the scene unfold.
 
-It saw the well-appointed man on his pretty horse pelting Osric with questions. Then, men went to the byre, started to lead away the family hog and all the chickens. They were talking to the horse-man, which led to more questions. One of them went to the snow bank where the ice barrow lay, and removed the door. Osric became enraged, tackling the man. Several others pulled Osric off, holding him. The _húsvættr_ bit its lip, confused by the commotion. The horse-man and Osric had more words. The words made Osric very sad, and he started crying. Yelling. Tears streamed down his face. The horse-man was listening, but then he wasn't. The men jeered Osric. One of them kicked him. The horse-man said more words and waved an arm, and the men went back into the byre. They took all the animals, even the four dairy cows that were the backbone of Ealhild's dowry and venture. The _húsvættr_ watched in horror as the entire byre's contents were being tied to the carts. Osric was being tied too, by the hands, and led away on foot in the procession.
+It saw the well-appointed man on his pretty horse pelting Osric with questions. Then, men went to the byre and started to lead away the family hog and all the chickens. They were talking to the horse-man, which led to more questions. One of them went to the snow bank where the ice barrow lay, and removed the door. Osric became enraged, tackling the man. Several others pulled Osric off, holding him. The _húsvættr_ bit its lip, confused by the commotion. The horse-man and Osric had more words. The words made Osric very sad, and he started crying. Yelling. Tears streamed down his face. The horse-man was listening, but then he wasn't. The men jeered Osric. One of them kicked him. The horse-man said more words and waved an arm, and the men went back into the byre. They took all the animals, even the four dairy cows that were the backbone of Ealhild's dowry and venture. The _húsvættr_ watched in horror as the entire byre's contents were being tied to the carts. Osric was being tied too, by the hands, and led away on foot in the procession.
 
 Then, the _húsvættr_ was all alone.
 
@@ -258,7 +258,13 @@ The _húsvættr_ looked up.
 
 "Then we'll lead you to the place where it can matter again," said the first.
 
-The húsvættr raced to the corner and grabbed an empty barrel. Barrel in hand, it bounded into the cottage and found items of Osric's life. It took his long hewing spearhead and his shield-parts. Then it found Ealhild's cookware, her apron, and her nine-medicine bag. It found the children's little wooden statue-toys, dolls, and bauble stones they collected.  It found the remains of the poisoned syrup. The _húsvættr_ took ash from the hearth, and the roasting spit.
+The húsvættr raced to the corner and grabbed an empty barrel. Barrel in hand, it bounded into the cottage and found items of Osric's life. It took his long hewing spearhead and his shield-parts. Then it found Ealhild's cookware, her apron, and her nine-medicine bag. It found the children's little wooden statue-toys, dolls, and bauble stones they collected, save one.
+
+Eaxl's wooden boar was missing. Ealhild had always talked about cutting one of her brooches to make bristles for the boar, to make it fly even higher. But there was always something more important to work on.
+
+And now, there was no time to find it.
+
+The húsvættr found the remains of the poisoned syrup. The _húsvættr_ took ash from the hearth, and the roasting spit.
 
 All of it went into the barrel.
 
