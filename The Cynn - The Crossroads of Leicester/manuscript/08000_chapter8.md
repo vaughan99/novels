@@ -430,7 +430,7 @@ He looked around once more.
 
 He marveled at the craft of the equipment, emptying the chest and running his hands over every piece.
 
-His eyes found the amulet, and he clung to it longer than the other things. He remembered the time that he adjusted the transition stone after one of the children kicked it slightly out of place. He recognized the shape of this piece of jet... it was the largest of the tears. He knew that now it was far from its home, but at the same time, like Gerðr from Ealhild's stories, adrift with the man that would care for it.
+His eyes found the amulet, and he clung to it longer than the other things. He remembered the time that he adjusted the threshold stone after one of the children kicked it slightly out of place. He recognized the shape of this piece of jet... it was the largest of the tears. He knew that now it was far from its home, but at the same time, like Gerðr from Ealhild's stories, adrift with the man that would care for it.
 
 "So now the fire-breathing dragon... the king of the straw-daub... the master of cow spas... wants to give me a fighting chance, is it?"
 

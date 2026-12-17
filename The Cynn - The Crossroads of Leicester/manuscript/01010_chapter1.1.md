@@ -110,7 +110,7 @@ For generations the Five Boroughs of the Danelaw[^Danelaw] had passed back and f
 
 In 942, Edmund's armies retook the Danelaw.
 
-He did not expect to keep it without another fight. Another fight is what he got when the Danes re-took Leicester.
+He did not expect to keep it without another fight. Another fight is what he got when the Danes retook Leicester.
 
 Through the winter, Edmund sent riders in every direction, calling upon his lords and mercenary captains for men. They answered from all corners... for Wessex or for silver.
 

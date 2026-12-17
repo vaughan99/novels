@@ -210,26 +210,44 @@ Muninn: "Stop calling her a _nisse_, or even a _tomte_."
 
 Huginn: "It's what they would call her today."
 
-Muninn: "These were Swedes who spoke Old East Norse. They called her a 'húsvættr'."
+Muninn: "These were Swedes who probably spoke Old East Norse. They probably called her a '_húsvættr_'."
 
-Huginn: "Fine, but the children can't pronounce 'húsvættr'."
+Huginn: "Fine, but the children can't pronounce '_húsvættr_'."
 
-Muninn: "Nevermind that she was actually a ..."
+Muninn: "Never mind that she was actually a ..."
 
 Huginn: "Don't say it."
 
-Muninn: "'Ættardís'"
+Muninn: "'_Ættardís_'"
 
-Huginn: "You're giving things away!"
+Huginn: "You're giving things away! Besides, they can't pronounce that either."
 
 Muninn: "Don't worry. If they can't pronounce it, they certainly won't know what it means."
+
+Huginn: "I'll at least give them a definition."
+
+Muninn: "Which one? We now have four."
+
+Huginn: "The one we settled on for _now_. Not the later one."
+
+Muninn: "We settled? I think you mean _you_ settled. On '_húsvættr_'."
+
+Huginn: "For now."
+
+Muninn: "That's the generic one. The other one is more... specific."
+
+Huginn: "I meant '_nisse_'. But I suppose '_húsvættr_' is acceptable. Then we're agreed?"
+
+Muninn: "Yes. That we're confusing the children."
+
+Huginn: "Perfect."
 
 ---
 
 
-A _húsvættr_ was a spirit who guarded the land and the hearth. To them, the land, the livestock, the farm, were their property and theirs to defend against outsiders. The family was under their protection. They were nervous things generally, and this _húsvættr_ was sensing a terrible winter was coming.
+A _húsvættr_ was a spirit who guarded the land and the hearth. To them, the land, the livestock, the farm were their property and theirs to defend against outsiders. The family was under their protection. They were nervous things generally, and this _húsvættr_ was sensing a terrible winter was coming.
 
-A _húsvættr_ would usually have a favorite animal, often a horse, that it protected more than the others on a farmstead. The stolen grain was being fed to fatten the horse and cows for the winter. The _húsvættr_ had probably recognized it as the beast that bore her and the barrow-stone away to the new land.
+A _húsvættr_ would usually have a favorite animal, often a horse, that it protected more than the others on a farmstead. The stolen grain was being fed to fatten the horse and cows for the winter. The _húsvættr_ had probably recognized the horse as the beast that bore her and the barrow's capstone away to the new land.
 
 She hatched a plan for that night, but first, there was dinner to be made. The first of the true frigid air hit for the winter, a cold howling javelin in the air to her skin.
 
@@ -243,7 +261,7 @@ Ealhild now set about soothing the _húsvættr_. Osric begged for her to come to
 
 Osric dutifully obeyed, but his wife's offering seemed... different... from what _his_ mother taught. "A larder elf," she would say, "is spelled by the lovely sweetness. Give him your honey, your sweetened cream, your fruited syrup, and know he will stumble drunk back behind the walls, sleeping for moons. He would've spoiled the cream anyway, given the chance. It's a sacrifice, yes, but well worth preventing the mischief that would otherwise follow."
 
-Ealhild took the offering and set it on the transition stone. She retreated in quiet, and they both went to bed. Ealhild drifted fast asleep.
+Ealhild took the offering and set it on the threshold stone. She retreated in quiet, and they both went to bed. Ealhild drifted fast asleep.
 
 Osric stayed up, worried about what he had just seen. He had never had reason to question Ealhild's choices before, which made this confusion all the more agonizing.
 

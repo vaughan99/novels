@@ -148,7 +148,7 @@ He remembered his own raspy words to the empty room a week ago: _Well... next t
 
 ---
 
-Huginn: "Welcome to _húsvættr_'s Body and Spa! Need respite from the winter? Come on by and sample our warm water and fine cuisine. Put your hooves up and get your mane braided for no extra charge!"
+Huginn: "Welcome to _Húsvættr_'s Body and Spa! Need respite from the winter? Come on by and sample our warm water and fine cuisine. Put your hooves up and get your mane braided for no extra charge!"
 
 Muninn: "I have to admire the _húsvættr_'s ingenuity. Most people would have saved the manure for throwing at annoying announcers."
 
