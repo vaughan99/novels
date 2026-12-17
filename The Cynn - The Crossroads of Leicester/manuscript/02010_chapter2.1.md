@@ -232,11 +232,11 @@ Huginn: "The one we settled on for _now_. Not the later one."
 
 Muninn: "We settled? I think you mean _you_ settled. On '_húsvættr_'."
 
-Huginn: "For now."
+Huginn: "I meant '_nisse_'. But I suppose '_húsvættr_' is acceptable."
 
 Muninn: "That's the generic one. The other one is more... specific."
 
-Huginn: "I meant '_nisse_'. But I suppose '_húsvættr_' is acceptable. Then we're agreed?"
+Huginn: "So we are in agreement?"
 
 Muninn: "Yes. That we're confusing the children."
 
