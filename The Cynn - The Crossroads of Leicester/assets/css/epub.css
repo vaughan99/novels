@@ -1,0 +1,43 @@
+body {
+  font-family: serif;
+  line-height: 1.5;
+}
+
+/* Remove paragraph indentation and add vertical spacing between paragraphs */
+p {
+  text-indent: 0 !important;
+  margin-top: 0 !important;
+  margin-bottom: 1em !important; /* Adjust to 0.8em or 1.2em to taste */
+}
+
+h1, h2 {
+  text-align: center;
+  page-break-before: always;
+  margin-top: 2em;
+  margin-bottom: 1.5em;
+}
+hr {
+  border: none;
+  text-align: center;
+  margin: 1.5em 0;
+}
+hr::after {
+  content: "* * *";
+}
+
+/* Force code blocks to wrap instead of scrolling sideways */
+pre, code, pre code {
+  white-space: pre-wrap !important;       /* Preserves indentation while wrapping long lines */
+  word-wrap: break-word !important;       /* Breaks long strings/URLs that exceed screen width */
+  overflow-wrap: break-word !important;
+  font-family: monospace;
+  font-size: 1.1em;
+}
+
+/* Optional: Add subtle background/padding to code blocks for readability */
+pre {
+  background-color: #f4f4f4;
+  padding: 0.75em;
+  border-radius: 4px;
+  margin-bottom: 1em;
+}

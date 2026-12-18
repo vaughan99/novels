@@ -9,3 +9,4 @@ resource-path:
   - .
 embed-resources: true
 verbosity: INFO
+css: assets/css/epub.css
