@@ -24,7 +24,7 @@ The _húsvættr_'s fury turned inward. The swelling touched every sinew, every m
 
 It reached in one motion, tearing the door completely off with barely a flick of its wrist. The door flew through the air. With both hands, it grabbed beams of the doorway timbers that reached all the way into the ceiling. It lifted the entire thatch roof off the walls with a primal yet *silent*... scream. 
 
-It stopped, holding the roof's beams high in the air. Its arms were steady, its legs unshakeable. Then came the release; the _húsvættr_ simply let go. The timbers crashed back to earth. Crossbeams shattered, and the thatch roof caved under the weight of the snow. The cold and snow rushed in, slapping the goblin-sick purple faces of Ealhild and the children. Their expressions were frozen in final agony.
+It stopped, holding the roof's beams high in the air. Its arms were steady, its legs unshakeable. Then came the release; the _húsvættr_ simply let go. The timbers crashed back to earth. Crossbeams shattered, and the thatch roof caved under the weight of the snow. The cold and snow rushed in, slapping the goblin-sick purple faces of Ealhild and the children. But the cold did not change their expressions. It merely froze them in repose, a finality of color and form.
 
 The _húsvættr_ paused. It expected to hear screams. It expected to hear the pleas of desperate people, begging the _húsvættr_ for mercy. There was nothing. Only the sounds of broken timbers creaking in the wind.
 
@@ -56,7 +56,7 @@ The cold was turning to a blizzard; the muddy miasma clung to the _húsvættr_ l
 
 The _húsvættr_ grabbed two old pails and stumbled back toward the ruined eorth-hord. The blizzard was swallowing the world. Snow lashed its face and filled the air with a shifting white haze. Somewhere beneath the drifts lay the grain chests it had scattered in its fury. The larger chests could wait. The smaller things could not.
 
-Every gust pushed another layer of snow into the shattered storehouse. Crabapples rolled between broken boards. Carrots and parsnips vanished beneath drifts. Oats and peas spilled from torn sacks and disappeared into the white. The _húsvættr_ dropped to its knees and began gathering what it could. One handful at a time.
+Every gust pushed another layer of snow into the shattered storehouse. Crabapples rolled between broken boards. Carrots and parsnips vanished beneath drifts. Grain and peas spilled from torn sacks and disappeared into the white. The _húsvættr_ dropped to its knees and began gathering what it could. One handful at a time.
 
 The work was slow in the ruin.  More than once the _húsvættr_ found itself digging through a mound of snow only to uncover something it had broken itself. Then its hand brushed against a cord darkened with oil. The _húsvættr_ froze. It pulled the string free from the wreckage and stared at it.
 
@@ -124,9 +124,9 @@ He crawled, his knees dragging through the white powder that now carpeted his ho
 
 His hand found her horror. Cold and stiff. The warmth that usually radiated from her was entirely gone, replaced by the deep, hollow chill of the winter outside. He cleared the snow from her face with trembling fingers. In the dim, gray light of the morning, her lips were not the soft red he loved, but a terrible, bruised purple.
 
-Beside her, beneath the weight of the fallen thatch, the children lay quiet. No breath stirred the air. No small hands reached out to warm themselves in the small of his back when they would sleep on cold nights. The goblin-sickness had taken them in the dark, and the collapsed roof had sealed them in their icy tomb.
+Beside her, beneath the weight of the fallen thatch and timbers, the children lay quiet. No breath stirred the air. No small hands reached out to warm themselves in the small of his back when they would sleep on cold nights. The goblin-sickness had taken them in the dark, and the collapsed roof had sealed them in their icy tomb.
 
-The silence of the room was heavier than the fallen timber. Osric pressed his forehead against Ealhild's, his fingers still tangled in the frozen wool of Ealhild’s shift. He did not scream. He shook. The poison had left him too weak, and the grief was too vast to fit through his frame. He simply lay there, a survivor by some cruel accident of his own constitution, listening to the wind whistle through the gaps in his ruined walls.
+The silence of the room was heavier than the fallen timber. Osric pressed his forehead against Ealhild's, his fingers still tangled in the frozen wool of her shift. His lungs lacked the strength to scream. He shook instead, the grief too vast to fit through his frame. He simply lay there, a survivor by some cruel accident of his own constitution, listening to the wind whistle through the gaps in his ruined walls.
 
 Outside, the storm had left a world painted in flat, unfeeling white.
 

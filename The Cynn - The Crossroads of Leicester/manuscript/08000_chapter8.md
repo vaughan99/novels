@@ -118,7 +118,7 @@ Osric turned to Ealhild. "When did you let Ingi start sharpening my spear?"
 
 "I... hadn't noticed. Ealhild, listen to me... I wasn't... here... a moment ago."
 
-"Yes, I could tell." Ealhild tapped the side of his head. "You wandered off again. You keep escaping into your thoughts when you should be here talking to me about the barley."
+"Yes, I could tell." Ealhild tapped the side of his head. "You wandered off again. You keep escaping into your thoughts when you should be here talking to me about the rye."
 
 "No, I mean... I was about to die."
 

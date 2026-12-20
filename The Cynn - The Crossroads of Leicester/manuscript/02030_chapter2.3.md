@@ -162,9 +162,9 @@ Muninn: "It's beneath all of us. Right there."
 
 ---
 
-All he could manage was a chuckle. "The girls will be most pleased!"
+All he could manage was a chuckle. "The girls will be most pleased..."
 
-His voice words trailed off, and a grim reality took hold. The return of his legs brought with it a cold, unavoidable truth. He could no longer hide behind the lie of York. He had to bury his family.
+His words trailed off, and a grim reality took hold. The return of his legs brought with it a cold, unavoidable truth. He could no longer hide behind the lie of York. He had to bury his family.
 
 For a week, Osric fought the wreckage of his own home. Every day was a grueling cycle of pulling, clearing, and straining against the heavy timbers. He managed to break the sturdy frame of an oak chair, using its long back-post as a makeshift pry-bar for leverage. His muscles, still weak from the poison, screamed under the strain, but bit by bit, the ruins gave way.
 

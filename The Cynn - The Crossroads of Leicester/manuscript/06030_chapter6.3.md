@@ -26,11 +26,11 @@ Cynewulf stepped forward. He took the parchment from the rider’s hand and an e
 
 His fingers unrolled the stiff sheepskin as he walked to _Fer-Main_. He knew the exact formulaic Latin of Æthelstan's chancery. He scanned the lines, his eyes lingering on the green wax seal.
 
-"The script is genuine," Cynewulf said, his voice steady and clear. "The terms are as he says. The ribbon looks authentic, I see the King's arms in the embroidery. However, the salvage rights exclude any lands belonging to the Bishopric of Durham."
+"The script is genuine," Cynewulf said, his voice steady and clear. "The terms are as he says. The ribbon looks authentic, I see the King's arms in the embroidery. However, the salvage rights exclude the estates of St. Cuthbert."
 
 _Fer-Main_ let out a dry, humorless grunt. He looked up at the rider, a cold, knowing smirk playing on his lips.
 
-"Then let's hope the highwaymen have cleared Durham by our arrival," _Fer-Main_ said.
+"Then let's hope the highwaymen have cleared those estates by our arrival," _Fer-Main_ said.
 
 The rider’s jaw settled into iron resolve. But the parchment was already sealed.
 
@@ -38,11 +38,11 @@ The rider’s jaw settled into iron resolve. But the parchment was already seale
 
 _Fer-Main_ stared at him, the silence stretching until it felt like the air itself was hardening. He was looking for the limit of the King's desperation. And the contents of the charter were that limit.
 
-"Fine," _Fer-Main_ said, his voice taking an amusing tone. "We’ll clear the road, men! Bandits in Durham beware... we'll hang their _fully-clothed_ corpses from the trees, for all to see... Pagan _and_ Christian. We’ll leave them as a testament to the King’s justice."
+"Fine," _Fer-Main_ said, his voice taking an amusing tone. "We’ll clear the road, men! Bandits beware... we'll hang their _fully-clothed_ corpses from the trees, for all to see... Pagan _and_ Christian. We’ll leave them as a testament to the King’s justice."
 
 His men laughed.
 
-_Fer-Main_'s voice dropped into a dangerous register. "If the Bishop of Durham has a problem with the view, he can take it up with Witanceaster... and if he wants to stop it, he can send a fast rider with a bag of silver."
+_Fer-Main_'s voice dropped into a dangerous register. "If the Bishop of St. Cuthbert has a problem with the view, he can take it up with Witanceaster... and if he wants to stop it, he can send a fast rider with a bag of silver."
 
 He snatched the charter from Cynewulf’s hands and tucked it into his belt. He looked up at the rider, his eyes cold.
 
