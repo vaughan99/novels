@@ -1,6 +1,6 @@
 import { spawnSync } from 'node:child_process';
 import { buildCommit, buildTimestamp } from './version.mjs';
-import { dirname, resolve } from 'node:path';
+import { dirname, resolve, relative } from 'node:path';
 
 const projectRoot = dirname(process.env.npm_package_json);
 
@@ -91,29 +91,50 @@ export function renderManuscriptDocX(buildDir, mdFile) {
 
 export function renderManuscriptPdf(buildDir, mdFile) {
     console.log('Rendering Manuscript PDF');
-    try {
-        const result = spawnSync(
-            "pandoc",
-            [
-                "manuscript.md",
-                "--defaults=./pandoc/pdf.yaml",
-                `--metadata=build-timestamp:${buildTimestamp}`,
-                `--metadata=build-commit:${buildCommit}`,
-                "--output=manuscript.pdf",
-                "--verbose"
-            ],
-            {
-                stdio: "inherit",
-                shell: false,
-                cwd: buildDir
-            },
+    const inputFile = mdFile ? relative(buildDir, mdFile) : "manuscript.md";
+
+    const result = spawnSync(
+        "pandoc",
+        [
+            inputFile,
+            "--defaults=./pandoc/pdf.yaml",
+            `--metadata=build-timestamp:${buildTimestamp}`,
+            `--metadata=build-commit:${buildCommit}`,
+            "--output=manuscript.pdf",
+            "--verbose"
+        ],
+        {
+            // Ignore stdout (keeps manuscript text out of logs); capture stderr (where Pandoc/LaTeX errors go)
+            stdio: ["ignore", "ignore", "pipe"],
+            encoding: "utf-8",
+            shell: false,
+            cwd: buildDir
+        }
+    );
+
+    if (result.error) {
+        console.error("Failed to launch pandoc:", result.error);
+        throw result.error;
+    }
+
+    if (result.status !== 0) {
+        const stderr = result.stderr || "";
+        // Filter for LaTeX '!' error lines, missing font/package messages, and Pandoc errors
+        const errorLines = stderr
+            .split("\n")
+            .filter(line =>
+                line.startsWith("!") ||
+                /Error|not found|Cannot find|Undefined control sequence/i.test(line)
+            );
+
+        console.error(`Pandoc PDF build failed (exit code ${result.status}):`);
+        console.error(
+            errorLines.length > 0
+                ? errorLines.join("\n")
+                : stderr.slice(-1500) // Fallback: last 1500 chars of stderr if no '!' matched
         );
 
-        if (result.error) {
-            throw result.error;
-        }
-    } catch (err) {
-        console.error('Unable to generate PDF. Latex may not be installed.');
+        throw new Error(`Pandoc exited with status ${result.status}`);
     }
 }
 
