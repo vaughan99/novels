@@ -49,7 +49,9 @@ jobs:
             texlive-luatex \
             texlive-latex-extra \
             texlive-fonts-recommended \
-            fonts-lmodern
+            fonts-liberation \
+            fonts-lmodern \
+            fonts-noto-extra
 
       - name: Verify build tools
         run: |
