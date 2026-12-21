@@ -140,6 +140,7 @@ She arrived at the cottage in five days, a reasonably fast trek. Osric's fyrdmen
 She asked for a small measure of beer and Osric's family copper bowl to prepare her ritual. He obliged his new bride. The copper bowl signified his acceptance of the Freyr-wisdom to the land, and the spirits from the stone. They accepted him as one of their own. The blood and beer were mixed, and she dipped the barley into the paint. She painted two runes on the stone:
 
 ᚠ: Fé, the rune of wealth and cattle, to invoke Freyr’s favor, and
+
 ᛟ: Ōþila, the rune of ancestry and connection, to help the barrow-spirits find their kin.
 
 When Osric asked about the runes, Ealhild smiled. She mentioned that these were the old ways, especially the Ōþila rune, a rune few Northmen used any more. But she patiently explained their meaning. And he tried to understand.
