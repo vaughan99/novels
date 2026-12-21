@@ -1,0 +1,35 @@
+% 1. Font setup for LuaLaTeX (uses system fonts; swap names to any font installed via fc-list)
+\usepackage{fontspec}
+
+% Register Noto Sans Runic as a glyph fallback
+\directlua{
+  luaotfload.add_fallback("runicfallback", {
+    "Noto Sans Runic:mode=harf;",
+  })
+}
+
+% Apply the fallback to both main serif and monospace fonts
+\setmainfont{Liberation Serif}[RawFeature={fallback=runicfallback}]
+\setmonofont{Liberation Mono}[Scale=0.85, RawFeature={fallback=runicfallback}]
+
+% 2. Remove paragraph indentation and add vertical space between paragraphs
+\usepackage{parskip}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.8em}
+
+% 3. Force code blocks to wrap cleanly across lines instead of overflowing
+\usepackage{fvextra}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,breakanywhere,commandchars=\\\{\}}
+
+% 4. Prevent orphan/widow single lines at page breaks
+\widowpenalty=10000
+\clubpenalty=10000
+
+% 5. Reduce the huge default top drop above chapter headings
+\usepackage{titlesec}
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries}
+  {\chaptertitlename\ \thechapter}
+  {10pt}
+  {\Huge}
+\titlespacing*{\chapter}{0pt}{0pt}{20pt}

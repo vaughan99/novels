@@ -1,6 +1,6 @@
 # A Cynn Short Story: The Afterlife
 
-After a short walk through the margins of their last story, they found themselves at the boundary of the mortal world. With one more step, they crossed into the Afterlife.
+After a short walk through the margins of their last story, Huginn, Muninn, Steve's eyeball, and Odin found themselves at the boundary of the mortal world. With one more step, they crossed into the Afterlife.
 
 They had arrived at _The Afterlife Commons_, a place where every tradition maintained a road back to its own eternity, yet all shared this space. It resembled a fairground, with a broad green field fading into mist at the edges.
 

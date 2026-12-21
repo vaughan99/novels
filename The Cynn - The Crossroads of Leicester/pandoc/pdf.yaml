@@ -1,13 +1,30 @@
 from: markdown
 standalone: true
-toc: true
-toc-depth: 2
-
 metadata-file: pandoc/metadata.yaml
-
 resource-path:
   - .
-
-pdf-engine: lualatex
-
 verbosity: ERROR
+
+
+# Engine & structure
+pdf-engine: lualatex
+toc: true
+toc-depth: 2
+top-level-division: chapter
+include-in-header:
+  - pandoc/kdp-print.tex
+
+# Equivalent to -V flags
+variables:
+  documentclass: book
+  classoption:
+    - openany
+  fontsize: 11pt
+  linestretch: 1.15
+  geometry:
+    - paperwidth=6in
+    - paperheight=9in
+    - inner=0.85in
+    - outer=0.65in
+    - top=0.75in
+    - bottom=0.75in
