@@ -100,6 +100,7 @@ export function renderManuscriptPdf(buildDir, mdFile) {
                 `--metadata=build-timestamp:${buildTimestamp}`,
                 `--metadata=build-commit:${buildCommit}`,
                 "--output=manuscript.pdf",
+                "--verbose"
             ],
             {
                 stdio: "inherit",
