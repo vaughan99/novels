@@ -51,7 +51,7 @@ jobs:
             texlive-fonts-recommended \
             fonts-liberation \
             fonts-lmodern \
-            fonts-noto-extra
+            fonts-noto-core
 
       - name: Verify build tools
         run: |
