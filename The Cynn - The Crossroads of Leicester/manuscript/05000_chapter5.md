@@ -108,7 +108,7 @@ The old bathhouse behind the Jewry Wall was being slowly and painstakingly excav
 
 ---
 
-Huginn: "I don't remember, brother. Which Roman god was it?"
+Huginn: "I don't remember, brother. Which god was it?"
 
 Muninn: "Hercules. Statues devoted to him were common in Roman bathhouses. His arm had fallen off."
 
