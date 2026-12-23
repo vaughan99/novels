@@ -104,7 +104,19 @@ But he had never seen the Forum so scarred. Danes were pulling barricades from t
 
 He stepped towards the Old Frith. He didn't expect to see piles of rubble.
 
-The old bathhouse behind the Jewry Wall was being excavated. Before him lay untidy heaps of marble, brick, timber, roof tile, and broken stone.
+The old bathhouse behind the Jewry Wall was being slowly and painstakingly excavated. Next to it, ground that had once belonged to the Old Frith was now called the Yardworks. Before him lay untidy heaps of marble, whole bricks, roof tiles, and broken plaster. A lime kiln stood in one corner, and a large swath of staked-off ground contained slaked lime pits covered beneath a thin layer of water. Inside a small timber tool house rested iron picks, spades, wedges and hammers. Finally, a small parcel of land was devoted to statuary finds. One such statue was a Roman god awaiting a new life as a rich thegn's porch ornament. 
+
+---
+
+Huginn: "I don't remember, brother. Which Roman god was it?"
+
+Muninn: "Hercules. Statues devoted to him were common in Roman bathhouses. His arm had fallen off."
+
+Huginn: "So had his... pride."
+
+Muninn: "Huginn. There are children present."
+
+---
 
 Cynewulf scoured the Old Frith with his eyes, like a wolf searching for another who had lost its pack. A man in a hurry to reach his wife was already on the road. A man eager to sow his fields was packing his cart. The men lingering over their broth interested him most.
 
