@@ -334,11 +334,11 @@ Grinjaw began. "I see the anger in your eyes. I see his words turned to rot in y
 
 He started pacing before them, staring at each man as he spoke.
 
-"Did you see the fyrd as we left town, brothers? They were the oath-breakers. With Tyr as our witness, they broke the oath with _their_ church by taking the southern wall."
+"Did you see the fyrd as we left town, brothers? They were the oath-breakers. With Tyr as our witness, they broke the oath with _their_ church."
 
 Grinjaw motioned for them to gather forward, and held his hand to his wolf's ear.
 
-"Did they listen to me when Oda ignored their own peace and stormed the southern wall?"
+"Did they listen to me when Oda ignored their own peace and stormed the villagers' wall?"
 
 "NO!"
 
