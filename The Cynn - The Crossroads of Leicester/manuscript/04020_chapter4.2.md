@@ -143,7 +143,9 @@ But when the moon climbed high, Elswyth woke.
 
 The felling of large trees was still difficult for Elswyth. Her frame was muscular for a girl of eleven winters, but the iron oak resisted the bite of the felling axe. She began by dragging the fallen limbs where she found them.
 
-She revived her father’s trade entirely by herself. A clamp demanded watching through both day and night, and more than two required more eyes than she possessed. A single shift in the wind could drive breath beneath the earthen covering, turning a slow smolder into a hungry fire and exposing her to anyone watching from the hill. Yet she had the gnome’s rhythmic training.
+She revived her father’s trade entirely by herself. A clamp demanded watching through both day and night, and more than two required more eyes than she possessed. She alternated her burns, returning to her hut when both clamps were at rest.
+
+A single shift in the wind could drive breath beneath the earthen covering, turning a slow smolder into a hungry fire and exposing her to anyone watching from the hill. Yet she had the gnome’s rhythmic training.
 
 She read the clamp’s heat in the faint shimmer rising against the stars and knew the wood was cooking by the sweet, heavy scent of sap and smoke. Where she suspected a hot place, she flicked a few drops of water onto the packed earth and watched how quickly they vanished into steam.
 
@@ -166,9 +168,9 @@ everything drinks the moon in!”
 
 Half-turn. Skip, skip, cross. Half-turn again. Her hair flew wild as she laughed and wheeled around the singing coal. After a minute, she stopped, dizzy from the spinning and skipping. She fell on her rump and giggled.
 
-She yelled. "WOOOO!" and held the coal up to the stars, as if to prove to them she could do it.
+She yelled, "WOOOO!" and held the coal up to the stars, as if to prove to them she could do it.
 
-She fell back into the cold clamp, the ash mingling with her hair.
+Elswyth fell back into the cold clamp, the ash mingling with her hair.
 
 "I did it, father," was the only left for her to say.
 
@@ -240,11 +242,11 @@ Elswyth finally managed to speak. "Why... are you helping me?"
 
 She stepped down from her ladder once more.
 
-"Besides, having a coaler-ghost around is exactly what Under-Geat needs. The gossips did need something else to talk about besides me. Old Judith started going on and on about the smell of your fire from across the Soar. By the time she'd finished her story, you were the Coaler-Wight. Best be careful where your smoke travels, and how high you let the fire get."
+"Besides, having a coaler-ghost around is exactly what Under-Geat needs. The gossips did need something else to talk about besides me. Old Judith started going on and on about the smell of your fire from across the Soar, and the strange sounds of 'Wooo' coming from your family's old clamp. By the time she'd finished her story, you were the Coaler-Wight. Best be careful where your smoke travels, and how high you let the fire get. And next time... find another way to celebrate. Hmmm?"
 
 Shadow-Wife turned towards her cottage by the graves. "Now, go fetch your sacks. You'll find the cowl folded at the foot of the cross."
 
-She dug in the refuse piles of the yardworks and foundry, looking for torn sacks. There were several. She took every sack she could find. Moving along to the casting refuse, she found a sliver of brass no bigger than her thumb. With a little filing, it would make a fine needle. Lastly, she found the flashing and sprues of a bell-casting. These would make good wedges until proper iron ones could be bought.
+Elswyth dug in the refuse piles of the yardworks and foundry, looking for torn sacks. There were several. She took every sack she could find. Moving along to the casting refuse, she found a sliver of brass no bigger than her thumb. With a little filing, it would make a fine needle. Lastly, she found the flashing and sprues of a bell-casting. These would make good wedges until proper iron ones could be bought.
 
 She also found the cowl beneath the last cross of the graveyard, just as Shadow-Wife had said.
 
@@ -332,9 +334,9 @@ Bread and Butter, his oxen, looked at each other for a long moment. Elswyth thou
 
 Long-Mile wiped the tears of joy from his eyes.
 
-"And who would believe me anyway? I keep everyone's secrets, child."
+"And who would believe me anyway? 'Woooo! WOOOOOOOO!' Haha! That was you? I keep everyone's secrets, child."
 
-He stroked his thin wispy beard.
+He stroked his thin, wispy beard.
 
 "No, I'm just _Long-Mile_. Everyone's friend, but no one's _court sage_. Words flow into these ears, child, but they don't leave the lips. You'd be surprised what folk will tell a carter. And 'ole Bread and Butter here pick up bits of conversation too, I'm sure."
 

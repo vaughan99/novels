@@ -16,7 +16,9 @@ A veteran turned on the road, looking back at a hundred men with shields and spe
 
 Cynewulf, also of Leicester, was strong and salt-bearded, yet weary. A priest at first, he gave up that life for the life of a soldier and highwayman. He had the cake of the road stuck to him, a tired mercenary in this war, fighting for the Saxons. His Welsh warband with the striking cloaks brought him to Leicester. He had returned his cloak to them, the final act of separation from one of the most memorable companies ever to go to war. They were harassing Viking reinforcements from York and had been very effective.
 
-The moment their campaign ended, their charter bid them return home. They traded farewells, their road taking them north and then west to Powys. Cynewulf watched them disappear down the road until they were little more than colored specks against the spring hills. Only then did he turn south back toward Leicester. The road felt quieter without them.
+The moment their campaign ended, their charter was specific about when they were to return home. They wanted to leave well before that time came.
+
+They traded farewells, their road taking them north and then west to Powys. Cynewulf watched them disappear down the road until they were little more than colored specks against the spring hills. Only then did he turn south back toward Leicester. The road felt quieter without them.
 
 Cynewulf had the bearing of a soldier. His byrnie... once a proud shirt of black interlocking iron mail... was threadbare and sagging, missing clusters of rings that had rusted away and been crudely patched. Underneath the iron, he wore a quilted weapon-shirt of heavy linen. The quilting threads had snapped in dozens of places, allowing the dirty flax stuffing to leak out of the tears like tufts of sheep's wool. It was stiff with the salt of old sweat, and the shoulders were stained a deep, bloody orange where the rusting mail had bled into the fabric. His muddy cloak and boots once belonged to Danes until very recently. At his hip hung an aging langseax whose edge rippled with shallow waves, the mark of a blade that had survived many battles and nearly as many blacksmiths. His shield had been split to splinters in the road engagements, and was gone. What little wealth he possessed came from the battlefield: fragments of silver, steel, and bronze scavenged from the fallen and not yet traded to the smiths for coin.
 
@@ -270,7 +272,7 @@ Grinjaw, ever an eye of the hunter, spotted the wagons and their guardians. His 
 
 He saw the fyrdmen smiling and laughing. He saw the pursing of Galindo's lips. He saw the strain on Murdock's face as a new band of warriors were listening to him about the wagons.
 
-He knew that his baggage train was going to have a much smaller escort than before.
+He knew that this baggage train was going to have a much smaller escort than before.
 
 From behind the canvas, Elswyth peered out to see Grinjaw. She caught her breath.
 

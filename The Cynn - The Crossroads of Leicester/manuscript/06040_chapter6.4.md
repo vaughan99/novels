@@ -148,7 +148,7 @@ Cynewulf expected the other Griffons to be waiting as well. He asked, "Where are
 
 The guard shrugged. "Your friends left to join the carts. They seemed eager."
 
-He found the King's baggage train, but not the Griffons wagons. He found a carter who had witnessed two men arriving with an extra horse, saying that they were the last of the Griffons and that they were heading back to Frankia. They took command of the remaining Griffon wagons, bidding the drivers move quickly, and they left. The surviving Griffons took everything.
+He found the King's baggage train, but not the Griffons wagons. He found a carter who had witnessed two men arriving with an extra horse, saying that they were the last of the Griffons and that they were heading back to Frankia. They took command of the remaining Griffon wagons, bidding the drivers move quickly, and they left. The other two Griffons took everything.
 
 All Cynewulf had was his armor, a shield, and his langseax. He had no coin, no supplies, and now, no army or lord to hire him.
 
