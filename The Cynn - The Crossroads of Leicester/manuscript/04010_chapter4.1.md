@@ -28,19 +28,19 @@ Huginn: "I remember now. Splendid game. A hundred men screaming, broken shins, m
 
 Just below the top of the hill was a large wooden gate set into an ancient Roman wall patched with timber. It was known as the Shadow Gate. The hamlet took its name from being under that gate, and it formed the center of the hamlet's social life.
 
-Beyond the _Shadow Gate_ lay the _Old Frith_, a broad yard of compacted earth worn hard by countless feet in the centuries since the Romans departed. On fair days it served as the Church's market, where villagers traded beneath the open sky. At _Easter_ and on the _Feast Day of St. Augustine_, however, the yard filled with hundreds of the faithful gathered for worship.
+Beyond the Shadow Gate lay the Old Frith, a broad yard of compacted earth worn hard by countless feet in the centuries since the Romans departed. On fair days it served as the Church's market, where villagers traded beneath the open sky. At Easter and on the Feast Day of St. Augustine, however, the yard filled with hundreds of the faithful gathered for worship.
 
-The _Old Frith_ was also shared with the neighboring _Church of St. Martin_. Each _Martinmas_, a procession of livestock wound from _Saturday Market_ to the _Old Frith_, where the priests of both churches blessed the animals before winter set in.
+The Old Frith was also shared with the neighboring Church of St. Martin. Each Martinmas, a procession of livestock wound from Saturday Market to the Old Frith, where the priests of both churches blessed the animals before winter set in.
 
-The villagers were commonfolk whose livelihoods centered on the church. They would bring their wares to the _Shadow Gate_ and wait for the creak of the old oak doors.
+The villagers were commonfolk whose livelihoods centered on the church. They would bring their wares to the Shadow Gate and wait for the creak of the old oak doors.
 
-Once open, they would file into the _Old Frith_, setting up stalls, telling gossip, and making exchanges. During the day, the gate would open and the clergy would mingle, telling stories, and offering advice and prayers. Vendors from inside Leicester would arrive to the _Old Frith_.
+Once open, they would file into the Old Frith, setting up stalls, telling gossip, and making exchanges. During the day, the gate would open and the clergy would mingle, telling stories, and offering advice and prayers.
 
-All business was conducted under the watchful eyes of two large stone face masks facing into the _Old Frith_.
+All business was conducted under the watchful eyes of two large stone face masks facing into the Old Frith.
 
-_Blackjoy_ was the one whose jaw was clenched and whose eyes were narrow. He was neither sad nor angry; he was more concerned and dutiful. The commoners said he was the watcher of the "bitter harvest". The villagers swore that _Blackjoy's_ expression grew darker when a man lost his last coin or when a bell tolled for a child. When priests would settle a squabble over a price or a deal gone wrong, they would ask both to swear to the deal with a hand squarely placed on _Blackjoy_. The church kept a tithe collection basket directly under him, and some commoners swore that by tithing to _Blackjoy_, they were buying their good luck back from him.
+Blackjoy was the one whose jaw was clenched and whose eyes were narrow. He was neither sad nor angry; he was more concerned and dutiful. The commoners said he was the watcher of the "bitter harvest". The villagers swore that Blackjoy's expression grew darker when a man lost his last coin or when a bell tolled for a child. When priests would settle a squabble over a price or a deal gone wrong, they would ask both to swear to the deal with a hand squarely placed on Blackjoy. The church kept a tithe collection basket directly under him, and some commoners swore that by tithing to Blackjoy, they were buying their good luck back from him.
 
-_Morning-Eye_ was the smiling one, his eyes turned east toward the rising sun. He held the day-bell, the small bell mounted on his post to announce the opening of the Gate each morning just before Lauds[^Lauds], and its closing each evening just after Vespers[^Vespers]. Villagers would jostle to be the ones under his nose when the trading began. His nose was considered the best of luck, and deals conducted there were considered the most fair. The children liked to rub his face, particularly his cheeks, to tell the next day's weather. Once the trading was done, people would gather before _Morning-Eye_ to talk of the day's business. Groups of villagers would then walk to the church to attend Vespers. Once the day-bell rang a second time, they would leave the Old Frith for the day.
+Morning-Eye was the smiling one, his eyes turned east toward the rising sun. He held the day-bell, the small bell mounted on his post to announce the opening of the Gate each morning just before Lauds[^Lauds], and its closing each evening just after Vespers[^Vespers]. Villagers would jostle to be the ones under his nose when the trading began. His nose was considered the best of luck, and deals conducted there were considered the most fair. The children liked to rub his face, particularly his cheeks, to tell the next day's weather. Once the trading was done, people would gather before Morning-Eye to talk of the day's business. Groups of villagers would then walk to the church to attend Vespers. Once the day-bell rang a second time, they would leave the Old Frith for the day.
 
 [^Lauds]: Lauds: The Christian morning prayer service, traditionally celebrated at daybreak.
 
@@ -76,15 +76,15 @@ Muninn: "Now I know exactly how Blackjoy feels."
 
 ---
 
-Beyond the _Old Frith_, the _Mission Quarter_ spread across the hillside. Graves lined the western wall. Nearby stood the _Yardworks_, where timber, stone, brick, statues, and sand reclaimed from the ancient bathhouse and Roman walls found new purpose. There stood a bell-foundry, _Carter's Row_ with its carting warehouses and ox-pens, and the great carpentry workshops, while the church itself overlooked a quiet cluster of priest-homes.
+Beyond the Old Frith, the Mission Quarter spread across the hillside. Graves lined the western wall. Nearby stood the Yardworks, where timber, stone, brick, statues, and sand reclaimed from the ancient bathhouse and Roman walls found new purpose. There stood a bell-foundry, Carter's Row with its carting warehouses and ox-pens, and the great carpentry workshops, while the church itself overlooked a quiet cluster of priest-homes.
 
-Elswyth's family were coal-burners originally from the Saxon heartland, the town of _Witanceaster_ to the southwest. They prepared charcoal for the forges and the Church. As more local families entered the trade, each load of charcoal brought fewer pennies than the last. Their access to the wood-lots was getting more difficult as well. 
+Elswyth's family were coal-burners originally from the Saxon heartland, the town of Witanceaster to the southwest. They prepared charcoal for the forges and the Church. As more local families entered the trade, each load of charcoal brought fewer pennies than the last. Their access to the wood-lots was getting more difficult as well. 
 
 All they needed for their trade were their axes, coal-rakes, shovels and a tinder box, so they packed up their few belongings and moved on.
 
 Whispers carried on the wind from Leicester promised deep woods and the steady demand of war-forges and bell-founders. Leicester was part of the Five Boroughs of the Danelaw, and saw its fair share of banditry and war. Fortunately for them the wars and the Church were steady customers. Weapon-forges and casting-pits for bells and crosses were always hungry for more coal.
 
-The road was long and dangerous, but when they arrived, they found there was room for honest coalers to ply their trade. The only space for their new home in Under-Geat was next to the Roman graveyard, at the foot of the hill. They built their hearth with stone from the Roman wall, as many had done.
+The road was long and dangerous, but when Elswyth's family arrived, they found there was room for honest coalers to ply their trade. The only space for their new home in Under-Geat was next to the Roman graveyard, at the foot of the hill. They built their hearth with stone from the Roman wall, as many had done.
 
 They staked a claim to a small unused knoll on the opposite bank of the Soar, which led to the sprawling Charnwood beyond. It was close enough to the road for a carter to reach them, but far enough from the village that the smoke troubled no one. There they prepared their charcoal clamps, slowly turning Charnwood's timber into the fuel that fed Leicester's forges and bell-pits.
 
@@ -106,7 +106,7 @@ Air rushed into the mound. The buried charcoal brightened from red to orange, an
 
 There was a moment, he said, when the coal had swallowed enough moonlight.
 
-"Time it to your heartbeat, Meadow-bud. You'll know when you have it just... right."
+"Time it to your heartbeat, Meadow-bud," he told Elswyth. "You'll know when you have it just... right."
 
 Wait too little, and it remained ordinary charcoal.
 
@@ -207,7 +207,7 @@ Wood-gnomes, she was taught, were shy and humble creatures, but were nothing to 
 
 He was smaller than her, perhaps as tall as a hog, and dressed simply in traveling clothes: forest green breeches and matching shirt, and a coat made of woven bast from the linden tree. He had a stocking hat, ruddy brown and damp, on his blank-faced head. He barely had a few tufts of white hair poking out innocently from under the stocking hat pulled close to the brow. On his feet were shoes, also of woven bast, and his footfall was free and soundless.
 
-He smiled, "Well it's a girl. Well, hello '_Meadow-bud_'."
+He smiled, "Well it's a girl. Hello '_Meadow-bud_'."
 
 He used the nickname her father would use. It gave her a small sense of ease, as it was a common nickname given to girls near the wood. But she also resented it, because she was so much more.
 
@@ -261,7 +261,7 @@ His pipe was almost out, and he looked down at it with a small curled eyebrow. H
 
 "Look there, you've barely touched your supper," Fussleton pointed, his tone shifting to one of mild, sophisticated disappointment. "Creamed morel and chanterelle soup, finished with a hint of wild garlic and sweet cicely. And the squirrel, roasted over oak-heart embers until the meat pulls clean from the bone, then dusted with a pinch of wood sorrel for brightness. You’ll hardly find a better forest-meal. It’s a shame to let such delicate flavors go to waste."
 
-He reached for a small, polished horn hanging from his belt and produced a tiny, carved bone spoon. With the precision of a jeweler, he dusted a pinch of grey, coarse salt over the soup. He pushed the soup closer to her, and the plate of squirrel. "Now eat! Your training, Meadow-bud, starts tomorrow."
+He reached for a small, polished horn hanging from his belt and produced a tiny, carved bone spoon. With the precision of a jeweler, he dusted a pinch of grey, coarse salt over the soup. He pushed the soup closer to her, and the plate of squirrel. "Now eat, Meadow-bud! Your training starts tomorrow."
 
 ---
 

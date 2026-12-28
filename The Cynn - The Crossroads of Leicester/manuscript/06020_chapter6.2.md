@@ -46,11 +46,11 @@ The leader cut him off. "You're a thief and a liar. Around here, we're honest ba
 
 "And manicured hands," the third added.
 
-The leader stepped forward, leveling his spear at Cynewulf's throat. "Leave the sack. Leave the chest. Run back to your altar and bible, before we see if your blood runs as red as sacramental wine."
+The leader stepped forward, leveling his spear at Cynewulf's throat. "Leave the sack. Leave the chest. Run back to your altar and Bible, before we see if your blood runs as red as sacramental wine."
 
 Cynewulf's mind raced. The ember-hate of his youth flared, but so did the cold instinct of survival. He looked at the three spears.
 
-With a grunt, he swung the heavy sack of silver into the leader's face.
+With a grunt, he swung the heavy sack of silver plates into the leader's face.
 
 Metal clattered against bone. The man sprawled into the mud.
 
@@ -230,9 +230,7 @@ Fer-Main turned away, then paused.
 
 His seriousness cut like a razor.
 
-Without hesitating, Cynewulf said:
-
-"The secrets of the scriptorium."
+Without hesitating, Cynewulf replied, "The secrets of the scriptorium."
 
 Fer-Main went still.
 

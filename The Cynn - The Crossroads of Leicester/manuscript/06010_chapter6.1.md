@@ -12,7 +12,7 @@ These were the old days of the confessional, when the priest sat openly among th
 
 Cynewulf's father stood behind him, his eyes bent somberly at his child confessing before the seated priest.
 
-"Father, my name is Cynewulf... son of Godric. There is a heat in me," he whispered. "I looked at my best friend Ordgar and... I wished him into the fire. We were picking through the iron bits meant for my father's small nail-forge, and he found a garnet. I'm told such things are rare. Garnets are swallowed by smelt-fire. I was jealous of the prized bauble he had found, and I wanted it for myself. And then the forge-spark jumped. I watched him burn, and for a heartbeat, I did not move."
+"Father, my name is Cynewulf... son of Godric. There is a heat in me," he whispered. "My best friend Ordgar and I were picking through the iron bits meant for my father's small nail-forge, and he found a garnet. I'm told such things are rare. Garnets are swallowed by smelt-fire. I was jealous of the prized bauble he had found, and I wanted it for myself. I pushed him towards the forge. The forge-spark jumped, and his clothes caught fire. I watched him burn, and for a heartbeat, I did not move."
 
 His friend was not terribly injured that day, but accusations were made, and they were no longer friends.
 
@@ -20,9 +20,9 @@ His friend was not terribly injured that day, but accusations were made, and the
 
 He released his grip on Cynewulf's shoulder and consulted the penitential, a book of soul-tariffs.
 
-The book snapped closed.
+The book snapped closed. The priest looked at Cynewulf's father, then at the boy. He smiled weakly.
 
-"Cynewulf, you shall serve the bell-pits of the church from now through Lent. You will know the bite of embers on your skin and the glow-heat of the castings. Do this, and your sin shall be forgiven. Go forth, report this to your father, and steel yourself to the bell-master."
+"Cynewulf, you shall serve the bell-pits of the church from now through Lent. You will know the bite of embers on your skin and the glow-heat of the castings. Do this, and your sin shall be forgiven. Steel yourself to the bell-master."
 
 The confession that day brought him to the church.
 
@@ -134,17 +134,15 @@ As Godric's reputation grew, his absences lengthened. Father and son still worke
 
 Cynewulf was proud of him.
 
-Usually. When a bishop praised Godric's ingenuity, warmth came first. Then a tiny ember of resentment glowed beneath Cynewulf's ribs before he smothered it in shame.
+Usually.
 
-The praise belonged to Godric.
+When a bishop praised Godric's ingenuity, warmth came first. Then a tiny ember of resentment glowed beneath Cynewulf's ribs before he smothered it in shame.
 
-He knew that.
-
-Why, then, did the ember refuse to die?
+The praise belonged to Godric. He knew that. Why, then, did the ember refuse to die?
 
 And the Road seemed always to pass through Leicester without stopping for him. Cynewulf wondered what lay beyond the next hill. Surely every road eventually led to another church. And every church had use for another priest.
 
-Years passed, and his apprenticeship came to its proper end. Before the altar he knelt, received the laying on of hands, and rose a deacon.
+Finally, his apprenticeship came to its proper end. Before the altar he knelt, received the laying on of hands, and rose a deacon.
 
 The work changed little. He still swept the nave, prepared the altar, and tended the bells.
 
@@ -242,9 +240,7 @@ Cynewulf thought hard.
 
 _What could I possibly prescribe for such a man?_
 
-As he reached for his penitential, the shepherd leaned close.
-
-With one final, smiling breath, he spoke in perfect Latin:
+As he reached for his penitential, the shepherd leaned close. The smell of lanolin wafted over Cynewulf's nose, and the shepherd's breath felt like a cold breeze. He spoke in perfect Latin:
 
 "Memento mei bene."
 
@@ -254,11 +250,9 @@ _Remember me well?_
 
 He snapped his eyes upward.
 
-The grey shepherd was already halfway out the door.
+The grey shepherd was already walking away and was halfway out the door. Cynewulf couldn't remember hearing the knock of the staff, the shuffle of his retreat, or even sensing the shift of the shepherd's presence when he rose from the ground.
 
-Cynewulf couldn't remember hearing the knock of the staff or the shuffle of his retreat.
-
-That last confession struck him as odd.
+And that last confession struck him as odd.
 
 _Trained dogs? Who was this shepherd? How did he know Latin when he could barely speak English?_
 

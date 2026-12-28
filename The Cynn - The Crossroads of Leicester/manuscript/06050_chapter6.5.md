@@ -48,7 +48,7 @@ Madoc reached into a small wooden cup on his belt covered with a leather strap. 
 
 Cynewulf frowned, eyeing the strange clay sphere. "It’s just a tiny clay pot?"
 
-"Fermented sheep's stomach and our lovely botanicals, whichever are in season. We have spurge-milk, nettle-burn, hellebore, wild leeks, and... oh yes, foul iris. We mix that with tallow and crushed Church's saintly glass," Madoc corrected, his grin widening. "They ferment _beautifully_ with age and get kissed by wax. Once they're done, we clean them up and they're ready for gifting to the shield-wall. It doesn't kill, but it smells, stings, and clings to everything. If the bishop's not looking, we call out curses in Welsh to make them think they've been bewitched! And a _fyrdman_ who flees because he thinks he's cursed is just as good as a dead one. He should be thanking us for saving his life! Ha ha ha!"
+"Fermented sheep's stomach and our _lovely_ botanicals, whichever are in season. We have spurge-milk, nettle-burn, hellebore, wild leeks, and... oh yes, foul iris. We mix that with tallow and crushed Church's saintly glass," Madoc corrected, his grin widening. "They ferment _beautifully_ with age and get kissed by wax. Once they're done, we clean them up and they're ready for gifting to the shield-wall. It doesn't kill, but it smells, stings, and clings to everything. If the bishop's not looking, we call out curses in Welsh to make them think they've been bewitched! And a _fyrdman_ who flees because he thinks he's cursed is just as good as a dead one. He should be thanking us for saving his life! Ha ha ha!"
 
 Cynewulf stared at the tiny pot. He thought of the stained glass he had once cleaned in the nave, the light filtering through the saints and martyrs. Now, that same light was being used to turn men into cursed frightened animals.
 
@@ -76,15 +76,15 @@ Madoc's face grew hot. "I'll not have you insult my blade, woman!"
 
 Milli smiled, staring into Madoc's eyes. "It's no insult, Madoc. 'Twas made in a Powys forge and graced by the holy water of Sant Padrig himself. Tauawt knows which side of the border to lash."
 
-He slid the blade back into its sheath.
+He smiled at Milli, and slid the blade back into its sheath.
 
-Without warning, Madoc’s hand blurred. Before Cynewulf could even blink, a hidden iron shank pressed against his ribs. It was a simple, needle-sharp spike that Madoc had slipped past his guard. 
+Without warning, Madoc’s other hand snapped forward. Before Cynewulf could even blink, a hidden iron shank pressed against his ribs. It was a simple, needle-sharp spike that Madoc had slipped past his guard. 
 
 Madoc held it there for a heartbeat, his grin wide and mocking, before sliding it back into a locking wrist sheath in his bracer.
 
-Milli winked.
+Milli winked at Cynewulf, evidently proud of her role in the distraction.
 
-"See?!" Madoc laughed, his eyes dancing. "You never know what to expect from us. A man who relies on his blade is a man who’s already half-dead, Saxon. A man who relies on his _guile_? He’s the one who gets to go home and drink the ale."
+"See?!" Madoc laughed, his eyes dancing. "You never know what to expect from us. A man who relies on his blade is a man who’s already half-dead, Saxon. A man who relies on his _guile_, the _guile_ of those around him? He’s the one who gets to go home and drink the ale."
 
 Cynewulf looked at the spot where the shank had been. Any other day, that move would have had Cynewulf unsheathing his blade and testing Madoc's mettle.
 
@@ -126,7 +126,7 @@ Milli gave Madoc a nasty stare, then turned to Cynewulf to offer more advice. "A
 
 "Until we can trust him with hair again." Milli said, under her breath.
 
-Madoc turned back toward Cynewulf at the entrance to his tent. "Beyond that? There's no _right_ way to fight with us. Find a problem, solve it, and keep up. And for the Love of God man, watch your feet. Ha Ha!"
+Madoc turned back toward Cynewulf at the entrance to his tent. "Beyond that? There's no _right_ way to fight with us. Find a problem, solve it, and keep up. And for the love of God man, watch your feet. Ha Ha!"
 
 The company laughed along with Madoc, even Milli and Baldy.
 
@@ -174,7 +174,7 @@ Still nothing.
 
 Only after they were gone did Madoc quietly raise two fingers.
 
-Every _Dragon_ seemed to wake at once.
+Every Welshman seemed to wake at once.
 
 Hands drifted to slings and wooden toggles. Clay pots changed owners. Baldy crept toward the roadside with a single Dragon's Breath pot in his hand, and a seax on his belt.
 

@@ -4,7 +4,7 @@ _What is a wound? It is not merely the absence of skin or the parting of flesh. 
 
 _These are the lessons of the Wound._
 
-The remnants of the band were six shadows moving through the Northumbrian mist, their horses gaunt and stumbling. They did not speak of the Wall. They did not speak of _Fer-Main_. To speak of them would be to touch the raw, weeping edge of the injury, and none of them had the strength to endure the pain of it.
+The remnants of the band were six shadows moving through the Northumbrian mist, their horses gaunt and stumbling. They did not speak of the Wall. They did not speak of Fer-Main. To speak of them would be to touch the raw, weeping edge of the injury, and none of them had the strength to endure the pain of it.
 
 Cynewulf felt the world through a veil of agony. Every movement was a fresh cut. The rhythm of the horse’s gait, the bite of the wind, the smell of the damp earth... it all felt like salt rubbed into an open sore. He remembered the five minutes at the Wall with the clarity of glacier water. The perfect, disciplined machine he had worshipped was dismantled in the time it took to draw a long breath.
 
@@ -102,7 +102,7 @@ Cynewulf could barely contain himself. He dropped to his knees, crossed himself,
 
 He finally looked up. His eyes were like flint, devoid of pity. "Where is the banner, rider? And why does the vanguard smell of the grave?"
 
-"I barely saw the engagement, your grace. _Fer-Main_ split his forces. I was the diversion, sent to distract the ten at the gate. The rest found a gap to exploit, and committed. That's when the horde descended. The few in our number charged the gate to help the other _Griffons_ but it was too late. The number was beyond count, one hundred, perhaps more. _Fer-Main_ was pinned to the wall. There was nothing I could do."
+"I barely saw the engagement, your grace. Fer-Main split his forces. I was the diversion, sent to distract the ten at the gate. The rest found a gap to exploit, and committed. That's when the horde descended. The few in our number charged the gate to help the other Griffons but it was too late. The number was beyond count, one hundred, perhaps more. Fer-Main had no options. There was nothing I could do."
 
 "Except... save your skin."
 
@@ -114,9 +114,9 @@ Aethelstan held up his hand to silence Cynewulf.
 
 The squires had started whispering, but quickly laid their polishing cloths on the ground and rushed out of the tent. The bishop ordered the tent flaps sealed and informed the guard to hold the squires and allow no visitors.
 
-Æthelstan went still.  He was searching for the lie. He knew the _Griffons_. He had paid for their crossing from Frankia and their reputation. He knew that if they were gone, the cost was not just gold, but the entire momentum of his campaign.
+Æthelstan went still.  He was searching for the lie. He knew the Griffons. He had paid for their crossing from Frankia and their reputation. He knew that if they were gone, the cost was not just gold, but the entire momentum of his campaign.
 
-"Prepared," Æthelstan repeated, the word tasting like ash in his mouth. He walked to the oak cross where his mail hung, his fingers brushing the cold steel of the hauberk. "_Fer-Main_ was a veteran of the southern marches. He did not lose forty lances to a 'ruse' unless the ground was already poisoned."
+"Prepared," Æthelstan repeated, the word tasting like ash in his mouth. He walked to the oak cross where his mail hung, his fingers brushing the cold steel of the hauberk. "Fer-Main was a veteran of Frankia's southern marches. He would not have lost forty lances to a 'ruse' unless the ground was already lost."
 
 He turned, his movements fluid and predatory. "If you are lying, rider, I will have you hung from the highest tree on Dere Street before the sun sets. If you are telling the truth, you have brought me the death of my vanguard."
 
@@ -142,11 +142,13 @@ He finally raised his head, his eyes cold and dismissive. "Go. Join the baggage 
 
 Æthelstan looked up at the bishop. "Secure the silence of those squires." The bishop nodded.
 
-Cynewulf stood, his body aching, his soul hollowed out. He turned and walked out of the pavilion, leaving the King to his maps and his secrets. His shield and langseax were returned by the King's guard. "But where are the other two Griffons?"
+Cynewulf stood, his body aching, his soul hollowed out. He turned and walked out of the pavilion, leaving the King to his maps and his secrets. His shield and langseax were returned by the King's guard.
 
-"Your friends left to join the carts. They seemed eager."
+Cynewulf expected the other Griffons to be waiting as well. He asked, "Where are the other two Griffons?"
 
-He found the baggage train and eventually someone who knew the fate of the wagons. Two men arrived with an extra horse, saying that they were the last of the _Griffons_ and that they were heading back to Frankia. They bid the drivers move quickly, and they left. They took everything.
+The guard shrugged. "Your friends left to join the carts. They seemed eager."
+
+He found the King's baggage train, but not the Griffons wagons. He found a carter who had witnessed two men arriving with an extra horse, saying that they were the last of the Griffons and that they were heading back to Frankia. They took command of the remaining Griffon wagons, bidding the drivers move quickly, and they left. The surviving Griffons took everything.
 
 All Cynewulf had was his armor, a shield, and his langseax. He had no coin, no supplies, and now, no army or lord to hire him.
 
@@ -184,7 +186,7 @@ With time, he had run out of bands to join. He found himself alone once more.
 
 The first freeze of November 942 arrived with a cruelty that felt personal. It turned the mud of the Midlands into jagged, frozen teeth. The Road had run out of safe havens that winter, except one.
 
-Cynewulf had been walking for days. His silver was long gone. His stomach was a hollow ache. His once-steady hands of a deacon and horseman now pulled a tattered cloak against his staggering frame.
+Cynewulf had been walking for days. His silver was long gone. His stomach was a hollow ache. The once-steady hands of a deacon and horseman now clutched a tattered cloak about him. His teeth chattered so violently that he feared they might break.
 
 He stumbled into Repton just as the sun began to bleed out behind the grey horizon. Approaching from the south, he climbed a small rise to the high ground that overlooked the village. He looked down at the rime-ridden roofs of buildings.
 
@@ -268,7 +270,7 @@ On the third day, the priest was awakened by the sound of iron ringing on iron i
 
 The priest walked into the smithy and found Cynewulf forging a thick nail the length of his forearm.
 
-"I saw the bell-rope was draped into the mud. The rot will claim it in the thaw unless the rope is wound about a nail."
+Cynewulf kept hammering as he spoke. "I saw the bell-rope was draped into the mud. The rot will claim it in the thaw unless the rope is wound about a nail."
 
 "Funny how small changes make big differences... Come, introduce yourself to our winter guests and our deacons. I'm Father Ecgbehrt."
 
@@ -362,7 +364,7 @@ The thaw came in early March, turning the marsh into a treacherous, sucking mire
 
 They arrived at noon... two dozen Welsh men and women, hard-eyed and mud-caked, their pack-ponies steaming in the damp air. Most were on foot, their turn-shoes caked with mud around severely calloused feet.
 
-They were a mercenary band, the kind that brought violence and levity with equal measure. They weren't hard riders like the _Griffons Noirs_, nor nearly as sophisticated. They each had painted wool cloaks featuring a red Welsh dragon on a field of green.
+They were a mercenary band, the kind that brought violence and levity with equal measure. They weren't hard riders like the Griffons Noirs, nor nearly as sophisticated. They each had painted wool cloaks featuring a red Welsh dragon on a field of green.
 
 Cynewulf was inspecting the bell-frame when they arrived. He had been told to keep his gear in the smithy during his stay, but he didn't intend to be the victim of a loose tongue or knife in the back when two dozen strangers claimed the yard. He left to don his gear.
 
@@ -390,11 +392,9 @@ Ecgbehrt looked at Madoc from over the parchment. "Holy water?"
 
 Madoc wore a large grin. "Yes!"
 
-Cynewulf approached.
+Cynewulf approached. "_All former breaches of the King's peace...?_ What manner of breaches?"
 
-"_All former breaches of the King's peace...?_ What manner of breaches?"
-
-"That's between us and the Ealdorman who offered it."
+Madoc turned to face Cynewulf. "That's between us and the Ealdorman who offered it."
 
 Cynewulf motioned to the charter. "This is your first charter, isn't it? They only gave you one."
 
@@ -410,11 +410,11 @@ Cynewulf stared at Madoc, judging every detail about him.
 
 Madoc folded his arms and looked Cynewulf in the eye. "Tell me, Saxon, does your hate for Welsh come easy? Or are you staring at me because I'm pretty?"
 
-“I’ve heard the stories. Thieves, oath-breakers, cattlemen with hidden knives. I've fought Cumbrians, and I know that you *never* underestimate a Briton.”
+Cynewulf laughed. “I’ve heard the stories. Thieves, oath-breakers, cattlemen with hidden knives. I've fought Cumbrians, and I know that you *never* underestimate a Briton.”
 
-“Thieves and oath-breakers...”
+Madoc mumbled under his breath, “Thieves and oath-breakers...”
 
-“I didn't say that was a problem.”
+Cynewulf shook his head. “I didn't say that was a problem.” Then, he smiled.
 
 Madoc laughed. "Look Milli! A Saxon with... humor."
 
@@ -428,9 +428,9 @@ Madoc smiled expectantly, but Cynewulf didn't respond. "And you need... what? Yo
 
 "There's a war on. Smart men survive _and_ get paid."
 
-"There's always a war on. I don't care. I'm not interested in the squabblings of kings. Not anymore."
+Cynewulf shook his head. "There's always a war on. I don't care. I'm not interested in the squabblings of kings. Not anymore."
 
-"Your purse disagrees. You come with us, yeah? We teach you our way, and you'll teach others to leave us alone. You'll see. Equal treasure for you."
+Madoc laughed. "Your purse disagrees. You come with us, yeah? We teach you our way, and you'll teach others to leave us alone. You'll see. Equal treasure for you."
 
 Cynewulf looked for Ecgbehrt, but he had left to retrieve a vial of holy water. Cynewulf chuckled.
 
@@ -442,11 +442,11 @@ Milli smiled at him. "You thought you had a choice?"
 
 The three started walking outside. Madoc spread his arms wide to introduce Cynewulf to the war band.
 
-"Welcome to the _Dannedd y Ddraig_! The Dragon's Teeth in your language. We all speak English here. It may be the language of the barking lowland dogs, aye, but it pays well."
+"Welcome to the _Dannedd y Ddraig_! The Dragon's Teeth in your language. We all speak English here... well at least we try. It may be the language of the barking lowland dogs, aye, but it pays well."
 
 The others greeted him with rough nods and claps on the shoulder, a warmth that felt like he might be a brother in arms. They were quick to accept, but he imagined they were quick to turn if he crossed them.
 
-Madoc laughed... and then switched to Welsh. He seemed to imply to the group that arrows would be flying, and they would land on Cynewulf's armor rather than them. They laughed even harder. Cynewulf laughed nervously.
+Madoc laughed... and then switched to Welsh. He seemed to imply with his hands to the group that arrows would be flying, and they would land on Cynewulf's armor rather than them. They laughed even harder. Cynewulf laughed nervously.
 
 Besides Milli, there was one other woman. Her leather tunic was as scarred and stained as the men’s. She had been hunched over a pile of wool, but stood up as the laughter died down. She slung a heavy, red-painted dragon cloak over Cynewulf’s shoulder with a sudden, practiced flick.
 
@@ -462,15 +462,17 @@ The joy of the gathering was pierced by the sound of hoofbeats. The hearthguard 
 
 Cynewulf stepped forward to stand between the two groups.
 
-"Lord Reeve, these men travel under the king’s peace. There is a charter. Father Ecgbehrt can attest."
+"Lord reeve, these men travel under the king’s peace. There is a charter. Father Ecgbehrt can attest."
 
 The reeve raised his hand. The spears stayed leveled, but the men relaxed their posture. The Welsh hands did not leave the handles of their blades.
 
 The reeve scanned the Welsh, then stared at Cynewulf from under the brow of his steel spangenhelm. Long pale hair fell across his shoulders while the iron cross at his neck caught the sunlight.
 
-"And who are you to judge the king's pen?"
+"And who are you to judge the king's pen? Do I know you?"
 
-"I do not pretend to judge, Lord Reeve, merely report. Father Ecgbehrt has the sense of it."
+Cynewulf's thoughts drifted to his time with bandits. For the span of a week, his highwaymen knew the weight of silver traveling into and out of Repton. But it had been two years, perhaps three.
+
+"I do not pretend to judge, lord reeve, merely report. Father Ecgbehrt has the sense of it."
 
 The reeve looked past Cynewulf to Father Ecgbehrt who had appeared at the church's threshold, holy water in hand. He saw a man whose face he'd known for thirty years.
 
@@ -490,9 +492,7 @@ Madoc stepped forward with a cautious smile. "My name is Madoc. These are the Dr
 
 "I've heard of your cloaks and the silver for your capture."
 
-Father Ecgbehrt stepped forward.
-
-"The king has given them leave, Haraldr. Whatever talents led to their previous crimes, the Ealdorman wants to use against York. Read the charter."
+Father Ecgbehrt stepped forward. "The king has given them leave, Haraldr. Whatever talents led to their previous crimes, the Ealdorman wants to use against York. Read the charter."
 
 Haraldr opened his hand. Milli gave it to him, and he read it with a keen eye, periodically gazing over its edge at Madoc. Once it was done, he rolled it and handed it back.
 
@@ -508,7 +508,23 @@ Madoc kept his mouth shut.
 
 The hearthguard turned and left.
 
-The next morning, the _Dannedd y Ddraig_ were a riot of noise, singing bawdy songs of the Welsh hills that made the local wayfarers scramble into the ditches to give them a wide berth. They were loud, boisterous, and utterly indifferent to the judgment of the world.
+Cynewulf wiped his brow and shook his head.
+
+Madoc clapped Cynewulf on the shoulder. "Thanks, Saxon. For the help. But why didn't you tell Haraldr you knew of charters?"
+
+Cynewulf shook his head, but offered no response.
+
+Father Ecgbehrt stepped forward and interrupted. "I've heard from the Welsh that you are traveling with them now."
+
+"I am, Father."
+
+Ecgbehrt smiled. "Good to see you getting back onto the Road. These Welsh are rough... around the edges, yes, but a charitable sort. You might learn something... from them."
+
+He held Cynewulf's gaze for a long moment, then offered his hand. "Fare thee well."
+
+Cynewulf clasped arms with Ecgbehrt. "Farewell."
+
+That afternoon, the _Dannedd y Ddraig_ were a riot of noise, singing bawdy songs of the Welsh hills that made the local wayfarers scramble into the ditches to give them a wide berth. They were loud, boisterous, and utterly indifferent to the judgment of the world.
 
 ```
 Women: "I see and hear the Bishop cry!"
@@ -525,7 +541,7 @@ Women: "Someone played upon his bone."
 Men:   "Don't look my way, it wasn't me."
 ```
 
-One of the men, a younger lad named _Baldy Gwyn_, was caught off-guard and laughed hysterically, breaking the refrain. The company stopped as one, every finger pointing at Baldy.
+One of the men, a younger lad named Baldy Gwyn, was caught off-guard and laughed hysterically, breaking the refrain. The company stopped as one, every finger pointing at Baldy.
 
 Milli stared at him mock-sternly... it was time for his punishment. Milli motioned for the group to start the final punishing refrain:
 ```

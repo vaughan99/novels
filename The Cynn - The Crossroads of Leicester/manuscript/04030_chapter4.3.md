@@ -297,7 +297,7 @@ He twirled it once.
 
 Elswyth took another step towards the axe.
 
-"The moon maiden in your family poem... was _she_ your last partner?" 
+While he was distracted with his dance, she asked "The moon maiden in your family poem... was _she_ your last partner?" 
 
 Elswyth took another careful step towards the axe.
 
@@ -337,7 +337,7 @@ Her eyes grew as big as moons. Elswyth screamed.
 
 "YOU FOUL... MURDEROUS..." Her mind closed to the shapes of words that tried to escape her mouth.
 
-"You aren't even going to ask?" Fussleton shook his head.
+"My brothers soaked their caps while we ate. 'Twas a nice evening for a family gathering, I must say. But... You aren't even going to ask?" Fussleton shook his head.
 
 "The better cause: her death taught me something. The moon's flavor is sweet, yes. Charring and smoking are good flavors too. You charcoalers are really onto something."
 
@@ -551,7 +551,7 @@ The invisible forge-elves gathered round the nets.
 
 "Let the _royal feast_ commence! His Royal Majesty, _The Spotted King_ wants... _a taste_!"
 
-Fussleton was lifted into the air and placed on a nearby stump, held down by the nets. 
+Fussleton was lifted into the air and placed on a nearby stump, held down by the nets. He thrashed. He bit the ropes. He stared wildly at the invisible hands that were handling him. But he saw nothing.
 
 "There, His Majesty is seated before the banquet hall."
 
@@ -567,13 +567,15 @@ Fussleton was lifted into the air and placed on a nearby stump, held down by the
 
 "No spitting before the court!"
 
-The salt skull floated through the air, and danced over his eyes.
+The salt skull floated through the air, and danced before him. His eyes widened with absolute terror.
 
 "Does His Majesty prefer one salt skull or two? ... One it is."
 
 An invisible hand found his tongue, and pulled hard. The salt was poured the length of his tongue.
 
 Wooden trenchers drifted from the darkness in solemn procession toward _the throne_.
+
+"No! No!!" Fussleton tried to turn his head to the side, but invisible hands were there to prevent it.
 
 "The first course! Boiled hedgehog, prepared with over-ripe onions, crisped in the oil of spoiled herring. His Majesty will note that the quills have been carefully preserved to deliver flavor to the tongue most directly."
 
@@ -584,8 +586,6 @@ The hedgehog floated toward the throne.
 Invisible hands pried his jaws apart, using the whiskers of his moustache and chin.
 
 The hedgehog was pushed snout-first into his mouth.
-
-It did not fit.
 
 "Push harder!"
 
@@ -604,6 +604,8 @@ More dishes arrived.
 "Second course! Raw eel, stuffed with yesteryear turnips and dandelion stems!"
 
 "Third course! Acorn mash. The acorns were gathered from the oldest leaf litter in Charnwood. The chef was most careful not to disturb the beetles and centipedes."
+
+"Fourth course! Fried spiders served on-the-web. Notice the complete lack of moonlit morels. The dipping sauce has a nice aftertaste of mud, however."
 
 "Lastly, raw mushrooms for the road."
 

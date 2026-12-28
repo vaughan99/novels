@@ -10,55 +10,57 @@ A rider from the King arrived.
 
 The rider did not look like a man who had traveled the Road; he looked like a man who had been carved out of the King’s own silk and linen. He sat his horse in the center of the camp, the royal banner snapping in the wind like a warning. He was here for a vanguard of heavy cavalry.
 
-_Fer-Main_ stepped out of his tent, his hand resting casually on the pommel of his sword. He didn't bow. He didn't need to. He was the law of the camp, and the King’s rider knew it.
+Fer-Main stepped out of his tent, his hand resting casually on the pommel of his sword. He didn't bow. He didn't need to. He was the law of the camp, and the King’s rider knew it.
 
 "The King requires a path through the Northumbrian marshes and into the highlands to the North as was agreed," the rider announced, his voice flat and devoid of warmth. "He needs a way-finder. A herald with a sword. You will carry the way and force the road to yield."
 
-_Fer-Main_ didn't budge. "The King’s banner is fine silk, but my men don't bleed for fabric. Where is the charter? It's late."
+Fer-Main didn't budge. "The King’s banner is fine silk, but my men don't bleed for fabric. Where is the charter? It's late."
 
 The rider’s jaw tightened, but he reached into his leather dispatch case and pulled out a rolled parchment, heavy with a green wax seal... the King's own mark.
 
 "Signed by the Chancellor at Witanceaster," the rider said. "Three shillings a day per lance, salvage rights to any Norse-held holdfast north of the Tees, and a hundred pounds of silver upon the King's unhampered crossing of the Tweed."
 
-_Fer-Main_ didn't reach for the parchment. Instead, he called out to Cynewulf. "Look at the ink. Tell me if the King's silver weighs as much as his words."
+Fer-Main called out to Cynewulf. "Look at the ink. Tell me if the King's silver weighs as much as his words."
 
-Cynewulf stepped forward. He took the parchment from the rider’s hand and an embroidered golden ribbon banner. It was the kind of standard a company might attach to theirs to prove their legal kingly authority to any who dare question.
+Cynewulf stepped forward. The rider eyed him cautiously as he took the parchment from the rider’s hand and an embroidered golden ribbon banner. It was the kind of standard a company might attach to theirs to prove their legal kingly authority to any who dare question.
 
-His fingers unrolled the stiff sheepskin as he walked to _Fer-Main_. He knew the exact formulaic Latin of Æthelstan's chancery. He scanned the lines, his eyes lingering on the green wax seal.
+His fingers unrolled the stiff sheepskin as he walked to Fer-Main. He knew the exact formulaic Latin of Æthelstan's chancery. He scanned the lines, his eyes lingering on the green wax seal.
 
 "The script is genuine," Cynewulf said, his voice steady and clear. "The terms are as he says. The ribbon looks authentic, I see the King's arms in the embroidery. However, the salvage rights exclude the estates of St. Cuthbert."
 
-_Fer-Main_ let out a dry, humorless grunt. He looked up at the rider, a cold, knowing smirk playing on his lips.
+Fer-Main let out a dry, humorless grunt. He looked up at the rider, a cold, knowing smirk playing on his lips.
 
-"Then let's hope the highwaymen have cleared those estates by our arrival," _Fer-Main_ said.
+"Then let's hope the highwaymen have cleared those estates by our arrival," Fer-Main said.
 
 The rider’s jaw settled into iron resolve. But the parchment was already sealed.
 
 "The King expects Dere Street to be clear, _Fer-Main_," the rider warned, his voice dropping. "You were invited to these lands for this purpose. The King has been planning this march for three winters; he will not have it stalled by a few brigands. You want the silver? You clear the road. You want the salvage? You take it from the Norse, not the Church. That’s the contract. The army moves at dawn."
 
-_Fer-Main_ stared at him, the silence stretching until it felt like the air itself was hardening. He was looking for the limit of the King's desperation. And the contents of the charter were that limit.
+Fer-Main stared at him, the silence stretching until it felt like the air itself was hardening. He was looking for the limit of the King's desperation. And the contents of the charter were that limit.
 
-"Fine," _Fer-Main_ said, his voice taking an amusing tone. "We’ll clear the road, men! Bandits beware... we'll hang their _fully-clothed_ corpses from the trees, for all to see... Pagan _and_ Christian. We’ll leave them as a testament to the King’s justice."
+"Fine," Fer-Main said, his voice taking an amusing tone. "We’ll clear the road, men! Bandits beware... we'll hang their _fully-clothed_ corpses from the trees, for all to see... Pagan _and_ Christian. We’ll leave them as a testament to the King’s justice."
 
 His men laughed.
 
-_Fer-Main_'s voice dropped into a dangerous register. "If the Bishop of St. Cuthbert has a problem with the view, he can take it up with Witanceaster... and if he wants to stop it, he can send a fast rider to _us_... with a bag of silver."
+Fer-Main's voice dropped into a dangerous register. "If the Bishop of St. Cuthbert has a problem with the view, he can take it up with Witanceaster... and if he wants to stop it, he can send a fast rider to _us_... with a bag of silver."
 
 He snatched the charter from Cynewulf’s hands and tucked it into his belt. He looked up at the rider, his eyes cold.
 
 "Tell the King his vanguard is moving. And tell him to keep his chaplain in the rear, unless he wants to see what the King’s justice looks like up close."
 
-The rider gave a single, stiff nod, his face pale. He didn't argue. He wheeled his horse and spurred it back toward the royal column, eager to put distance between himself and the _Griffons Noirs_.
+The rider gave a single, stiff nod, his face pale. He didn't argue. He wheeled his horse and spurred it back toward the royal column, eager to put distance between himself and the Griffons Noirs.
 
-"We ride north!" _Fer-Main_ roared, turning to the camp. "Leave the heavy wagons with the King’s train," _Fer-Main_ ordered. "If we can't carry it on a horse, we don't need it."
+"We ride north!" Fer-Main roared, turning to the camp. "Leave the heavy wagons with the King’s train," Fer-Main ordered. "If we can't carry it on a horse, we don't need it."
+
+Cynewulf held the ribbon in front of him. It felt like nothing at all, yet it meant everything.
 
 The unit's standard bearer snatched the King's ribbon from Cynewulf's hands without a word, his movements practiced and swift. Within moments, the gold-threaded silk was snapping in the wind above the company... a mark of royal sanction that turned a band of cutthroats into the King’s eyes, ears, and sword.
 
-The camp transformed. The heavy, lumbering wagons that had been their home for months were abandoned to the King’s baggage train. They would catch up eventually. In their place, the men packed light: spare iron, salted rations, and extra horseshoes lashed to the saddles of the pack-ponies.
+The camp transformed. The heavy, lumbering wagons that had been their home for months were abandoned to the King’s baggage train. They would catch up eventually. In their place, the men packed light: salted rations, sacks of barley, spare horseshoes, and rolls of leather for mending their tack.
 
 The company rode faster than Cynewulf had ever seen. 
 
-Cynewulf had been a full cavalryman for only months and had not seen a real engagement. The _Griffons Noirs_ had three contracts in his time, but each involved intimidation or limited skirmishes, left to the veterans. This was different. The men were expected to ride fast, think fast, and have no mercy.
+Cynewulf had been a full cavalryman for only months and had not seen a real engagement. The Griffons Noirs had three contracts in his time, but each involved intimidation or limited skirmishes, left to the veterans. This was different. The men were expected to ride fast, think fast, and have no mercy.
 
 The Northumbrian border was a wall of grey mist and jagged, skeletal trees. As they crossed the threshold, the air grew colder, smelling of wet peat and the metallic tang of coming rain. There were eyes peering from the hedges, frightened by the trampling hooves. None dared to stand in the way.
 
@@ -66,27 +68,29 @@ Cynewulf rode in the second rank, his eyes scanning from the tree line to the le
 
 "They’re watching us," Cynewulf murmured.
 
-"Let them watch," _Fer-Main_ replied, his voice like grinding gravel. "If they decide to step out of those hedges, they’d better be prepared to die for the privilege."
+"Let them watch," Fer-Main replied, his voice like grinding gravel. "If they decide to step out of those hedges, they’d better be prepared to die for the privilege."
 
-Suddenly the lead horse _did_ hitch. The company ground to a sudden halt, the horses flaring their nostrils and catching their breath. They'd suffered a hard-ride for over two hours. The lead horseman held up his hand, and motioned for _Fer-Main_.
+Suddenly the lead horse _did_ hitch. The company ground to a sudden halt, the horses flaring their nostrils and catching their breath. They'd suffered a hard-ride for over two hours. The lead horseman held up his hand, and motioned for Fer-Main.
 
 "Sudden turn at the tree line... there. Tall shadow-trees. A fence. Those eyes at the hedges were a warning." The scout was speaking in Frankish, and Cynewulf's ears were slowly bending to the rhythm of it.
 
-_Fer-Main_ turned to the company, "Trap ahead. Strike the banner! Double-wide formation at the trot." He pointed to Cynewulf and three others: "You, form at the rear. You're the bow hunters. Don't fail us. If they have bows, on my mark, sweep behind the fence. That's where they'll hide. And for Christ's sake, keep your shield high. _No mistakes!_"
+Fer-Main turned to the company, "Trap ahead. Strike the banner! Double-wide formation at the trot." He pointed to Cynewulf and three others: "You, form at the rear. You're the bow hunters. Don't fail us. If they have bows, on my mark, sweep behind the fence. That's where they'll hide. And for Christ's sake, keep your shield high. _No mistakes!_"
 
-The company trotted in formation, as if they suspected nothing. Cynewulf formed at the rear with the other three, as they looked at each other in wild expectation. At any moment, they would be asked to ride hard through rough country... and kill.
+The company trotted in formation, as if they suspected nothing. Cynewulf took his place at the rear with the other three. They looked at each other in wild expectation. He tried to harvest his ember-hate. Channel it. At any moment, they would be asked to ride hard through rough country... and kill.
 
-_Fer-Main_ didn't wait long. The moment he saw the outline of a bow, his hand went up in an iron claw.
+Fer-Main didn't wait long. The moment he saw the outline of a bow, his hand went up in an iron claw.
 
 The column's shields went up in unison. The riders held their short heavy spears, for the long throw, waiting for the command.
 
 Cynewulf's horse almost jumped before he did. The four archer hunters marked the beginning of the fence line, and slipped behind. Cynewulf was first in the line, his spear before him ready to plant in the first one he saw. 
 
-He was hit in the midsection from his left, a heavy club smashing into his stomach. Cynewulf was tied into his saddle, otherwise he would have hit the ditch in an instant. His horse reared and Cynewulf dropped his spear. The pain was agony, and his breath was gone.
+He was hit in the midsection from his right almost immediately, a heavy club smashing into his stomach. Cynewulf was tied into his saddle, otherwise he would have hit the ditch in an instant. His horse reared and Cynewulf dropped his spear. The pain was agony, and his breath was gone.
 
 The holder of the club was a boy, probably of no more than sixteen winters. He had the bearing of a young woodsman and Viking. He spat curses at Cynewulf, calling him vile names. It was an ember-hate, roaring far and free.
 
-Cynewulf's eyes tracked the boy, and his hands struggled to find the axe at his belt. The boy came at Cynewulf again, raising the club high and lethal. The second horseman planted a spear in his back. The blow was thick and heavy, between the shoulders. The boy crumpled without a sound, his spine severed.
+Cynewulf's eyes tracked the boy, and his hands struggled to find the axe at his belt. The boy came at Cynewulf again, raising the club high and lethal.
+
+The second horseman planted a spear in his back. The blow was thick and heavy, between the shoulders. The boy crumpled without a sound, his spine severed.
 
 The other two riders flew past, finding two archers at the fence hidden behind trees. The archers tried to flee, but the riders were efficient and brutal.
 
@@ -98,15 +102,15 @@ Cynewulf held the gaze of the boy for many moments, and he felt his heart racing
 
 "What... were YOU THINKING?!"
 
-Cynewulf's head whipped around to _Fer-Main's_ presence on the road, looking at him squarely. His fury was piqued and hot. He rode within a few feet.
+Cynewulf's head whipped around to Fer-Main's presence on the road, looking at him squarely. His fury was piqued and hot. He rode within a few feet.
 
-"Your shield? You're lucky it was a boy with a club and bad aim. If it were a spear and a veteran, you'd be dead! I told you to mind... your... SHIELD!" _Fer-Main_ rapped his sword on Cynewulf's shield as to drive the point home. 
+"Your shield? You're lucky it was a boy with a club and bad aim. If it were a spear and a veteran, you'd be dead! I told you to mind... your... SHIELD!" Fer-Main rapped his sword on Cynewulf's shield as to drive the point home. 
 
 _No mistakes_. Cynewulf knew his mistake. He had been fighting the horse as much as the forest.
 
 These were Danes, and the rules were clear. Cynewulf watched as the men moved with practiced, emotionless speed. They looked for anything that could be traded or used. It was a simple harvest of value.
 
-"Quickly, let their bodies find the ditch! We move!" _Fer-Main_ spurred his men to ride once again.
+"Quickly, let their bodies find the ditch! We move!" Fer-Main spurred his men to ride once again.
 
 _The Sword is a sudden, horrible thing, a threat... that lands. Sometimes it's not a sword at all. A fist. A spear. An arrow. Many times, you don't even see it. Regardless, you must prepare for its arrival as carefully as a host prepares for a guest. Not enough preparation, and your guest will take everything you have._
 
@@ -138,9 +142,9 @@ Two days of hard-riding and the ground opened to Hadrian's Wall. It used to be a
 
 The Wall here was a graveyard of stone. Centuries of frost and gravity had pulled the massive blocks down into a mound of rubble. This was a choice: storm the gate, or find a way through.
 
-_Fer-Main_ pulled his horse to a halt, his eyes scanning the arch of the gate where Dere Street pierced the stone. It was lazily choked with some timber, sharpened stakes, and the debris of a dozen different skirmishes. Smoke curled lazily from behind the barricade, and the silhouettes of men moved along the ramparts, watching the _Griffons_ with the predatory stillness of wolves.
+Fer-Main pulled his horse to a halt, his eyes scanning the arch of the gate where Dere Street pierced the stone. It was lazily choked with some timber, sharpened stakes, and the debris of a dozen different skirmishes. Smoke curled lazily from behind the barricade, and the silhouettes of men moved along the ramparts, watching the _Griffons_ with the predatory stillness of wolves.
 
-"They want us to walk through the front door," _Fer-Main_ muttered, his voice a low rasp. "They’ve spent all winter stacking rocks and sharpening sticks in that gap. It’s a slaughter-pen."
+"They want us to walk through the front door," Fer-Main muttered, his voice a low rasp. "They’ve spent all winter stacking rocks and sharpening sticks in that gap. It’s a slaughter-pen."
 
 He turned to his scouts. "Spread out. I want the Wall probed for three miles in either direction. All we need is a way in."
 
@@ -148,17 +152,19 @@ Cynewulf watched as the company broke apart, moving with the fluid, silent effic
 
 The scouts returned and led the company three miles west to a collapsed section of Wall. There the rubble formed a thirty-degree incline of jagged limestone and mossy mortar, a landslide frozen in time.
 
-_Fer-Main_ pulled his horse to a halt, studying the slope. He looked at the way the rubble spilled over the _vallum_[^vallum] ditch, creating a bridge of debris that bypassed the marshy trap entirely.
+Fer-Main pulled his horse to a halt, studying the slope. He looked at the way the rubble spilled over the _vallum_[^vallum] ditch, creating a bridge of debris that bypassed the marshy trap entirely.
 
 [^vallum]: the earthwork and ditch system forming a Roman defensive boundary
 
-"It’s a goat path," _Fer-Main_ whispered, his eyes scanning the crest of the mound. "But it’s a path."
+"It’s a goat path," Fer-Main whispered, his eyes scanning the crest of the mound. "But it’s a path."
 
 He turned to his men. "We ride this like a climb. Keep your horses tight, keep your weight forward, and for the love of God, don't let them stumble. If a horse goes down on that stone, it’s a broken leg and a dead beast."
 
-_Fer-Main_ split his force into two groups. Cynewulf and the three archer-hunters from before would ride up to the gate, and occupy their attention. "Ask for the cost of entry. Try to negotiate terms. Stall. Be violent if you have to, just keep them occupied. Stay out of javelin's reach. The rest of us will ride their flank. When you hear us, engage."
+Fer-Main split his force into two groups. Cynewulf and the three archer-hunters from before would ride up to the gate, and occupy their attention. "Ask for the cost of entry. Try to negotiate terms. Stall. Be violent if you have to, just keep them occupied. Stay out of javelin's reach. The rest of us will ride their flank. When you hear us, engage."
 
-Cynewulf nodded, his heart hammering against his ribs... not with fear, but with the cold, mechanical focus of the _Sword_. He led his small group toward the gateway of the Wall.
+Cynewulf nodded, but his heart was hammering against his ribs. He knew fear, of course, but this was more than just fear. He suddenly realized that Fer-Main was counting on him, and so were these riders. The whole encounter might hinge on his ability to distract a group of ten men.
+
+He led his small group toward the gateway of the Wall.
 
 As they approached, the ten guards behind the barricade stood up. They looked like men who had been expecting company. They held their spears with a practiced, heavy grip, and their eyes didn't flicker toward the tree-line. They watched only the four riders.
 
@@ -172,13 +178,13 @@ The guard was a man of Cumbraland. Kinsmen to the Welsh, they were allies to the
 
 Cynewulf’s pulse quickened. _They know us. Should I raise the alarm? My orders were to stall._... _Trust Fer-Main. If it's a trap, he'll smell it._
 
-"You said the road is open for a price. We needn't be foes, friend. How much to be your friend?"
+"You said the road is open for a price. We needn't be foes. How much to be your friend?"
 
 Cynewulf caught a sound from behind the gate. It was a call from a foreign tongue from the west. He could also hear the sound of hoof beats, too distant to be _the sign_... not yet.
 
 "Friendship? Now who would want to be your friend, _marchauc_?" The guard smiled, and it was obvious that he heard the sound of hoof-beats too. But, oddly, he didn't seem concerned. At all.
 
-Cynewulf’s ember-hate consumed him. The cold, calculated logic of the _Griffons_ trap evaporated in a flash of white-hot clarity.
+Cynewulf’s ember-hate consumed him. The cold, calculated logic of the Griffons trap evaporated in a flash of white-hot clarity.
 
 _The gate was a lure. The breach in the wall was the trap._
 
@@ -190,7 +196,7 @@ The guard’s smile vanished, replaced by a shriek of agony that tore through th
 
 "Kill them!" He screamed, clutching at the spear shaft.
 
-From behind the gate, Cynewulf heard them. A hundred souls of screaming Cumbrian hate rushed forth from the ruins to meet the hoofbeats. _Fer-Main_'s gambit had pinned his cavalry against the wall. It was every cavalryman's nightmare.
+From behind the gate, Cynewulf heard them. A hundred souls of screaming Cumbrian hate rushed forth from the ruins to meet the hoofbeats. Fer-Main's gambit had pinned his cavalry against the wall. It was every cavalryman's nightmare.
 
 The nine other guards at the gate formed a rank of shields, and advanced on Cynewulf and his three riders. A line of guards, five in total, formed on the wall with bows. Cynewulf raised his shield just as two arrows poked through where his face would've been. Cynewulf turned his horse on heel, and attempted to ride beyond a bow's reach.
 
@@ -200,13 +206,13 @@ The soldiers forming the gate-line had been trained to keep the trap closed from
 
 _The Griffons will be slaughtered_.
 
-Off in the distance he heard the whinnies of horses and the clashing of steel. He heard _Fer-Main_ screaming challenges and the cries of men being killed.
+Off in the distance he heard the whinnies of horses and the clashing of steel. He heard Fer-Main screaming challenges and the cries of men being killed.
 
 Cynewulf set for a charge. He let the axe handle fall to the far reach of his grip, and held his shield against his broken rib. The other two riders wheeled with Cynewulf and charged the backs of the men clogging the gate.
 
 Another arrow hit his shield. Before the gate-line soldiers could turn about, Cynewulf slammed his horse and axe into them. One soldier was trampled. Another was caught in the shoulder by Cynewulf's axe. He was now in the archway. The two other riders each trampled a man.
 
-The archway opened into a yard that had become a slaughterhouse. To the left, up the embankment, the Wall was a nightmare of tangled horseflesh, blood, and glinting steel. The hundred Cumbrians had pinned _Fer-Main_’s cavalry against the stone, turning the vanguard into a trapped, thrashing mass.
+The archway opened into a yard that had become a slaughterhouse. To the left, up the embankment, the Wall was a nightmare of tangled horseflesh, blood, and glinting steel. The hundred Cumbrians had pinned Fer-Main’s cavalry against the stone, turning the vanguard into a trapped, thrashing mass.
 
 Cynewulf didn't have time to mourn. He saw three horsemen break free from the crush, their mounts lathered in foam and terror. But the archers on the ramparts were already tracking them, their bows singing a deadly, rhythmic tune.
 
@@ -214,7 +220,7 @@ One horseman took two arrows to the flank, his mount collapsing in a heap of bro
 
 "The gate!" one of them screamed, his voice cracking. "The gate is the only way!"
 
-Cynewulf looked back at the embankment. He knew what he would see: _Fer-Main_’s final stand. The shield wall was three-men deep, with long spears and shields. There was no way to reach him.
+Cynewulf looked back at the embankment. He knew what he would see: Fer-Main’s final stand. The shield wall was three-men deep, with long spears and shields. There was no way to reach him.
 
 Cynewulf reached out, grabbing the bridle of the nearest survivor’s horse, his knuckles white.
 

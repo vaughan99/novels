@@ -6,7 +6,7 @@ As the Easter crowds dispersed, the wagons jolted into motion and settled into t
 
 Rain fell as the train wound through Leicester’s cluttered streets. The town was still reeling from the siege, and the company stopped three times to clear barrel barricades and other debris from High Street.
 
-Elswyth peered from beneath the canvas at the wreckage, relieved that she would likely never see Grinjaw’s face again.
+Elswyth peered from beneath the canvas at the wreckage, relieved that she would likely never see Grinjaw’s face again. But she might never see Shadow-Wife or Long-Mile again either. She cursed herself for not trying harder to find them. She thought about how she might return to Leicester one day. Perhaps the day that the Danes were driven out of Leicester for good. Perhaps the day that peace reigned permanently over the Danelaw.
 
 The peace was emptying the city as surely as the siege had filled it. Wagons, drovers, and laborers still streamed through the North Gate, and no one seemed in any hurry to bar it.
 
@@ -18,7 +18,7 @@ Cynewulf, also of Leicester, was strong and salt-bearded, yet weary. A priest at
 
 The moment their campaign ended, their charter bid them return home. They traded farewells, their road taking them north and then west to Powys. Cynewulf watched them disappear down the road until they were little more than colored specks against the spring hills. Only then did he turn south back toward Leicester. The road felt quieter without them.
 
-Cynewulf had the bearing of a soldier. His byrnie... once a proud shirt of black interlocking iron mail... was threadbare and sagging, missing clusters of rings that had rusted away and been crudely patched. Underneath the iron, he wore a quilted weapon-shirt of heavy linen. The quilting threads had snapped in dozens of places, allowing the dirty flax stuffing to leak out of the tears like tufts of sheep's wool. It was stiff with the salt of old sweat, and the shoulders were stained a deep, bloody orange where the rusting mail had bled into the fabric. His cloak and boots once belonged to Danes until very recently. At his hip hung an aging langseax whose edge rippled with shallow waves, the mark of a blade that had survived many battles and nearly as many blacksmiths. His shield had been split to splinters in the road engagements, and was gone. What little wealth he possessed came from the battlefield: fragments of silver, steel, and bronze scavenged from the fallen and not yet traded to the smiths for coin.
+Cynewulf had the bearing of a soldier. His byrnie... once a proud shirt of black interlocking iron mail... was threadbare and sagging, missing clusters of rings that had rusted away and been crudely patched. Underneath the iron, he wore a quilted weapon-shirt of heavy linen. The quilting threads had snapped in dozens of places, allowing the dirty flax stuffing to leak out of the tears like tufts of sheep's wool. It was stiff with the salt of old sweat, and the shoulders were stained a deep, bloody orange where the rusting mail had bled into the fabric. His muddy cloak and boots once belonged to Danes until very recently. At his hip hung an aging langseax whose edge rippled with shallow waves, the mark of a blade that had survived many battles and nearly as many blacksmiths. His shield had been split to splinters in the road engagements, and was gone. What little wealth he possessed came from the battlefield: fragments of silver, steel, and bronze scavenged from the fallen and not yet traded to the smiths for coin.
 
 Cynewulf's vows were taken at the Church in Leicester, and that is where Elswyth once knew him. In those days, before he traded his vestments for a chain shirt, he was one of the deacons who purchased her father's charcoal for the bell foundry. He glanced at the church several times through the rain, trying to remember the lines of the small belfry, the happier times. But now, with the siege ended, the church was the beginning of the next road.
 
@@ -62,13 +62,9 @@ Cynewulf followed his gaze toward the wagons.
 
 "The fyrd is an unbridled horse that smells home, and time is a luxury."
 
-Galindo pointed toward the camp.
+Galindo pointed toward the camp. "Find me men who can stand watch, march in a straight line, and not rob the baggage train. Bring them to me before Osric finishes that wheel."
 
-"Find me men who can stand watch, march in a straight line, and not rob the baggage train. Bring them to me before Osric finishes that wheel."
-
-Cynewulf looked over his shoulder.
-
-"And if I fail?"
+Cynewulf looked over his shoulder. "And if I fail?"
 
 "Then you'll prove I was wrong. And I'm _rarely_ wrong." Galindo smiled.
 
@@ -186,17 +182,13 @@ Galindo snapped back, "Some of you are worth that, some far less."
 
 Cynewulf had seen uneven pay and jealousy destroy the petty warbands he built before when he was too drunk to care.
 
-Cynewulf looked down the line at the youngest men.
-
-"You heard me. You'll earn the difference."
+Cynewulf looked down the line at the young brothers. "You heard me. You'll earn the difference."
 
 Blank faces looked back.
 
 "You fetch water. Gather firewood. Tend horses. Sharpen spearheads. Cook. Take first watch. Let the seasoned men sleep."
 
-He looked each of the younger men in the eye.
-
-"And when new members join, you'll be the veterans."
+He looked each of the younger men in the eye. "And when new members join, you'll be the veterans."
 
 Galindo studied him for a moment.
 
@@ -206,9 +198,7 @@ The veteran gave Cynewulf a sharp eye, then nodded.
 
 "Done."
 
-Galindo extended his hand.
-
-"Then welcome to the baggage train."
+Galindo extended his hand. "Then welcome to the baggage train."
 
 Cynewulf took the old veteran aside. "Didn't catch your name."
 
@@ -238,9 +228,9 @@ Cynewulf took the old veteran aside. "Didn't catch your name."
 
 "Quartermaster? For thirteen? I was a spear at thirteen pennies. And don't we already have a quartermaster?" He scoffed.
 
-"This company answers to me, not Hexham, and not Murdock. We'll run loot like my old company, the Griffons. Killers get first pick. The rest comes through you. You set the worth. If a man wants something, he buys it from you. Men don't sell to each other. Cheated men start knife fights. You keep the company purse, and you take a cut of every sale. The purse pays every man's share on the spot. Then you sell the loot in town to fill it again. I'll count the coin at day's end."
+"This company answers to me, not Hexham, and not Murdock. You'll keep the company's purse, and buy goods for the company. That will mean more time at market and less time on the training field... and I'll count the coin at day's end."
 
-Tor didn't think long. "Well then I'm _your_ Quartermaster at thirteen."
+Tor didn't think long. "Well then I'm _your_ quartermaster at thirteen."
 
 The archer had been listening, and leaned into Tor and Cynewulf.
 
@@ -248,7 +238,7 @@ The archer had been listening, and leaned into Tor and Cynewulf.
 
 Tor looked at Cynewulf, and shrugged.
 
-Cynewulf stared at the mud. "Let the bards name us. They'll know if our deeds were worthy of one."
+Cynewulf stared at the mud. "Let the bards name us. They'll know when our deeds are worthy of one."
 
 Tor smiled. "Well, that saves coin. I won't have to ask for paint or banners."
 
@@ -268,31 +258,33 @@ The archer stopped dead in his tracks.
 
 "Best be settling in. Report to the wagon master," Galindo replied.
 
-Grinjaw finally gave the wave to signal the _Ulfhednar_ advance out of town. They weren't staying in Leicester. The spring thaw had opened the river-roads, and there were estates to the north and east that hadn't seen a blade in months. There were *karvis* to be seized in the fishing villages of the estuaries. These were small, fast boats, often poorly guarded, that could carry them into a summer of raiding along the coast.
+The fyrdmen stood, watching as the new warband talked to Murdock about protecting the wagon train. Whispers spread about how the time to leave was approaching. Men started smiling once again, joking about what they'd do first when they got home.
+
+Grinjaw looked out at Leicester one last time from high on the wall of the Forum. He finally gave the wave to signal the _Ulfhednar_ advance out of town. They weren't staying in Leicester.
+
+The spring thaw had opened the river-roads, and there were estates to the north and east that hadn't seen a blade in months. There were *karvis* to be seized in the fishing villages of the estuaries. These were small, fast boats, often poorly guarded, that could carry them into a summer of raiding along the coast.
 
 Grinjaw led his company of fifteen through the North Gate. The fyrd caught his eye.
 
 Grinjaw, ever an eye of the hunter, spotted the wagons and their guardians. His keen eye pushed past the broken ox-carts and saw the true nature of the Saxon rearguard.
 
-He saw the fyrdmen nervously shifting their weight. He saw the pursing of Galindo's lips. He saw the strain on Murdock's face.
+He saw the fyrdmen smiling and laughing. He saw the pursing of Galindo's lips. He saw the strain on Murdock's face as a new band of warriors were listening to him about the wagons.
 
-He knew that his baggage train was not going to have an escort much longer.
+He knew that his baggage train was going to have a much smaller escort than before.
 
-From behind the canvas, Elswyth peered out to see Grinjaw. She caught her breath. He must not see her.
+From behind the canvas, Elswyth peered out to see Grinjaw. She caught her breath.
 
 She sensed his eyes scanning the wagons. She wondered what he had seen.
 
-The other Vikings laughed and joked at the state of the fyrd as they passed. They simply continued their merry advance upon the Boroughs.
+The other Northmen laughed and joked at the state of the fyrd as they passed. They simply continued their merry advance upon the Boroughs.
 
-But Grinjaw did not laugh. He studied the passing company until, at last, he found what he was looking for.
-
-His eyes settled on Cynewulf. The Welsh cloak was gone.
+But Grinjaw did not laugh. He studied the fyrd as his men walked by. His eyes settled on Cynewulf. The Welsh cloak was gone.
 
 Grinjaw smiled.
 
 “Move along, wolf-men. Our quarrels are buried,” Cynewulf said.
 
-He stepped before the fyrd, hoping to send the Vikings onward before some loose tongue unearthed those quarrels again.
+He stepped before the fyrd, hoping to send the Northmen onward before some loose tongue unearthed those quarrels again.
 
 One of the wolf-men jumped to Cynewulf standing toe-to-toe, with a wide grin. He smiled with yellow teeth, knowing that Cynewulf's leash was the parchment. The wolfman barked and howled, the saliva spraying against Cynewulf's cheek. Cynewulf didn't blink. He didn't move. He just stared through the man, his eyes as flat and grey as the Leicester mud. "Move... along..." he repeated.
 

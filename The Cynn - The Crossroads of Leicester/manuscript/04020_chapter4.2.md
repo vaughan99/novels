@@ -4,7 +4,9 @@ The training began exactly as he promised, though it was nothing like the songs 
 
 His first lesson was shelter. Under his watchful, twitching gaze, they gathered fallen timber and woven branches to construct a small hut. It was a cramped, humble thing... barely enough to contain her... but when the spring rains began to lash the forest, it would keep her dry. It was the first thing she had built for herself, and for the first time, the forest felt less like a labyrinth and more like a home.
 
-He taught her to navigate by moonlight. "Moon's light is precious, Meadow-bud," he would say with a sharpened jagged grin. As they sat around the campfire after a night's stroll in the dark, he burst into a quick rhythmic chant:
+He taught her to navigate by moonlight. "Moon's light is precious, Meadow-bud," he would say with a jagged grin. Her father had once used those exact words, teaching her how to navigate from the clamp back to the hut in the dark. Godwine wanted her to trust her senses, because one day she would have to do it herself.
+
+As they sat around the campfire after a night's stroll in the dark, he burst into a quick rhythmic chant:
 
 ```
 The wood, the ground, even your skin!
@@ -95,7 +97,11 @@ On the first anniversary of the night of the wolves, Fussleton led her back to t
 
 The gnome had taught her everything he thought she needed to survive as a child on the edge of the Charnwood. He taught her the secrets of the forest larder. He taught her the power of the moon, and its effect on wood and beasts. He taught her where the absolute best wood lived, and how to harvest it wisely. He taught her music, dancing, and even how to smoke a pipe. She was ready to live on her own.
 
-"Every full moon, I will visit you, and we will review the rhymes," Fussleton said, his voice smooth as polished stone. "I will do this until you have known me for one hundred and twenty-four moons. One full moon for each heartbeat your brave little heart outran the wolf. I will check on you, Meadow-bud. I will make sure you are safe."
+"Every full moon, I will visit you, and we will review the rhymes," Fussleton said, his voice smooth as polished stone. He was hiding behind a tree and kept his voice low, for fear of attracting any attention beyond Elswyth. "I will do this until you have known me for one hundred and twenty-four moons."
+
+She frowned. "One-hundred and twenty-four? That's an odd number."
+
+Fussleton peered from behind a branch. “One full moon for each beat of your brave little heart as you outran the wolf. I started counting when you entered the forest. I stopped counting when he lost you. I will check on you, Meadow-bud. I will make sure you are safe.”
 
 "My heartbeat? How do you..." Elswyth stammered.
 
@@ -109,9 +115,9 @@ He closed his eyes. "...there."
 
 His head began to sway.
 
-"Lub... dub. Lub... dub. Lub-dub-lub-dub... Oh, It's getting faster. Am I making you nervous, Meadow-bud?"
+"Lub... dub. Lub... dub. Lub-dub-lub-dub... Oh, it's getting faster. Am I making you nervous, Meadow-bud?"
 
-He started dancing to a rhythm only he could hear.
+He started dancing to a rhythm only he could hear. The leaves rustled as he pranced back and forth.
 
 "It pounds, it bounds, it leaps, it soars... This is _your_ drum! Come on, dance to it!"
 
@@ -234,7 +240,7 @@ Elswyth finally managed to speak. "Why... are you helping me?"
 
 She stepped down from her ladder once more.
 
-"Besides, having a coaler-ghost around is exactly what _Under-Geat_ needs. The gossips need something else to talk about besides me. It's also been an age since _Blackjoy_ had company."
+"Besides, having a coaler-ghost around is exactly what Under-Geat needs. The gossips did need something else to talk about besides me. Old Judith started going on and on about the smell of your fire from across the Soar. By the time she'd finished her story, you were the Coaler-Wight. Best be careful where your smoke travels, and how high you let the fire get."
 
 Shadow-Wife turned towards her cottage by the graves. "Now, go fetch your sacks. You'll find the cowl folded at the foot of the cross."
 
