@@ -78,7 +78,7 @@ Huginn: "Wait a minute. Around here, we're honest bandits. And I think you just 
 
 ---
 
-The year that followed was a slow, grinding rot.
+The months that followed were a slow, grinding rot.
 
 Cynewulf learned to live like a beast. The bell-strong deacon of Leicester withered away, replaced by a lean, hollow-cheeked creature with dirt worked into the pores of his face and lice nesting in his matted hair.
 

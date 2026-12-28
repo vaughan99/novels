@@ -18,7 +18,7 @@ Cynewulf, also of Leicester, was strong and salt-bearded, yet weary. A priest at
 
 The moment their campaign ended, their charter bid them return home. They traded farewells, their road taking them north and then west to Powys. Cynewulf watched them disappear down the road until they were little more than colored specks against the spring hills. Only then did he turn south back toward Leicester. The road felt quieter without them.
 
-Cynewulf had the bearing of a soldier. His byrnie... once a proud shirt of black interlocking iron mail... was threadbare and sagging, missing clusters of rings that had rusted away and been crudely patched. Underneath the iron, he wore a quilted weapon-shirt of heavy linen. The quilting threads had snapped in dozens of places, allowing the dirty flax stuffing to leak out of the tears like tufts of sheep's wool. It was stiff with the salt of old sweat, and the shoulders were stained a deep, bloody orange where the rusting mail had bled into the fabric. His cloak was a new fur-lined trophy, as were his boots. At his hip hung an aging langseax whose edge rippled with shallow waves, the mark of a blade that had survived many battles and nearly as many blacksmiths. His shield had been split to splinters in the road engagements, and was gone. What little wealth he possessed came from the battlefield: fragments of silver, steel, and bronze scavenged from the fallen and not yet traded to the smiths for coin.
+Cynewulf had the bearing of a soldier. His byrnie... once a proud shirt of black interlocking iron mail... was threadbare and sagging, missing clusters of rings that had rusted away and been crudely patched. Underneath the iron, he wore a quilted weapon-shirt of heavy linen. The quilting threads had snapped in dozens of places, allowing the dirty flax stuffing to leak out of the tears like tufts of sheep's wool. It was stiff with the salt of old sweat, and the shoulders were stained a deep, bloody orange where the rusting mail had bled into the fabric. His cloak and boots once belonged to Danes until very recently. At his hip hung an aging langseax whose edge rippled with shallow waves, the mark of a blade that had survived many battles and nearly as many blacksmiths. His shield had been split to splinters in the road engagements, and was gone. What little wealth he possessed came from the battlefield: fragments of silver, steel, and bronze scavenged from the fallen and not yet traded to the smiths for coin.
 
 Cynewulf's vows were taken at the Church in Leicester, and that is where Elswyth once knew him. In those days, before he traded his vestments for a chain shirt, he was one of the deacons who purchased her father's charcoal for the bell foundry. He glanced at the church several times through the rain, trying to remember the lines of the small belfry, the happier times. But now, with the siege ended, the church was the beginning of the next road.
 
@@ -286,7 +286,7 @@ The other Vikings laughed and joked at the state of the fyrd as they passed. The
 
 But Grinjaw did not laugh. He studied the passing company until, at last, he found what he was looking for.
 
-His eyes settled on Cynewulf. The Welsh cloak was gone, replaced by the ragged cloak of a beggar.
+His eyes settled on Cynewulf. The Welsh cloak was gone.
 
 Grinjaw smiled.
 
