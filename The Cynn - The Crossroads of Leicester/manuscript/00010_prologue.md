@@ -18,9 +18,7 @@ Huginn: "How about the saga of Sigurd the Dragon Slayer?"
 
 Muninn: "I told that story last week, remember? Pick again!"
 
-Huginn tilted his head, a single dark eye gleaming with a sharp calculation that vanished the instant his beak opened.
-
-"Wait," Huginn chirped innocently. "What about the one where... oh, what was it? There were these humans on a road. They got stuck in the mud. And the Boss gave them stuff."
+Huginn tilted his head, a single dark eye gleaming with a sharp calculation that vanished the instant his beak opened. "Wait," Huginn chirped innocently. "What about the one where... oh, what was it? There were these humans on a road. They got stuck in the mud. And the Boss gave them stuff."
 
 Muninn snorted, his feathers ruffling with immediate, superior irritation. "You absolute bird-brain. That wasn't a simple mud-stuck caravan! That was 943 just outside Leicester! Always the slaughter with you, always the murderiness hidden beneath a bog!"
 

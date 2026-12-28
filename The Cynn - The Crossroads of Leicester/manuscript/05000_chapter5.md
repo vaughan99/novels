@@ -20,7 +20,7 @@ The moment their campaign ended, their charter bid them return home. They traded
 
 Cynewulf had the bearing of a soldier. His byrnie... once a proud shirt of black interlocking iron mail... was threadbare and sagging, missing clusters of rings that had rusted away and been crudely patched. Underneath the iron, he wore a quilted weapon-shirt of heavy linen. The quilting threads had snapped in dozens of places, allowing the dirty flax stuffing to leak out of the tears like tufts of sheep's wool. It was stiff with the salt of old sweat, and the shoulders were stained a deep, bloody orange where the rusting mail had bled into the fabric. His cloak was a new fur-lined trophy, as were his boots. At his hip hung an aging langseax whose edge rippled with shallow waves, the mark of a blade that had survived many battles and nearly as many blacksmiths. His shield had been split to splinters in the road engagements, and was gone. What little wealth he possessed came from the battlefield: fragments of silver, steel, and bronze scavenged from the fallen and not yet traded to the smiths for coin.
 
-Cynewulf's vows were taken at the Church in Leicester, and that is where Elswyth once knew him. In those days, before he traded his vestments for a chain shirt, he was an acolyte who worked in the bell foundry. Her family's coal fed the fires then. He glanced at the church several times through the rain, trying to remember the lines of the bell-fry, the happier times. But now, with the siege ended, the church was the beginning of the next road.
+Cynewulf's vows were taken at the Church in Leicester, and that is where Elswyth once knew him. In those days, before he traded his vestments for a chain shirt, he was one of the deacons who purchased her father's charcoal for the bell foundry. He glanced at the church several times through the rain, trying to remember the lines of the small belfry, the happier times. But now, with the siege ended, the church was the beginning of the next road.
 
 With his warband gone, Cynewulf wandered south toward the North Gate to see where the wind wanted to blow him next. He knew the Church was offering crusts of bread and a bit of broth to those unfortunate souls who had nowhere else to be. That is how he happened upon the Tyne River fyrd. Roughly a hundred men stood in the rain watching one thrall kneeling in the mud yet again over a broken axle.
 
@@ -358,11 +358,11 @@ Killwoven started a drum chain. Each wolf began to slap his thighs in unison, a 
 
 Grinjaw paused, looking into the eyes of each of his wolf-men, one at a time. Their eyes were wide now, their hands slapping rhythmically against their thighs faster and faster. Some were growling, some barking, and others stood with thick, white saliva dripping from their hungry maws.
 
-Killwoven moved down the line like a butcher personally checking each slab of meat on the hook. He wasn't a man of words, but he was a master of the frenzy. He grabbed the youngest of the *Ulfhednar* by the shoulders and screamed, inches from the boy's face. The youth screamed back, a raw, visceral sound, and lunged forward.
+Killwoven moved down the line like a butcher personally checking each slab of meat on the hook. He was a master of the frenzy... the curator of carnage. He grabbed the youngest of the *Ulfhednar* by the shoulders and screamed, inches from the boy's face. The youth screamed back, a raw, visceral sound.
 
-He sank his teeth into Killwoven’s arm.
+The young wolf lunged forward, sinking his teeth into Killwoven’s arm.
 
-Blood dripped from the arm, wetted by the young wolf's saliva.
+Blood thinned with saliva dripped from the arm. The boy looked up at Killwoven, realizing what he had done.
 
 Killwoven only roared in approval, shoving the boy back into the pack.
 

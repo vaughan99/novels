@@ -32,13 +32,13 @@ Murdock took a step back.
 
 "Ye actually said yes? I thought I was practicin' my speech for the next woodsman I came across."
 
-The ruin of her coaler's hut held little worth taking: a blanket, a small mushroom knife, a cooking pot, her father's aging felling axe, her wedge-driving cudgel, an assortment of iron and wooden wedges, a coal-rake, and the twine and triggers of her traps. It was all kept in a bundle of empty charcoal sacks.
+The ruin of her coaler's hut held little worth taking: a blanket, a small mushroom knife, a cooking pot, her father's aged felling axe, her wedge-driving cudgel, an assortment of iron and wooden wedges, a coal-rake, and the twine and triggers of her traps. It was all kept in a bundle of empty charcoal sacks.
 
 And finally, her hand found the smooth lump of coal in her pocket, polished over years of handling until it shone like black glass.
 
 She was ready to go.
 
-Suddenly, the bells from the bell tower began to peal.
+That was, until the bells from the bell tower began to peal.
 
 Priests descended into the Old Frith, directing preparations for Easter Mass. They brought forth a table to serve as an altar and draped it in embroidered white linen, as though defying the ankle-deep mud beneath it.
 

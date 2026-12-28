@@ -315,7 +315,7 @@ One smooth draw.
 
 The rake fell neatly into two pieces.
 
-"She gave us her heart." He started licking his fingers. "I didn't lie."
+"She gave us her heart." He started licking his fingers. "I didn't lie. My family came to wet their caps. I shall invite them again tonight, Meadow-bud.”
 
 He put his hand to his chin. "You know, I did forget to tell you one thing. About your mother."
 
@@ -333,7 +333,7 @@ Elswyth dared to let her heart fill with hope.
 
 Her eyes grew as big as moons. Elswyth screamed.
 
-"Are you _really_ that upset? You assumed she died, _Meadow-bud_. Does it really matter if it was at the hands of Vikings, or in the service of a better cause?"
+"Are you _really_ that upset? You assumed she was gone forever, _Meadow-bud_. She was _eventually_ going to die... Does it really matter if it was at the hands of Vikings, or in the service of a better cause?"
 
 "YOU FOUL... MURDEROUS..." Her mind closed to the shapes of words that tried to escape her mouth.
 
@@ -359,27 +359,15 @@ He raised his knife higher towards his chest.
 
 She took another step towards her father's axe.
 
-"Most disappointing."
+"Most disappointing." He pointed his knife toward the axe.
 
-He pointed his knife toward the axe.
+He laughed softly. "After everything I've taught you?"
 
-"Do you really think you can hit me with that?"
+He spun the knife between his fingers. "The steps. The bends. The twists. The timing. The rhythm."
 
-He laughed softly.
+He tilted his head. "And your last hope is... a felling axe? Shall I just stand here while _you chop me down_?"
 
-"After everything I've taught you?"
-
-He spun the knife between his fingers.
-
-"The steps. The bends. The twists. The timing. The rhythm."
-
-He tilted his head.
-
-"A felling axe? That's not _dancing_, Meadow-bud. That's a prayer disguised as iron and wood."
-
-He wrinkled his nose.
-
-"_Such_ a crude implement. But I do like the spirit. Who knows, a last sprinkling of _hope_ might just be enough flavor to put it over the top. We'll do it your way. You start running."
+He wrinkled his nose. "_Such_ a crude implement. But I do like the spirit. Who knows, a last sprinkling of _hope_ might just be enough flavor to put it over the top. We'll do it your way. You start running."
 
 She picked up the axe anyway. It was all she had.
 
@@ -459,23 +447,19 @@ His face fell.
 
 "Now nothing smells right."
 
-He stomped his foot, and glared at Elswyth.
-
-"You coal-slinging, rake-legged woad snail! That hurt!"
+He stomped his foot, and glared at Elswyth. "You coal-slinging, rake-legged woad snail! That hurt!"
 
 That's when she noticed. He had stopped. He wasn't looking to pounce. He wasn't waving his blade. He was truly thrown off his rhythm.
 
-Elswyth knew this wasn't a solution. It was time.
-
 She darted around the clamp and grabbed another rake. She hacked at the clamp. Earth fell away in chunks, exposing the charcoal to the night air. With each new hole, the flame roared to life.
 
-"What... What are you doing Meadow-bud?"
+Fussleton took a step back. "What... What are you doing Meadow-bud?"
 
 She didn't answer. She started furiously raking hot charcoal onto the ground, just as if she were making singing coal. She ignored the massive heat. When he started to approach, she swung the rake, flinging hot charcoal at him. He could do nothing but dodge.
 
-"Wait! Stop!"
+He held up a hand. "Wait! Stop!"
 
-She worked the rake, but it wasn't to bury the charcoal. She built a moat of black and orange charcoal around her.
+She worked the rake, building a moat of black and orange charcoal around her.
 
 She stood defiantly. "You want me? You'll have to fight me here." She pulled out her small mushroom knife. It was the last bit of steel that she had.
 
@@ -483,23 +467,11 @@ She stood defiantly. "You want me? You'll have to fight me here." She pulled out
 
 "What's the matter, _Fussy-Bud_? Too fragile to fight a _coal-slinging woad snail_?"
 
-"Taunting?" He laughed.
+"Taunting?" He laughed. "Ha ha... owww... still hurts." He gingerly touched his nose. "Really?"
 
-"Ha ha... owww... still hurts."
+He sighed. His smile faded into a grimace. "I suppose we're at an impasse. But the fire will die soon."
 
-He gingerly touched his nose.
-
-"Really?"
-
-He sighed.
-
-His smile faded into a grimace.
-
-"I suppose we're at an impasse. But the fire will die soon."
-
-He stared at her impatiently. He tapped his foot to a beat he could only hear.
-
-"I hear your heartbeat, Meadow-bud. Amazing how calm you are."
+He stared at her impatiently. He tapped his foot to a beat he could only hear. "I hear your heartbeat, Meadow-bud. Amazing how calm you are."
 
 He waited another long moment.
 
@@ -507,9 +479,7 @@ He waited another long moment.
 
 “Come take one.”
 
-His gaze moved from the coals to her arms.
-
-“You’ll grab me.”
+His gaze moved from the coals to her arms. “You’ll grab me.”
 
 “Probably.”
 
@@ -517,9 +487,7 @@ His gaze moved from the coals to her arms.
 
 “Certainly.”
 
-Fussleton frowned.
-
-“I shouldn't have had you haul all that wood. Next time, I'll hire loggers for my experiment.”
+Fussleton frowned. “I shouldn't have had you haul all that wood. Next time, I'll hire loggers for my experiment.”
 
 "I'm stronger than you. Admit it."
 

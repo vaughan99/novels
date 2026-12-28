@@ -44,15 +44,15 @@ It realized, with a quiet sort of wonder, that Osric was thanking it. Accepting 
 
 That winter was the coldest in a lifetime. Osric's strength returned slowly. Water was plentiful so long as the fire could melt snow, but he had to ration his grain with agonizing care. That meant keeping the hearth-fire high to make sure he was warm. He had felled enough timber and stacked enough wood for what he thought would be a harsh winter. This winter, however, was relentless.
 
+Nobody travelled on the cart path that came to his farmstead. The snow was too high now, and his farm too isolated. The only hope he had of visitors was if the hearth guard had somehow made it to Wearddūn, and could see his broken roof from the ruins of the fort. He held no hope of that. He knew that, had this tragedy not befallen his family, he would have considered walking out into the bleak winter to help a neighbor. But he wondered how far he would have made it.
+
 The húsvættr nervously sat in the byre early one morning while Osric was asleep. It studied the frost, noticing it was coming closer to the livestock. Soon it would bite their hooves and their wings. 
 
 The húsvættr knew earth. But this frost could not be solved by earth.
 
-The silence was interrupted by a child's giggle.
+The silence was interrupted by a child's giggle. "Need help?"
 
-"Need help?"
-
-The húsvættr spun to the space where the voice came. The húsvættr started swelling with miasmic hate. It whispered in the most awful tone it could muster. "LEAVE!"
+The húsvættr spun toward the source of the voice. It recognized the presence of an invisible spirit, but could not place it among those of the barrow. The húsvættr started swelling with miasmic hate. It whispered in the most awful tone it could muster. "LEAVE!"
 
 Another giggle came from the opposite side, from behind the family pig. "See? Miasma. I told you it wouldn't like us."
 
@@ -224,11 +224,11 @@ Galindo stopped his horse near the stone path. He looked with dismay at the stat
 
 The joke landed on deaf ears. The other men stood, their eyes fixed on the missing roof and shambles outside his doorway.
 
-Osric's voice was flat. His eyes stared through Galindo's. "I can't, my lord. You have known me for three winters. Know that my family fell under a sickness curse on winter's first night. My wife and children are gone. My spear and shield are broken, but repairable. I have my brush axe. But I have no one to take care of the livestock."
+Osric's voice was flat. His eyes stared through Galindo's. "I can't, my lord. You have known me for three winters. Know that my family fell under a sickness curse on winter's first night. My spear and shield are broken, but repairable. I have my brush axe. But I have no one to take care of the livestock. My wife... my... children... are... gone." Osric could continue no longer. He wept, covering his eyes with his calloused hands.
 
 Galindo narrowed his eyes to consider the words. His gaze swept from Osric to the missing roof. He stammered to find the words, blinking several times. His lips finally settled. "And... your roof, Osric? **¡Valame Dios!** What happened here?" His native Castilian tongue gained control for a moment, reacting to the sight.
 
-Osric stood. He had no answer. A deep, long silence settled over the yard, broken only by the restless shifting of the horses and the distant drip of the thaw.
+Osric stood, tears streaming down his face. The cold wind on his tears was all he could feel. He had no answer. A deep, long silence settled over the yard, broken only by the restless shifting of the horses and the distant drip of the thaw.
 
 The _húsvættr_, hidden behind the threshold stone in its crack, watched the scene unfold.
 

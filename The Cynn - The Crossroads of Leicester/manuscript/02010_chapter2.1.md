@@ -55,11 +55,11 @@ Word had spread to the estate that Halfdan in Denmark was gathering a force to i
 
 Unable to pay back his neighbors for the borrowed slaves, Ingvarr sold what remained of the family land. The amount he received paid the family's debts, and left enough money to form a warband from the remaining families. Ingvarr and Ingrid led these families across the sea, following Halfdan either to glory, or to the afterlife.
 
-Passing through Whitby, Ingvarr and Ingrid came across a peculiar stone by the sea, a flat of limestone with streaks of jeweled black. The stone was unusual, and they kept it with the baggage train.
+Passing through Whitby, Ingvarr and Ingrid had one day to rest before Halfdan required their company. They walked along the beach, and came across a peculiar stone, a flat of limestone with streaks of jeweled black. It was the size of a newborn baby, but weighed like ten. The black jet reminded them of a family story, told for hundreds of years, of the time Gerðr and Freyr left to travel the world aboard Freyr's sailing ship _Skíðblaðnir_. They gave each other a long kiss, and carried the stone back to the baggage train. They did not have a plan for it, but they suspected it had been placed in their path for a reason.
 
 The battle for York was hard, and many in the warband died. Included in that number were several of Ingvarr's closest companions. Ingvarr himself received a grievous wound to the liver.
 
-Ingvarr, Ingrid, and the remaining families received a plot of land in the _Piceringas_ and enough silver to start their own enclave. Ingvarr was near death, and he ordered his men to build a barrow to honor the fallen. Just as the barrow was completed, Ingvarr died from his wound as well. He and his men were entombed in the barrow, and the limestone with jet was laid as the final stone.
+Ingvarr, Ingrid, and the remaining families received a plot of land in the _Piceringas_ and enough silver to start their own enclave. Ingvarr was near death, and he ordered his men to build a barrow to honor the fallen. Just as the barrow was completed, Ingvarr died from his wound as well. He and his men were entombed in the barrow, and the limestone with jet was laid as the capstone. Whenever a family member visited the barrow, they put their hand on the black jet in the limestone, and would remember those that had died.
 
 Ingrid carried on with what remained of the families. She lived a long life with their children on that land until she died many years later.
 
@@ -131,11 +131,11 @@ She would never forget the day Osric arrived once more, freshly bathed on his dr
 
 She had packed all her belongings, her mother's gift of a fresh leather-covered satchel hanging firmly from her shoulder. Inside were the beginnings of her medicine charms.
 
-And the capstone.
+And the capstone. It rode strapped to the horse's blanket, heavier than anything else she carried.
 
-It rode strapped to the horse's blanket, heavier than anything else she carried.
+She arrived at the cottage in five days, a reasonably fast trek, especially compared to the harrowing journey Ingrid and Ingvarr had made. But this journey was Ealhild’s, and it was one that gave her a great sense of pride.
 
-She arrived at the cottage in five days, a reasonably fast trek. Osric's fyrdmen said their goodbyes while Ealhild eagerly took the barrow-stone for placement. She spotted the perfect place... the step down from the door down into the earth, the very threshold of the home. Osric had barely seen off his friends when he turned to find Ealhild making offerings of the field she had brought with her. A bundle of barley. A sprig of three herbs. And, the boar's blood, held in a boiled-leather vial, coagulated and ready for mixing for paint. All were lovingly prepared under her mother's watch before she left.
+Osric's fyrdmen said their goodbyes while Ealhild eagerly took the barrow capstone for placement. She spotted the perfect place... the step down from the door down into the earth, the very threshold of the home. Osric had barely seen off his friends when he turned to find Ealhild making offerings of the field she had brought with her. A bundle of barley. A sprig of three herbs. And, the boar's blood, held in a boiled-leather vial, coagulated and ready for mixing for paint. All were lovingly prepared under her mother's watch before she left.
 
 She asked for a small measure of beer and Osric's family copper bowl to prepare her ritual. He obliged his new bride. The copper bowl signified his acceptance of the Freyr-wisdom to the land, and the spirits from the stone. They accepted him as one of their own. The blood and beer were mixed, and she dipped the barley into the paint. She painted two runes on the stone:
 
@@ -163,7 +163,7 @@ When the harvest of 942 began to fail, the countryside was counting. Men counted
 
 Much of Osric's rye yield was destined for the church's malt-house. After the grain-tax, this year's yield was meager. He had enough left over for his family, and silver from the malt-house paid for his market purchases, with nothing extra. He bought the staples to see them through the dark: heavy crocks of wild honey, small barrels of smoked North Sea herring, and precious gray crystals of salt hauled from the eastern salt-pans. He often bartered his leftover grain to the locals for lamb. His neighbor bought much of his cream, in exchange for his famed cheese and pork. They stocked turnips, parsnips, and dried beans of the garden, with the help of the children's hard work. Heavy oak casks held the preserved proteins, wrapped in the purchased salt. Ealhild dried herbs from the garden and crabapples from the field meticulously for preservation. She also gathered gooseberries and elderberries from the hedges, which combined with honey turned into syrup preserves.
 
-Osric's neighbors were not doing nearly as well. Some had nothing left after the grain-tax and survived only by selling heirlooms. Others had sold their livestock, choosing which mouths would eat through the winter and which would not.
+Osric's neighbors were not doing nearly as well. Some had nothing left after the grain-tax and survived only by selling heirlooms. Others sold their livestock, choosing which mouths would eat through the winter and which would not.
 
 Osric's purse had a reasonable amount of coin, but this winter would not see any neighbor's excess available through purchase once the cold bit down. All the food for winter, besides the livestock held in the byre, would be stored in the eorth-hord.
 

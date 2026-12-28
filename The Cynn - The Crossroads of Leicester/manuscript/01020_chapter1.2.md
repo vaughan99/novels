@@ -76,7 +76,7 @@ Wulfstan looked at the chair that was offered. He did not sit. "And with you. Bu
 
 Wulfstan turned and knelt before the altar, his weight gently pressing into the cushion.
 
-Oda joined beside him.
+Oda and the scribe joined beside him.
 
 "If you'll permit me..." Wulfstan bowed his head. "_Beati pacifici, quoniam filii Dei vocabuntur_. (_Blessed are the peacemakers, for they shall be called the children of God._)
 
@@ -94,51 +94,41 @@ Wulfstan folded his hands before him. "My king bids me ask your terms."
 
 Oda shook his head. "No. Tell me yours."
 
-Wulfstan did not hesitate. "The Forum can withstand another fortnight."
+Wulfstan did not hesitate. "The Forum can withstand a long siege and so can the outposts. We've stockpiled supplies through the winter. Many Saxons will die taking this town."
 
-Oda looked at him curiously. "Only a fortnight?"
-
-"Our grain will stretch further if we butcher the horses."
-
-"The Saxons have no wish to starve you."
-
-"I know."
-
-"Then why only a fortnight? I think you underestimate your own men."
-
-Wulfstan frowned. "My own men?"
-
-"You count only grain and horses."
+Oda looked at him with grave concern. "I know."
 
 Wulfstan rested both hands upon the table, but gave no response.
 
-Oda leaned in. "I count desperation. Soon we will own the North Gate. The men in your Forum know there is nowhere left to retreat. Every father will defend the next doorway as though his own children slept behind it."
+Oda leaned in. "Soon we will own the North Gate. The men in your Forum know there is nowhere left to retreat. Every father will defend the next doorway as though his own children slept behind it."
 
-"They will die with honor."
+Wulfstan nodded. "They will die with honor."
 
-“They will die. And what if they die before you have the chance to convert them? Or should they die for a hall of heroes that exists only in their minds?”
+Oda frowned. “They will die. And what if they die before you have the chance to convert them? Or should they die for a hall of heroes that exists only in their minds?”
+
+Wulfstan stared into the candle in contemplation.
 
 Oda sat back and gave a weary smile. "And we? We've spent weeks burying brothers outside these walls, and will bury yet more inside. Every street we take will convince us the next one must justify the last."
 
-The smile vanished. Oda's eyes studied Wulfstan's. "We both... the Saxons and Danes... will not stop until one army no longer exists."
+Oda's eyes studied Wulfstan's. "We both... the Saxons and Danes... will not stop until one army no longer exists."
 
 The candles hissed softly.
 
-Wulfstan rubbed his ring. "You think the fighting will last longer."
+Wulfstan rubbed his ring. "So that's it then. Edmund will take this town no matter the cost?"
 
-"I think Leicester will consume every man either king has brought. But that is nothing..."
+Oda nodded. "I think Leicester will consume every man either king has brought. But that is nothing..."
 
 Oda paused to let his next words hit like a hammer. He swallowed hard. "Leicester will be the undoing of both our kingdoms."
 
 The scribe stopped writing.
 
-Oda turned toward the church doors. "Edmund told me this morning that planting cannot wait."
+Oda turned toward the church doors. "Edmund told me that planting cannot wait."
 
 He looked back. "I fear even he has not understood his own words."
 
 Wulfstan remained silent.
 
-"The fyrd is not an army." Oda's voice had become almost pastoral. "It is a field with spears."
+"The fyrds are not armies any more." Oda's voice had become almost pastoral. "They are the hands that deliver us from starvation."
 
 He took several breaths, and continued. "Every week they remain in Leicester is another week fields lie unplowed."
 
@@ -148,13 +138,11 @@ Wulfstan nodded. "The Danes suffer the same."
 
 Oda crossed himself. "God has already sent us three hard winters. Our granaries are not what they were."
 
-Wulfstan grew suspicious. "Then why should Edmund yield now, after all his gains? Do you ask for our grain? Before, you meant not to starve us."
+Wulfstan raised a curled eyebrow at Oda, shrugging. "And why should the hunger of the Saxons concern my king?"
 
-Oda's hands came down firmly upon the table. The inkwell jumped, and the scribe caught the parchment before it shifted. "_Because winter keeps no allegiance!_"
+Oda's hands came down firmly upon the table. The inkwell jumped, and the scribe caught the parchment before it shifted. "Because winter keeps no allegiance!"
 
-Oda steadied the table with his hands, and took a breath. "If Mercia, Northumbria, Wessex... fail to sow..."
-
-Oda looked beyond Leicester, as though he could already see the empty fields. "...then children who have never heard the name Olaf Sihtricson will die for this city."
+Oda steadied the table with his hands, and took a breath. "When you leave this church, step into the Old Frith. Imagine it filled with thousands of worshippers ready to celebrate Easter. Imagine those numbers multiplied by all of the villages and towns across all of Mercia, Northumbria, Wessex... If the fyrdmen fail to sow the fields... then even children who have never heard the name Olaf Sihtricson will die for this city."
 
 Neither man spoke.
 

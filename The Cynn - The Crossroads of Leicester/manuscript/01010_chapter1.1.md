@@ -55,7 +55,7 @@ Her family had once done the dirty work of burning Charnwood timber into charcoa
 
 She seldom mingled with the village-folk, for she had spent half her life balanced on the sharp edge between truth and lie. Which was which depended on who you asked.
 
-She cared little what others thought of her. The quality of her charcoal came first. Her skill at coaxing a living from the forest was not far behind. Both kept her fed, and neither cared a whit for village gossip.
+Elswyth cared little what others thought of her. The quality of her charcoal came first. Her skill at coaxing a living from the forest was not far behind. Both kept her fed, and neither cared a whit for village gossip.
 
 She had been hired by the baggage master, a fire-bearded Scot named Murdock, to bring in what food she could forage from the nearby Charnwood forest. For weeks she had made use of the army's appetite. Mushrooms might earn broth, a rabbit a loaf, but a marten's pelt could buy four suppers and its meat make a fifth.
 
@@ -98,7 +98,7 @@ Osric offered them to Murdock. Even at his lowest, he never assumed anything had
 
 "No, lad... she left them for _you_. Now eat them before one of the others does."
 
-Osric took the pignuts and sat up against a stump. His favorite knife, Briar-Bite, was missing from his belt, as was often the case when anyone else used it. Instead he used a fingernail to scratch the skin from the tubers and ate them raw sitting in the mud.
+Osric took the pignuts and sat up against a stump. He reached for his favorite knife, Briar-Bite, but it was missing from his belt, as was often the case when one of his family used it. Instead he used a fingernail to scratch the skin from the tubers and ate them raw sitting in the mud.
 
 One-hundred paces away, a king and an archbishop were making plans.
 
@@ -136,31 +136,23 @@ Oda said nothing.
 
 "The Shadow Gate is scarcely a wall anymore," Edmund continued. "A few hundred men could force it without trying. Give them rations in the morning, let them lean against it for an hour while they talk, and it would be down before the sun was high."
 
-"They could."
+Oda nodded slowly. "They could."
 
 "Then why are we still standing here?"
 
-Oda looked toward the church belltower rising above Leicester's rooftops.
-
-"Because the path runs through Under-Geat."
+Oda looked toward the church belltower rising above Leicester's rooftops. "Because the path runs through Under-Geat."
 
 Oda sighed, and his hand found his golden cross. "My lord King, my answer has not changed. The Church's _frith_ is a covenant. We do not merely cast it aside for convenience. To ask this of me on Good Friday borders on blasphemy."
 
 The King leveled an icy stare at Oda. "I would hardly call the deaths of a few hundred men, taken while reclaiming a city for Christ, a matter of _convenience_. Olaf may rule Christians, but too many of the men behind those walls still kneel to the old gods."
 
-Edmund motioned to the walls.
+Edmund then motioned to the walls. "And what of the Christian souls inside? Is the concern for the Church's _frith_ more pressing than their prayers for deliverance?"
 
-"And what of the Christian souls inside? Is the concern for the Church's _frith_ more pressing than their prayers for deliverance?"
+Oda shook his head. "The _frith_ exists _for_ their protection, Edmund. Not in spite of it."
 
-"The _frith_ exists _for_ their protection, Edmund. Not in spite of it."
+Edmund looked back toward his army. Most of the spears before him belonged over hearths, not in the king's barracks. "Too many men have died. We have no more time, Oda. Planting will soon be upon us, and with that the _fyrds_ go home."
 
-Edmund looked back toward his army. Most of the spears before him belonged over hearths, not in the king's barracks.
-
-"Too many men have died. We have no more time, Oda. Planting will soon be upon us, and with that the _fyrds_ go home."
-
-Oda's gaze turned upon a wall of basket-willows to the west of the road. Beyond them was Under-Geat.
-
-"Then swear to me: the villagers will be unharmed. And you must not raise a hand against anyone who does not raise one first."
+Oda's gaze turned upon a wall of basket-willows to the west of the road. Beyond them was Under-Geat."Then swear to me: the villagers will be unharmed. And you must not raise a hand against anyone who does not raise one first."
 
 Edmund narrowed his eyes. "I cannot guarantee the safety of every soul."
 
@@ -168,35 +160,21 @@ Edmund narrowed his eyes. "I cannot guarantee the safety of every soul."
 
 "Aye. But when the fighting starts, my men's lives mean more to them than my oath."
 
-Oda pursed his lips.
+Oda pursed his lips. "At least let me send word to the villagers to abandon their..."
 
-"At least let me send word to the villagers to abandon their..."
+Edmund growled. "Absolutely not! The moment Olaf sees the villagers being escorted away, every spear in Leicester will be guarding that wall."
 
-"Absolutely not! The moment Olaf sees the villagers being escorted away, every spear in Leicester will be guarding that wall."
+Oda paused for a moment, a smile forming at the corner of his mouth. "Every spear?"
 
-Oda paused for a moment, a smile forming at the corner of his mouth.
+Edmund scanned from Under-Geat to the East Wall. "Of course! CAPTAINS!"
 
-Oda raised his eyes. "Every spear?"
+His commanders rode up on their horses. "Tell your baggage masters I want the rest of the supply wagons outside of Under-Geat near the ones already here. Clear as much  as necessary to make room. _And make a show of it_. Then quietly, behind the remaining willows, _THERE_, gather the ladders and most of the horses. Pick your finest riders. When I give the signal, tell them to ride hard for the East Gate and scale that wall. They'll have moments to open that gate."
 
-Edmund scanned from Under-Geat to the East Wall.
+Edmund looked each captain in the eye. "Tell your riders... to make those moments _count_."
 
-"Of course! CAPTAINS!"
+Edmund pointed his hand at the village of Under-Geat. "The rest will stand in Under-Geat. I want their spears held high so that any Dane that can count will see our number. And they'll see me at the fore and know this is my decision."
 
-His commanders rode up on their horses.
-
-"Tell your baggage masters I want the rest of the supply wagons outside of Under-Geat near the ones already here. Clear as much  as necessary to make room. _And make a show of it_. Then quietly, behind the remaining willows, _THERE_, gather the ladders and most of the horses. Pick your finest riders. When I give the signal, tell them to ride hard for the East Gate and scale that wall. They'll have moments to open that gate."
-
-He looked each captain in the eye.
-
-"Tell your riders... to make those moments _count_."
-
-Edmund scanned his men once again.
-
-"The rest will stand in Under-Geat. I want their spears held high so that any Dane that can count will see our number. And they'll see me at the fore and know this is my decision."
-
-He looked back at Oda with a broad smile.
-
-"Oda, you asked me for my vow. I swear to you and before God I will try not to harm a _Christian_ soul within the _frith_ by our hand."
+He looked back at Oda with a broad smile. "Oda, you asked me for my vow. I swear to you and before God I will try not to harm a _Christian_ soul within the _frith_ by our hand."
 
 Oda took note of the qualifications, but offered no resistance.
 
@@ -214,9 +192,7 @@ He stepped close to ensure that Galindo heard every word he said.
 
 "If we hold the Shadow Gate and occupy the East Gate, their flank will be exposed. With God's will, we'll have both by nightfall. Speed is everything."
 
-Galindo stared back, his heart beating fast. The entire battle might be decided on the wave of his hand.
-
-"God's will!" was all he could muster.
+Galindo stared back, his heart beating fast. The entire battle might be decided on the wave of his hand. "God's will!" was all he could muster.
 
 Edmund nodded and turned to gather his forces.
 
@@ -272,7 +248,6 @@ Muninn: "THEN STOP INTRODUCING THEM!"
 
 ---
 
-
 Grinjaw began. “These stories are spun by milk-drinking cowards who are trying to explain missing barrels of ale.”
 
 The group laughed.
@@ -283,17 +258,13 @@ Even Olaf allowed himself a smile.
 
 Grinjaw let the laughter die. "My wolves could dispatch these thieves, black shields or no. Say the word."
 
-Olaf thought for a moment.
-
-"No. A rider was sent to York to warn them. I need your wolves here in the Forum with me."
+Olaf thought for a moment. "No. A rider was sent to York to warn them. I need your wolves here in the Forum with me."
 
 Grinjaw narrowed his eyes. "Two days is all we'd need. And we'd share the plunder."
 
 Olaf shook his head. "You're needed here."
 
-Grinjaw turned to the map.
-
-“The Shadow Gate remains lightly protected. That will be Edmund's next objective. Assign more men there.”
+Grinjaw turned to the map. “The Shadow Gate remains lightly protected. That will be Edmund's next objective. Assign more men there.”
 
 Wulfstan, the Archbishop of York and close ally of Olaf, stepped forward in his soft furs and gold-encrusted cross.  "My lord Olaf, Oda is with them. He will protect that gate."
 

@@ -20,7 +20,7 @@ The small _húsvættr_'s fury burst forth on to its skin. The madness oozed from
 
 _I was brought here! Given this land to tend. For twelve years, I watched and listened from the threshold stone. I learned and protected. No wolves have approached the door. I've picked all the blighted plants before their sickness could spread. I've earned MY keep. I earned respect._
 
-The _húsvættr_'s fury turned inward. The swelling touched every sinew, every muscle. It hardened and softened with every beat, becoming stone, then mud, over and over as it grew larger. The _húsvættr_ grew to the size of a giant in the doorframe.
+The swelling touched every sinew, every muscle. It hardened and softened with every beat, becoming stone, then mud, over and over as it grew larger. The _húsvættr_ grew to the size of a giant in the doorframe.
 
 It reached in one motion, tearing the door completely off with barely a flick of its wrist. The door flew through the air. With both hands, it grabbed beams of the doorway timbers that reached all the way into the ceiling. It lifted the entire thatch roof off the walls with a primal yet *silent*... scream. 
 
@@ -122,7 +122,7 @@ His fingers brushed past the coarse wool of the blanket, finding only the biting
 
 He crawled, his knees dragging through the white powder that now carpeted his home. "Ealhild," he croaked again, his throat dry and burning with the sour, metallic taste of the night's sickness.
 
-His hand found her horror. Cold and stiff. The warmth that usually radiated from her was entirely gone, replaced by the deep, hollow chill of the winter outside. He cleared the snow from her face with trembling fingers. In the dim, gray light of the morning, her lips were not the soft red he loved, but a terrible, bruised purple.
+His hand found her horror. Cold and stiff. The warmth that usually radiated from her was entirely gone, replaced by the deep, hollow chill of the winter outside. The winter _inside_. He cleared the snow from her face with trembling fingers. In the dim, gray light of the morning, he leaned in, desperate to focus on her face. And that's when he saw... her lips were not the soft red he loved, but a terrible, bruised purple.
 
 Beside her, beneath the weight of the fallen thatch and timbers, the children lay quiet. No breath stirred the air. No small hands reached out to warm themselves in the small of his back when they would sleep on cold nights. The goblin-sickness had taken them in the dark, and the collapsed roof had sealed them in their icy tomb.
 
