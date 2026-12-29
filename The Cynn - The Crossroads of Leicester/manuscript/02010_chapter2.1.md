@@ -17,7 +17,7 @@ Beyond that, he placed more trust in sound thatch, healthy cattle, a sharp spear
 
 He kept a few old harvest customs besides. He left the last corner of the field uncut, in honor of the land, and wove the first sheaf of every harvest into the cottage door as a quiet sign of gratitude for the year's bounty. Whether the thanks belonged to Christ, to Freyr, or simply to the land itself had never seemed worth arguing over, so long as the rye ripened and his children had bread through the winter.
 
-His cottage stood just west of the junction where the North Tyne and South Tyne merge, near Hexham. The ruin of Wearddūn, a broken stone fort, stood at the top of the hill overlooking the farmstead. The ruin was now just an overnight post for the Hexham hearth guard, and was vacant for most winters.
+His cottage stood just west of the junction where the North Tyne and South Tyne merge, near Hexham. The ruin of Wearddūn, a broken stone fort, stood at the top of the hill overlooking the farmstead. The ruin was now just an overnight post for the Hexham hearthguard, and was vacant for most winters.
 
 His forebears were present the day Hexham's first cornerstone was laid. Even the old name of the settlement, _Hagustaldes ēa_, bore the memory of landless sons who sought their fortunes in the soil. Some succeeded, but many did not.
 

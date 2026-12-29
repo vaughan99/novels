@@ -44,7 +44,7 @@ It realized, with a quiet sort of wonder, that Osric was thanking it. Accepting 
 
 That winter was the coldest in a lifetime. Osric's strength returned slowly. Water was plentiful so long as the fire could melt snow, but he had to ration his grain with agonizing care. That meant keeping the hearth-fire high to make sure he was warm. He had felled enough timber and stacked enough wood for what he thought would be a harsh winter. This winter, however, was relentless.
 
-Nobody travelled on the cart path that came to his farmstead. The snow was too high now, and his farm too isolated. The only hope he had of visitors was if the hearth guard had somehow made it to Wearddūn, and could see his broken roof from the ruins of the fort. He held no hope of that. He knew that, had this tragedy not befallen his family, he would have considered walking out into the bleak winter to help a neighbor. But he wondered how far he would have made it.
+Nobody travelled on the cart path that came to his farmstead. The snow was too high now, and his farm too isolated. The only hope he had of visitors was if the hearthguard had somehow made it to Wearddūn, and could see his broken roof from the ruins of the fort. He held no hope of that. He knew that, had this tragedy not befallen his family, he would have considered walking out into the bleak winter to help a neighbor. But he wondered how far he would have made it.
 
 The húsvættr nervously sat in the byre early one morning while Osric was asleep. It studied the frost, noticing it was coming closer to the livestock. Soon it would bite their hooves and their wings. 
 
