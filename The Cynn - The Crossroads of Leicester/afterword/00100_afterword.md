@@ -90,7 +90,7 @@ Stone becomes churches, grave markers, and foundations; damaged stretches of wal
 
 The fictional Shadow Gate thus serves not only as the entrance to the Church's _frith_, but also as a symbol of a city suspended between the fading world of Rome and the fortified medieval town that would follow.
 
-Under-Geat arose from a simple observation. A church standing beside what amounted to a Roman stone quarry and a quarry of relics, would likely accumulate considerable wealth and influence. The needs of such a minster would naturally foster its own supporting economy. Under-Geat and the Old Frith are my attempt to imagine that ecosystem.
+Under-Geat arose from a simple observation. A church standing beside what amounted to a Roman stone quarry and a supply of relics, would likely accumulate considerable wealth and influence. The needs of such a minster would naturally foster its own supporting economy. Under-Geat and the Old Frith are my attempt to imagine that ecosystem.
 
 ***
 
@@ -264,20 +264,26 @@ Made by Tobin Nieto of Stonehaven Forge (Forged in Fire winner in season 2, epis
 
 ### Hlǣwhand, the Hearth-Warden
 
-This spear has no inscriptions besides the Elder Futhark rune inlaid with jet. The name literally means "Barrow-Hand".
+This was a custom commission made by Ransack Viking.
 
+The name literally means “Barrow-Hand.”
 
+The only inscriptions on this hewing spear are its two runes. It has a brass collar depicting Gullinbursti the Golden-Bristled Boar facing the point, guarding the hearth.
+
+The real spear twists apart into three sections for easy transport. It almost fit in my display case. Who knew that the forge-elves' downfall would be modern furniture? No worries, there are plans to build a wall-hanging frame for it.
 
 ***
 
 ### Monanleoht, the Battle-Dancer
 
+Made by Chris Farrell of Fearghal Blades (Forged in Fire winner in season 1, episode 2), this blade was originally named "Guide to the Galaxy", an obvious homage to Douglas Adams (one of my favorite writers). I was smitten when I first saw it, and scratched any plans I had to commission a blade. I simply had one request... put a moon-like cabochon in the handle, to represent the moon. And his team did.
+
+Now, it is a kris and not a seax. But, the forge-elves could draw on any forging techniques in the world, so why not a kris to represent a murder-gnome? Sounded logical to me.
+
 #### Inscriptions
 
 | Location                   | Function | Old English          | Futhorc Runes                    | Pronunciation                     | Meaning                        |
 | -------------------------- | -------- | -------------------- | -------------------------------- | --------------------------------- | ------------------------------ |
-| Guard Top                  | Name     | Monanleoht           | ```ᛗᚩᚾᚪᚾᛚᛖᚩᚻᛏ```                 | MOH-nahn-lay-okht                 | Moonlight                      |
-| Pommel Bottom              | Title    | Beado-Hleaper        | ```ᛒᛠᛞᚩᚻᛚᛠᛈᛖᚱ```                 | BEH-ah-doe HLAY-ah-per            | Battle-Dancer                  |
 | Scabbard Obverse (Outward) | Oath     | Wē gameniaþ on lēoðe | ```ᚹᛖ ᛫ ᚷᚪᛗᛖᚾᛁᚪᚦ ᛫ ᚩᚾ ᛫ ᛚᛖᚩᚦᛖ``` | way GAH-men-ee-ath on LAY-oh-theh | We play/rejoice in song/poetry |
 | Scabbard Reverse (Inward)  | Spell    | Wē gameniaþ on blōde | ```ᚹᛖ ᛫ ᚷᚪᛗᛖᚾᛁᚪᚦ ᛫ ᚩᚾ ᛫ ᛒᛚᚩᛞᛖ``` | way GAH-men-ee-ath on BLOH-deh    | We play/rejoice in blood       |
 
@@ -287,7 +293,7 @@ This spear has no inscriptions besides the Elder Futhark rune inlaid with jet. T
 
 The name means "Tongue" in Old Welsh.
 
-Madoc was unhappy with the blacksmith's selection when buying his blade, so he paid for time at the forge to craft his own. It's an original.
+Madoc was unhappy with the blacksmith's selection when buying his blade, so he paid for time at the forge to craft his own. It's an original. In reality, I crafted it. And the shape was actually a happy accident. I intended a broken-back seax. I used a crown-peen hammer on the edge to hammer the bevels after putting in the broken-back, and never corrected the back. The result? A tongue-blade. For a Welshman obsessed with dragons, how perfect is that?
 
 Tauawt matters because Madoc is trying to manufacture myth around an ordinary object. He names it, boasts about it, gives it personality, invents lore around it, and treats it as though legend were something that could be imposed by force of will.
 
@@ -297,12 +303,22 @@ Tauawt matters because Madoc is trying to manufacture myth around an ordinary ob
 
 No spell. No spirit. No prophecy.
 
-Just Osric’s everyday hand knife. Nobody even remembers who made it.
+This is just Osric’s everyday hand knife.
+
+Honestly, this is the very first blade that I was proud of making.
 
 Beorn, a 7-year-old child, insisted that his favorite toy-whittling knife should have a name and identity.
 
-Whether it is the name itself, or the way the knife reminds Osric that Barrow’s Edge is only glamour, makes Briar-Bite worthy of its own story.
+Whether it is the name itself, or the way the knife reminds Osric that home accessible by Hlǣwhand is only glamour, makes Briar-Bite worthy of its own story.
 
 For the reader to decide is whether perhaps that is enough to make it magical.
 
+
+***
+
+### Ketill's Knife
+
+I mentioned Ketill's knife as having an amber-inlaid handle.
+
+I decided to forge a large puuka, and incorporate some amber I bought on a trip to Poland. The wood was a block of dark curly birch from Finland.
 
