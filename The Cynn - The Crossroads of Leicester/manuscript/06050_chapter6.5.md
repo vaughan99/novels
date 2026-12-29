@@ -298,17 +298,17 @@ Cynewulf was beside himself.
 
 Madoc pointed to Cynewulf's shield. "Nice axe. I didn't know your shield had such fine taste in axes!"
 
-Cynewulf looked down at his _Griffon_ shield. Planted in the boards was a bearded axe. The boards were split, and the rim was sheared. He pulled the axe free.
+Cynewulf looked down at his old black _Griffon_ shield. Planted in the boards was a bearded axe. The boards were split, and the rim was sheared. He pulled the axe free, and boards fell to the ground. The shield was ruined.
 
 As he weighed the axe in his hand, an odd thought stopped him. Since the day at the Wall, he had never once wondered what weapon he preferred. Yet in all those years of anger, battle, and wandering, he had never picked up another axe. Not once.
 
-Cynewulf turned to Baldy. "I'm done with axes, friend. You keep it." The young _Dragon_ took the axe without a word. Cynewulf quietly stepped away.
+Cynewulf turned to Baldy. "I'm done with axes, friend. You keep it." The young _Dragon_ took the axe without a word. Cynewulf quietly stepped away, leaving his broken black shield to rest. Its days were done.
 
 Madoc called out, "If the bishop throws five pounds of silver at your shield, do I get to keep it?"
 
 There was no response.
 
-"Well, 'keep the axe,' he says. I'd rather have the shield." Madoc stared at the broken planks on the ground. "Fine shield."
+"Well, 'keep the axe,' he says. I'd rather have the shield." Madoc stared at the broken rim and boards. "'Twas a fine shield, indeed."
 
 Over the next two weeks, the _Dragon's Teeth_ hunted the Road four more times. The flow of supplies nearly stopped as stories spread of the haunted Charnwood. Some swore it was populated by foul fairies riding earth-dragons. Others insisted sorcerers haunted the woods. Later, as stories merged, there was even talk of a phantom _Coaler-Wight_. They said she commanded the coals beneath the earth to bite a man's feet, then sent her foul goblins shrieking from the trees.
 

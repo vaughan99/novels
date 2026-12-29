@@ -160,13 +160,13 @@ _So sayeth the Wound._
 
 The baggage train was a city of mud and misery, a place where the army’s failures were kept out of sight. Cynewulf sat against the wheel of a supply wagon, his back against the wood, his langseax resting across his knees like a dead thing. He had no horse. He had no coin.
 
-He didn't want to be the hero. He didn't want to be the deacon. He just wanted the silence in his head to stop. He wanted his ember hate to end.
+He didn't want to be the hero. He didn't want to be the deacon. He just wanted the voices in his head to stop. He wanted his ember hate to end.
 
 The King didn't value his loyalty.
 
 The Griffon survivors betrayed him.
 
-_Fer-Main_ threw his entire company away on a foolish charge.
+Fer-Main threw his entire company away on a foolish charge.
 
 _There was nothing I could have done to stop it._
 
@@ -176,7 +176,7 @@ He headed south. He found them in the dark corners of the Midlands... men who ha
 
 For years he drifted between bands, never staying longer than his trust in people lasted. He called nobody friend.
 
-Every slight became a grudge. Every disappointment became proof that the world was rotten. When captains lied, he plotted. When captains failed, he saw _Fer-Main_. When comrades cheated him, he took matters into his own hands.
+Every slight became a grudge. Every disappointment became proof that the world was rotten. When captains lied, he plotted. When captains failed, he saw Fer-Main. When comrades cheated him, he took matters into his own hands.
 
 He was now a blacksmith of his own hate, heating old wrongs and hammering them into shapes that fit the present.
 
