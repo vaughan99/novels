@@ -6,7 +6,7 @@ Murdock had seen Elswyth faithfully deliver her bounty for several weeks. And wi
 
 That morning, she delivered the last of the forest's larder to Murdock.
 
-“Ye staying here?”
+“Ye stayin' here?”
 
 Elswyth looked toward the battered huts.
 
@@ -20,7 +20,7 @@ She looked at him.
 
 “You offering me work?”
 
-“I’m offering ye a place on the train. Whether ye work is between ye and yer stomach. Plenty of woods by Hexham, too. Oak, ash, hazel. And I’ve yet to meet a smith who learned to work iron with terse words and a cold hearth. Hexham has more smiths than charcoal, lass.
+“I’m offerin' ye a place on the train. Whether ye work is between ye and yer stomach. Plenty of woods by Hexham, too. Oak, ash, hazel. And I’ve yet to meet a smith who learned to work iron with terse words and a cold hearth. Hexham has more smiths than charcoal, lass.
 
 "Now you won't see bells bein' made, but ye'll make a plow-maker as happy as ye've never seen before."
 
