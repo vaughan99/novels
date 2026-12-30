@@ -670,20 +670,6 @@ She reached into her pocket, pulled out the Alexander Stone, and placed it firml
 
 "Amen," she whispered, as gently as she could.
 
-Across the Soar from the clamp, the commotion had woken Judith. She drew the bed furs up over her frantic eyes. She wasn't sure what she had heard, whether it was giggles, pleas, or worse. Whatever it was, it must have been another adventure of the _Coaler-Wight_. Judith took her time, and _carefully_ recited the lorica.
-
-```
-Christooos in ...Nuce, esto... esto... mihi sputum, sta... ante me.
-Christooos in Nuce, esto mihi... igni... no... ignis, custodi me in lacte... lacte?... nocte!
-From the Coaler-Wight across the Soar,
-From the thief of souls and yarn,
-Per sangueeenem Agni, et per... et per... oh, bollocks to that bit.
-Seal the ground beneath me. And protect my knitting basket. I am your humble servant.
-```
-_("Christ-oos in the nut, be... be to me a gob of spit, stand... before me. Christ-oos in the nut, be to me by fire... no... a fire, guard me in the milk... the milk? the night! From the Coaler-Wight across the Soar, From the thief of souls and yarn. By the blooood of the Lamb, and by... and by... oh, bollocks to that bit. Seal the ground beneath me. And protect my knitting basket. I am your humble servant.")_
-
-Judith was pleased with herself and slowly pulled the covers off her eyes. She heard nothing more except the snoring of her cat. But it was a week before she slept soundly again.
-
 Morning came, and the usual war-time rhythm of Under-Geat was interrupted by new sounds. All around Elswyth's hut came frightened voices, hurried footsteps, the scrape of belongings being dragged from homes, and the clatter of spear and shield.
 
 She heard the heavy approach of booted feet, and the voice of a frightened villager.
