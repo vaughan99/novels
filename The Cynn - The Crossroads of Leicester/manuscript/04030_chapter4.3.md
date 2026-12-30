@@ -633,20 +633,6 @@ No salt skull and spoon.
 
 Just peace.
 
-Across the Soar, Judith drew the bed furs up over her frantic eyes. She wasn't sure what she had heard. The giggles and pleas carried on the wind. Whatever it was, it must have been another adventure of the _Coaler-Wight_. Judith took her time, and _carefully_ recited the lorica.
-
-```
-Christooos in ...Nuce, esto... esto... mihi sputum, sta... ante me.
-Christooos in Nuce, esto mihi... igni... no... ignis, custodi me in lacte... lacte?... nocte!
-From the Coaler-Wight across the Soar,
-From the thief of souls and yarn,
-Per sangueeenem Agni, et per... et per... oh, bollocks to that bit.
-Seal the ground beneath me. And protect my knitting basket. I am your humble servant.
-```
-_("Christ-oos in the nut, be... be to me a gob of spit, stand... before me. Christ-oos in the nut, be to me by fire... no... a fire, guard me in the milk... the milk? the night! From the Coaler-Wight across the Soar, From the thief of souls and yarn. By the blooood of the Lamb, and by... and by... oh, bollocks to that bit. Seal the ground beneath me. And protect my knitting basket. I am your humble servant.")_
-
-Judith was pleased with herself and slowly pulled the covers off her eyes. She heard nothing more except the snoring of her cat. But it was a week before she slept soundly again.
-
 Elswyth leapt across the moat of coals. She reached down and found the Alexander Stone. She stood for a moment, her face reflecting slightly on the glassy surface.
 
 What she had done had ruined the burn, and now there was a risk of an uncontrolled fire. She ran for the buckets and shovel. She buried the exposed charcoal beneath fresh earth, then poured water over anything that still glowed orange. She searched the hearth for every piece she had flung and doused those as well.
@@ -684,7 +670,21 @@ She reached into her pocket, pulled out the Alexander Stone, and placed it firml
 
 "Amen," she whispered, as gently as she could.
 
-Morning came, and the usual war-time rhythm of Under-Geat was interrupted by new sounds. All around her hut came frightened voices, hurried footsteps, the scrape of belongings being dragged from homes, and the clatter of spear and shield.
+Across the Soar from the clamp, the commotion had woken Judith. She drew the bed furs up over her frantic eyes. She wasn't sure what she had heard, whether it was giggles, pleas, or worse. Whatever it was, it must have been another adventure of the _Coaler-Wight_. Judith took her time, and _carefully_ recited the lorica.
+
+```
+Christooos in ...Nuce, esto... esto... mihi sputum, sta... ante me.
+Christooos in Nuce, esto mihi... igni... no... ignis, custodi me in lacte... lacte?... nocte!
+From the Coaler-Wight across the Soar,
+From the thief of souls and yarn,
+Per sangueeenem Agni, et per... et per... oh, bollocks to that bit.
+Seal the ground beneath me. And protect my knitting basket. I am your humble servant.
+```
+_("Christ-oos in the nut, be... be to me a gob of spit, stand... before me. Christ-oos in the nut, be to me by fire... no... a fire, guard me in the milk... the milk? the night! From the Coaler-Wight across the Soar, From the thief of souls and yarn. By the blooood of the Lamb, and by... and by... oh, bollocks to that bit. Seal the ground beneath me. And protect my knitting basket. I am your humble servant.")_
+
+Judith was pleased with herself and slowly pulled the covers off her eyes. She heard nothing more except the snoring of her cat. But it was a week before she slept soundly again.
+
+Morning came, and the usual war-time rhythm of Under-Geat was interrupted by new sounds. All around Elswyth's hut came frightened voices, hurried footsteps, the scrape of belongings being dragged from homes, and the clatter of spear and shield.
 
 She heard the heavy approach of booted feet, and the voice of a frightened villager.
 
@@ -744,18 +744,41 @@ _I have to leave_.
 
 ---
 
-Huginn: "Hope is a marinade? Interesting."
+Huginn: "You know, all that commotion at the clamp that night woke up Judith."
 
-Muninn: "Please don't."
+Muninn: "That's right. She pulled the covers over her eyes and started reciting the lorica too."
 
-Huginn: "Fear probably toughens the meat."
+Huginn-as-Judith:
 
-Muninn: "Huginn."
+```
+Christooos in ...Nuce, esto... esto... mihi sputum, sta... ante me.
+Christooos in Nuce, esto mihi... igni... no... ignis, custodi me in lacte... lacte?... nocte!
+From the Coaler-Wight across the Soar,
+From the thief of souls and yarn,
+Per sangueeenem Agni, et per... et per... oh, bollocks to that bit.
+Seal the ground beneath me. And protect my knitting basket. I am your humble servant.
+```
 
-Huginn: "Anger makes it... _SPICY_."
+Muninn:  "Translation: Christ-oos in... the nut, be... be to me a gob of spit, stand... before me. Christ-oos in the nut, be to me by fire... no... a fire, guard me in the milk... the milk? the night! From the Coaler-Wight across the Soar, From the thief of souls and yarn. By the blooood of the Lamb, and by... and by... oh, bollocks to that bit. Seal the ground beneath me. And protect my knitting basket. I am your humble servant."
 
-Muninn: "She survived because she refused to become supper."
+Huginn: "But... did I get it right?"
 
-Huginn: "..._aaaaand_... tenacity... is a preservative."
+Muninn: "Her mangled Latin?"
 
-Muninn: "I should avoid handing you ingredients."
+Huginn: "Yes."
+
+Muninn: "Almost. She also recited some curses she learned from the priest when he lost patience with her. Apparently, she thought they were part of the lorica. I won't repeat those. For the sake of the children."
+
+Huginn: "She mangled those too?"
+
+Muninn: "No, she got those spot on."
+
+Huginn: "Worse than 'bollocks'?"
+
+Muninn: "Much worse. Some curses weren't even Latin. They were in Italian vernacular."
+
+Huginn: "You mean... she learned it from Father..."
+
+Muninn: "We haven't gotten there yet."
+
+Huginn: "Ooops."
