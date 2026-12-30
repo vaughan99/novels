@@ -749,17 +749,17 @@ Per sangueeenem Agni, et per... et per... oh, bollocks to that bit.
 Seal the ground beneath me. And protect my knitting basket. I am your humble servant.
 ```
 
-Huginn: "My Latin's not as good as yours. What did it mean?"
+Huginn: "Oh, that's no good. I suppose the children should be taught what all that means."
 
 Muninn:  "Christ-oos in... the nut, be... be to me a gob of spit, stand... before me. Christ-oos in the nut, be to me by fire... no... a fire, guard me in the milk... the milk? the night! From the Coaler-Wight across the Soar, From the thief of souls and yarn. By the blooood of the Lamb, and by... and by... oh, bollocks to that bit. Seal the ground beneath me. And protect my knitting basket. I am your humble servant."
 
 Huginn: "Was that everything she said?"
 
-Muninn: "Almost. She also recited some curses she learned from the priest when he lost patience with her. Apparently, she thought they were part of the lorica. I won't repeat those. For the sake of the children."
+Muninn: "Almost. She also recited some curses she learned from the priest when he lost patience with her. Apparently, she thought they were part of the lorica too. I won't repeat those. For the sake of the children."
 
 Huginn: "She mangled those too?"
 
-Muninn: "No, she got those spot on."
+Muninn: "No, those she got spot on."
 
 Huginn: "Worse than 'bollocks'?"
 
