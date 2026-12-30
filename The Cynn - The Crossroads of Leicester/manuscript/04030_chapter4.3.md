@@ -633,19 +633,19 @@ No salt skull and spoon.
 
 Just peace.
 
-Across the Soar, Judith drew the bed furs up over her frantic eyes. She wasn't sure what she had heard. The giggles and pleas carried on the wind. Whatever it was, it must have been another adventure of the _Coaler-Wight_. Judith took her time, and carefully recited the lorica... that she remembered.
+Across the Soar, Judith drew the bed furs up over her frantic eyes. She wasn't sure what she had heard. The giggles and pleas carried on the wind. Whatever it was, it must have been another adventure of the _Coaler-Wight_. Judith took her time, and _carefully_ recited the lorica.
 
 ```
-Christus in Cruce, esto... esto... mihi scutum, sta... ante me.
-Christus in Cruce, esto mihi... igni... no... ignis, custodi me in noctay... nocte.
+Christooos in ...Nuce, esto... esto... mihi sputum, sta... ante me.
+Christooos in Nuce, esto mihi... igni... no... ignis, custodi me in lacte... lacte?... nocte!
 From the Coaler-Wight across the Soar,
 From the thief of souls and yarn,
-Per sangueeenem Agni, et per... et per... oh, rubbish that part.
-Seal the ground beneath my feet. And protect my knitting basket. I am your humble servant.
+Per sangueeenem Agni, et per... et per... oh, bollocks to that bit.
+Seal the ground beneath me. And protect my knitting basket. I am your humble servant.
 ```
-_("Christ on the Cross, be to me a shield, stand before me. Christ on the Cross, be to me a fire, guard me in the night. From the Coaler-Wight across the Soar, From the thief of souls and yarn. By the blood of the Lamb, and by... and by... oh, rubbish that part. Seal the ground beneath my feet. And protect my knitting basket. I am your humble servant.")_
+_("Christ-oos in the nut, be... be to me a gob of spit, stand... before me. Christ-oos in the nut, be to me by fire... no... a fire, guard me in the milk... the milk? the night! From the Coaler-Wight across the Soar, From the thief of souls and yarn. By the blooood of the Lamb, and by... and by... oh, bollocks to that bit. Seal the ground beneath me. And protect my knitting basket. I am your humble servant.")_
 
-Judith was pleased with herself and slowly pulled the covers off her eyes. She heard nothing more except the snoring of her cat. Eventually, she fell back asleep.
+Judith was pleased with herself and slowly pulled the covers off her eyes. She heard nothing more except the snoring of her cat. But it was a week before she slept soundly again.
 
 Elswyth leapt across the moat of coals. She reached down and found the Alexander Stone. She stood for a moment, her face reflecting slightly on the glassy surface.
 
@@ -670,13 +670,13 @@ Seal this ground. I am your humble servant.
 
 _("Christ on the Cross, be to me a shield, stand before me. Christ on the Cross, be to me a fire, guard me in the night. From the Spotted King in the wood, From the spirit children who trap souls, By the blood of the Lamb, and by the root of the tree, Seal this ground. I am your humble servant.")_
 
+She prayed for a shield. Something, or someone, who could stand between her and the insanity she had just witnessed.
+
+She prayed for the invisible children never to find her, and for the "_God of the Bells_" to be louder than the giggles in the dark.
+
+Finally, she prayed to Christ to lead the brothers of Fussleton away. She hoped they had not already been in the wood all this time, watching her.
+
 She crossed herself, but her fingers traced the sign not just in the air, but toward the four corners of the sleeping hole, as if pinning the walls to the ground.
-
-She prayed for a barrier.
-
-She prayed for the Church’s stone to be as hard as the forest’s wood, and for the "_God of the Bells_" to be louder than the giggles in the dark.
-
-Finally, she prayed that the brothers of Fussleton were not already present. She had no way of knowing.
 
 She paused, her breath hitching in the silence of the hut. She remembered the priests’ teachings: some prayers ended in _Amen_, and some did not. She didn't want to offend God... not now, not in her moment of greatest need. She needed the seal to be perfect.
 
