@@ -730,14 +730,18 @@ _I have to leave_.
 
 ---
 
-Huginn: "You know, all that commotion at the clamp that night woke up Judith."
+Huginn: "You know, all that commotion at the clamp that night woke up Judith. You were there to make sure she didn't intervene."
 
 Muninn: "That's right. She pulled the covers over her eyes and started reciting the lorica too."
 
-Huginn-as-Judith:
+Huginn: "She recited the lorica?"
+
+Muninn: "Her version was more colorful."
+
+Muninn-as-Judith:
 
 ```
-Christooos in ...Nuce, esto... esto... mihi sputum, sta... ante me.
+Christooos in... Nuce, esto... esto... mihi sputum, sta... ante me.
 Christooos in Nuce, esto mihi... igni... no... ignis, custodi me in lacte... lacte?... nocte!
 From the Coaler-Wight across the Soar,
 From the thief of souls and yarn,
@@ -745,13 +749,11 @@ Per sangueeenem Agni, et per... et per... oh, bollocks to that bit.
 Seal the ground beneath me. And protect my knitting basket. I am your humble servant.
 ```
 
-Muninn:  "Translation: Christ-oos in... the nut, be... be to me a gob of spit, stand... before me. Christ-oos in the nut, be to me by fire... no... a fire, guard me in the milk... the milk? the night! From the Coaler-Wight across the Soar, From the thief of souls and yarn. By the blooood of the Lamb, and by... and by... oh, bollocks to that bit. Seal the ground beneath me. And protect my knitting basket. I am your humble servant."
+Huginn: "My Latin's not as good as yours. What did it mean?"
 
-Huginn: "But... did I get it right?"
+Muninn:  "Christ-oos in... the nut, be... be to me a gob of spit, stand... before me. Christ-oos in the nut, be to me by fire... no... a fire, guard me in the milk... the milk? the night! From the Coaler-Wight across the Soar, From the thief of souls and yarn. By the blooood of the Lamb, and by... and by... oh, bollocks to that bit. Seal the ground beneath me. And protect my knitting basket. I am your humble servant."
 
-Muninn: "Her mangled Latin?"
-
-Huginn: "Yes."
+Huginn: "Was that everything she said?"
 
 Muninn: "Almost. She also recited some curses she learned from the priest when he lost patience with her. Apparently, she thought they were part of the lorica. I won't repeat those. For the sake of the children."
 
@@ -766,5 +768,3 @@ Muninn: "Much worse. Some curses weren't even Latin. They were in Italian vernac
 Huginn: "You mean... she learned it from Father..."
 
 Muninn: "We haven't gotten there yet."
-
-Huginn: "Ooops."

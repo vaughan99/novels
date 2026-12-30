@@ -332,7 +332,7 @@ Without a shred of hesitation, Elswyth brought Monanleoht down again, stabbing d
 
 The redcap repeated the rhyme.
 
-Elsywth paused, staring at the blood. She put her left hand on his leg, withdrew the knife. And stabbed again.
+Elswyth paused, staring at the blood. She put her left hand on his leg, withdrew the knife. And stabbed again.
 
 The viking begged and pleaded.
 
