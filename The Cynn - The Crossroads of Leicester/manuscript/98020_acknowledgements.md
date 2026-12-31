@@ -34,7 +34,7 @@ Muninn: "A lot of you, more like."
 
 Huginn: "Well, nevertheless, they were lovely to us, and we owe them a big thank you."
 
-Muninn: "Yes, thank you! And never mind the gigantic forge the Cynn put underneath your museum. I'm sure it's long been cleaned up and filled back in with lovely mud. Lots and lots of mud. Which is now dry dirt. Nothing to see down there. No need for any more archaeological digs. But if you *do* happen to start a dig, please let me know."
+Muninn: "Yes, thank you! And never mind the gigantic forge the Cynn put underneath your museum. I'm sure it's long been cleaned up and filled back in with lovely mud. Lots and lots of mud. Which is now dry dirt. Nothing to see down there. No need for any more archaeological digs. But if you *do* happen to start a dig, please let me know. Not sure if the forge-elves ever did handle those bodies."
 
 ---
 
