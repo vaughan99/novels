@@ -18,7 +18,7 @@ Muninn: "TWO! A mother and her four children *poisoned*... TO DEATH ... by cough
 
 Muninn made another scratch.
 
-Muninn: "THREE! A grieving widower is jammed into a winter meat-locker with a monster for THREE MONTHS, then you torture him in the mud, THEN he gets abducted by the same monster-turned-wifey while his kids hack away at Viking-weeds? 11 out of 10 on the weirdo-horror meter!"
+Muninn: "THREE! A grieving widower is jammed into a winter meat-locker with a monster for THREE MONTHS, then you torture him in the mud, THEN he gets abducted by the same monster-turned-wifey while his 'kids' hack away at Viking-weeds? 11 out of 10 on the weirdo-horror meter!"
 
 Muninn made another scratch, yet deeper.
 
